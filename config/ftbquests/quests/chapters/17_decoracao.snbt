@@ -1,353 +1,443 @@
 {
-	id: "79153CFE9019CF1D"
-	group: "34642A07A0346BD1"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
 	filename: "17_decoracao"
-	title: "Cozinha e decoração"
+	group: "34642A07A0346BD1"
 	icon: "farmersdelight:cooking_pot"
-	order_index: 20
+	id: "79153CFE9019CF1D"
+	order_index: 5
+	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "76BF2D8669B49B8E"
-			title: "Cozinha de acampamento"
+			dependencies: ["76A3CA36399C6D2B"]
 			description: [
 				"Monte uma panela sobre uma fonte de calor. Consulte as refeições no JEI e prepare provisões para a próxima viagem."
 				"Na receita, separe Wooden shovel, Brick. Veja as quantidades exatas no JEI."
 				"Experimente o bloco montado na base e confira se é possível interagir com ele quando a equipe estiver reunida."
+				"Use uma tigela para servir o ensopado, e replante as batatas que sobrarem."
 			]
 			icon: "farmersdelight:cooking_pot"
-			x: 0d
-			y: 0d
-			tasks: [
-				{
-					id: "68DF3C472DAAEC8A"
-					type: "item"
-					item: "farmersdelight:cooking_pot"
-				}
-			]
+			id: "76BF2D8669B49B8E"
+			optional: true
 			rewards: [
 				{
+					count: 4
 					id: "75B0C754EF64EF86"
-					type: "item"
 					item: "minecraft:bowl"
-					count: 6
 					team_reward: false
+					type: "item"
 				}
 				{
+					count: 2
 					id: "72BF97D9DF04E4EA"
-					type: "item"
-					item: "minecraft:carrot"
-					count: 4
+					item: "minecraft:potato"
 					team_reward: false
+					type: "item"
 				}
 			]
-			dependencies: [
-				"76A3CA36399C6D2B"
-			]
-			optional: true
+			tasks: [{
+				id: "68DF3C472DAAEC8A"
+				item: "farmersdelight:cooking_pot"
+				type: "item"
+			}]
+			title: "Cozinha de acampamento"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "71340E10526D0CA0"
-			title: "Uma base habitada"
+			dependencies: ["76A3CA36399C6D2B"]
 			description: [
 				"Escolha um móvel de Handcrafted ou um detalhe de Supplementaries no JEI. Use o que combinar com a base e marque a missão quando terminar."
 				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
 				"Experimente o bloco montado na base e confira se é possível interagir com ele quando a equipe estiver reunida."
+				"Ilumine a entrada e reserve tábuas para placas ou elementos da oficina."
 			]
 			icon: "minecraft:lantern"
-			x: 0d
-			y: 4d
-			tasks: [
-				{
-					id: "7CA19FB07E1E4683"
-					type: "checkmark"
-				}
-			]
+			id: "71340E10526D0CA0"
+			optional: true
 			rewards: [
 				{
-					id: "51C9916A350AF9FF"
-					type: "item"
-					item: "minecraft:lantern"
 					count: 2
+					id: "51C9916A350AF9FF"
+					item: "minecraft:lantern"
 					team_reward: false
+					type: "item"
 				}
 				{
+					count: 8
 					id: "7B81F05D9AE684AF"
-					type: "item"
 					item: "minecraft:oak_planks"
-					count: 12
 					team_reward: false
+					type: "item"
 				}
 			]
-			dependencies: [
-				"76A3CA36399C6D2B"
-			]
-			optional: true
+			tasks: [{
+				id: "7CA19FB07E1E4683"
+				type: "checkmark"
+			}]
+			title: "Uma base habitada"
+			x: 0.0d
+			y: 4.0d
 		}
 		{
-			id: "7D5DACBC8DE5B92E"
-			title: "Uma cozinha que funciona"
-			icon: "farmersdelight:cutting_board"
-			x: 5d
-			y: 0d
 			description: [
 				"Fabrique uma faca, coloque a tábua e corte um ingrediente. A faca pode aproveitar melhor os alimentos e a casca de árvore."
+				"Plante as sementes e reaproveite ingredientes cortados ao preparar a panela e a próxima refeição."
+			]
+			icon: "farmersdelight:cutting_board"
+			id: "7D5DACBC8DE5B92E"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "73EAD6E7D59A84D3"
+				item: "farmersdelight:cabbage_seeds"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					advancement: "farmersdelight:main/craft_knife"
+					criterion: ""
+					id: "7991F506915F95AA"
+					title: "Faça a primeira faca"
+					type: "advancement"
+				}
+				{
+					advancement: "farmersdelight:main/use_cutting_board"
+					criterion: ""
+					id: "7BB19B5D0FD08A2B"
+					title: "Use a tábua de corte"
+					type: "advancement"
+				}
+			]
+			title: "Uma cozinha que funciona"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D5DACBC8DE5B92E"]
+			description: [
+				"Coloque a panela sobre uma fonte de calor. Prepare o ensopado de carne, sirva numa tigela e experimente uma porção antes de distribuir."
+				"Separe as cebolas para pratos na panela ou replante para preparar uma festa."
+			]
+			icon: "farmersdelight:beef_stew"
+			id: "24132910FD9755E1"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "4E44950989D0C213"
+				item: "farmersdelight:onion"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					advancement: "farmersdelight:main/place_cooking_pot"
+					criterion: ""
+					id: "6DB9551E4EE10526"
+					title: "Monte a panela"
+					type: "advancement"
+				}
+				{
+					advancement: "jornada:provar/farmersdelight/beef_stew"
+					criterion: ""
+					id: "7CA28DA69A5B6FEB"
+					title: "Coma o ensopado"
+					type: "advancement"
+				}
+			]
+			title: "Comida antes da expedição"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D5DACBC8DE5B92E"]
+			description: [
+				"Coloque composto orgânico onde possa amadurecer. Use o solo rico para ervas ou plantações e confira se a colheita abastece a cozinha."
+				"Use a farinha de osso para ampliar o canteiro ao lado do solo rico. Guarde a terra do próprio composto para as mudas."
+			]
+			icon: "farmersdelight:organic_compost"
+			id: "73B477B196E4A4C4"
+			optional: true
+			rewards: [{
+				count: 6
+				id: "73871BCDD570A5BC"
+				item: "minecraft:bone_meal"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					advancement: "farmersdelight:main/place_organic_compost"
+					criterion: ""
+					id: "549AAE87A88C70FC"
+					title: "Coloque composto"
+					type: "advancement"
+				}
+				{
+					advancement: "farmersdelight:main/get_rich_soil"
+					criterion: ""
+					id: "161CBF1A4D68C2F8"
+					title: "Obtenha solo rico"
+					type: "advancement"
+				}
+			]
+			title: "Composto feito na base"
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["73B477B196E4A4C4"]
+			description: [
+				"Use uma mesa de Handcrafted, uma cadeira e um armário para montar um local de refeições. Agrupe os móveis de acordo com a circulação da base."
+				"Use a madeira para outra cadeira ou mesa e marque o armário que recebe ingredientes."
+			]
+			icon: "handcrafted:oak_table"
+			id: "7B29E7A0FEE13F95"
+			optional: true
+			rewards: [{
+				count: 6
+				id: "1B74D5C92719D305"
+				item: "minecraft:oak_planks"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					advancement: "jornada:colocar/handcrafted/oak_table"
+					criterion: ""
+					id: "4FB7F8250E5A31C6"
+					title: "Monte uma mesa"
+					type: "advancement"
+				}
+				{
+					advancement: "jornada:colocar/handcrafted/oak_chair"
+					criterion: ""
+					id: "7BAD11B32ACC8707"
+					title: "Monte uma cadeira"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "7C036B06A2546892"
+					item: "farmersdelight:oak_cabinet"
+					type: "item"
+				}
+			]
+			title: "Uma mesa para a equipe"
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["24132910FD9755E1"]
+			description: [
+				"Prepare uma refeição grande e posicione-a numa mesa. Distribua tigelas e aproveite a refeição com o grupo quando voltarem de uma expedição."
+				"Reserve a palha para o próximo composto e amplie o solo rico depois da festa."
+			]
+			icon: "farmersdelight:roast_chicken"
+			id: "71B32278BBE4FBF7"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "7C3523EADA8EC4AF"
+				item: "farmersdelight:straw"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					advancement: "farmersdelight:main/place_feast"
+					criterion: ""
+					id: "732DBC5DE3F5412B"
+					title: "Sirva um banquete"
+					type: "advancement"
+				}
+				{
+					advancement: "farmersdelight:main/eat_nourishing_food"
+					criterion: ""
+					id: "3F226F967169980A"
+					title: "Coma uma refeição nutritiva"
+					type: "advancement"
+				}
+			]
+			title: "Festa de retorno"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["71340E10526D0CA0"]
+			description: [
+				"Marque as saídas e os acessos à mina com placas. Use o poste de Supplementaries e uma lousa para combinar a paleta da base."
+				"Use o brilho para destacar a próxima placa de rota ou de depósito."
+			]
+			icon: "supplementaries:sign_post_oak"
+			id: "4B637E0EC8E6D958"
+			optional: true
+			rewards: [{
+				id: "798B51F87DA11455"
+				item: "minecraft:glow_ink_sac"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "7BF67ADD5B974E0F"
+					item: "supplementaries:sign_post_oak"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "728ADBE1DA671BDA"
+					item: "supplementaries:blackboard"
+					type: "item"
+				}
+			]
+			title: "Sinalização da base"
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["71340E10526D0CA0"]
+			description: [
+				"Use uma plataforma giratória de Supplementaries para estudar a orientação de blocos. Experimente o martelo de Handcrafted para ajustar um móvel; Amendments adiciona interações próprias a vários blocos decorativos."
+				"Reserve cobre para acrescentar ferragens ou luminárias aos detalhes da oficina."
+			]
+			icon: "supplementaries:turn_table"
+			id: "7245654B4EF990FF"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "70108DE9979D83F1"
+				item: "minecraft:copper_ingot"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					advancement: "supplementaries:husbandry/turn_table"
+					criterion: ""
+					id: "33CD81DD7599813E"
+					title: "Use a plataforma giratória"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "68C0F07FF01BCB03"
+					item: "handcrafted:hammer"
+					type: "item"
+				}
+			]
+			title: "Detalhes de oficina"
+			x: 16.0d
+			y: 8.0d
+		}
+		{
+			id: "1ADD26841A417454"
+			title: "Mesa de retorno da guilda"
+			icon: "minecraft:bowl"
+			description: [
+				"Deixe um lugar comum para dividir alimentos quando a equipe voltar. Use as hortaliças para sustentar as próximas refeições."
+			]
+			x: 24
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"71B32278BBE4FBF7"
+				"7B29E7A0FEE13F95"
 			]
 			tasks: [
 				{
-					id: "7991F506915F95AA"
-					type: "advancement"
-					advancement: "farmersdelight:main/craft_knife"
-					title: "Faça a primeira faca"
+					id: "5FAA52A4B1B69BE1"
+					type: "item"
+					item: "minecraft:bowl"
+					count: 8
+					consume_items: false
 				}
 				{
-					id: "7BB19B5D0FD08A2B"
-					type: "advancement"
-					advancement: "farmersdelight:main/use_cutting_board"
-					title: "Use a tábua de corte"
+					id: "65A13CA0EAC588AC"
+					type: "item"
+					item: "minecraft:bread"
+					count: 8
+					consume_items: false
+				}
+				{
+					id: "294A068A86D8C234"
+					type: "item"
+					item: "minecraft:apple"
+					count: 6
+					consume_items: false
 				}
 			]
 			rewards: [
 				{
-					id: "73EAD6E7D59A84D3"
+					id: "6560523A06539887"
+					type: "item"
+					item: "farmersdelight:onion"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "59065FAE5B4E580D"
 					type: "item"
 					item: "minecraft:carrot"
 					count: 4
 					team_reward: false
 				}
 			]
-			optional: true
 		}
 		{
-			id: "24132910FD9755E1"
-			title: "Comida antes da expedição"
-			icon: "farmersdelight:beef_stew"
-			x: 10d
-			y: 0d
+			id: "140A71E1FDAF182C"
+			title: "Armazém ornamentado"
+			icon: "minecraft:barrel"
 			description: [
-				"Coloque a panela sobre uma fonte de calor. Prepare o ensopado de carne, sirva numa tigela e experimente uma porção antes de distribuir."
+				"Identifique por função cada área da base. Use o cobre para estender o acabamento e as luminárias."
+			]
+			x: 24
+			y: -1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"7245654B4EF990FF"
+				"4B637E0EC8E6D958"
 			]
 			tasks: [
 				{
-					id: "6DB9551E4EE10526"
-					type: "advancement"
-					advancement: "farmersdelight:main/place_cooking_pot"
-					title: "Monte a panela"
-				}
-				{
-					id: "7CA28DA69A5B6FEB"
-					type: "advancement"
-					advancement: "jornada:provar/farmersdelight/beef_stew"
-					title: "Coma o ensopado"
-				}
-			]
-			rewards: [
-				{
-					id: "4E44950989D0C213"
+					id: "2FE73B9FDDBE7579"
 					type: "item"
-					item: "minecraft:bread"
+					item: "minecraft:barrel"
 					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7D5DACBC8DE5B92E"
-			]
-			optional: true
-		}
-		{
-			id: "73B477B196E4A4C4"
-			title: "Composto feito na base"
-			icon: "farmersdelight:organic_compost"
-			x: 5d
-			y: 4d
-			description: [
-				"Coloque composto orgânico onde possa amadurecer. Use o solo rico para ervas ou plantações e confira se a colheita abastece a cozinha."
-			]
-			tasks: [
-				{
-					id: "549AAE87A88C70FC"
-					type: "advancement"
-					advancement: "farmersdelight:main/place_organic_compost"
-					title: "Coloque composto"
-				}
-				{
-					id: "161CBF1A4D68C2F8"
-					type: "advancement"
-					advancement: "farmersdelight:main/get_rich_soil"
-					title: "Obtenha solo rico"
-				}
-			]
-			rewards: [
-				{
-					id: "73871BCDD570A5BC"
-					type: "item"
-					item: "minecraft:bone_meal"
-					count: 6
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7D5DACBC8DE5B92E"
-			]
-			optional: true
-		}
-		{
-			id: "7B29E7A0FEE13F95"
-			title: "Uma mesa para a equipe"
-			icon: "handcrafted:oak_table"
-			x: 10d
-			y: 4d
-			description: [
-				"Use uma mesa de Handcrafted, uma cadeira e um armário para montar um local de refeições. Agrupe os móveis de acordo com a circulação da base."
-			]
-			tasks: [
-				{
-					id: "4FB7F8250E5A31C6"
-					type: "advancement"
-					advancement: "jornada:colocar/handcrafted/oak_table"
-					title: "Monte uma mesa"
-				}
-				{
-					id: "7BAD11B32ACC8707"
-					type: "advancement"
-					advancement: "jornada:colocar/handcrafted/oak_chair"
-					title: "Monte uma cadeira"
-				}
-				{
-					id: "7C036B06A2546892"
-					type: "item"
-					item: "farmersdelight:oak_cabinet"
-					count: 1L
 					consume_items: false
 				}
-			]
-			rewards: [
 				{
-					id: "1B74D5C92719D305"
+					id: "5031C0D77432203F"
 					type: "item"
 					item: "minecraft:lantern"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"73B477B196E4A4C4"
-			]
-			optional: true
-		}
-		{
-			id: "71B32278BBE4FBF7"
-			title: "Festa de retorno"
-			icon: "farmersdelight:roast_chicken"
-			x: 16d
-			y: 0d
-			description: [
-				"Prepare uma refeição grande e posicione-a numa mesa. Distribua tigelas e aproveite a refeição com o grupo quando voltarem de uma expedição."
-			]
-			tasks: [
-				{
-					id: "732DBC5DE3F5412B"
-					type: "advancement"
-					advancement: "farmersdelight:main/place_feast"
-					title: "Sirva um banquete"
+					count: 6
+					consume_items: false
 				}
 				{
-					id: "3F226F967169980A"
-					type: "advancement"
-					advancement: "farmersdelight:main/eat_nourishing_food"
-					title: "Coma uma refeição nutritiva"
-				}
-			]
-			rewards: [
-				{
-					id: "7C3523EADA8EC4AF"
+					id: "068B4EEAE0D8B5BB"
 					type: "item"
-					item: "minecraft:golden_carrot"
+					item: "minecraft:oak_sign"
 					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"24132910FD9755E1"
-			]
-			optional: true
-		}
-		{
-			id: "4B637E0EC8E6D958"
-			title: "Sinalização da base"
-			icon: "supplementaries:sign_post_oak"
-			x: 10d
-			y: 8d
-			description: [
-				"Marque as saídas e os acessos à mina com placas. Use o poste de Supplementaries e uma lousa para combinar a paleta da base."
-			]
-			tasks: [
-				{
-					id: "7BF67ADD5B974E0F"
-					type: "item"
-					item: "supplementaries:sign_post_oak"
-					count: 1L
-					consume_items: false
-				}
-				{
-					id: "728ADBE1DA671BDA"
-					type: "item"
-					item: "supplementaries:blackboard"
-					count: 1L
 					consume_items: false
 				}
 			]
 			rewards: [
 				{
-					id: "798B51F87DA11455"
+					id: "129682DFE4DB69A0"
 					type: "item"
-					item: "minecraft:torch"
+					item: "minecraft:copper_ingot"
 					count: 8
 					team_reward: false
 				}
 			]
-			dependencies: [
-				"71340E10526D0CA0"
-			]
-			optional: true
-		}
-		{
-			id: "7245654B4EF990FF"
-			title: "Detalhes de oficina"
-			icon: "supplementaries:turn_table"
-			x: 16d
-			y: 8d
-			description: [
-				"Use uma plataforma giratória de Supplementaries para estudar a orientação de blocos. Experimente o martelo de Handcrafted para ajustar um móvel; Amendments adiciona interações próprias a vários blocos decorativos."
-			]
-			tasks: [
-				{
-					id: "33CD81DD7599813E"
-					type: "advancement"
-					advancement: "supplementaries:husbandry/turn_table"
-					title: "Use a plataforma giratória"
-				}
-				{
-					id: "68C0F07FF01BCB03"
-					type: "item"
-					item: "handcrafted:hammer"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "70108DE9979D83F1"
-					type: "item"
-					item: "minecraft:copper_ingot"
-					count: 3
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"71340E10526D0CA0"
-			]
-			optional: true
 		}
 	]
+	title: "Cozinha e decoração"
 }

@@ -1,773 +1,983 @@
 {
-	id: "7353AFB354BA5381"
-	group: "7CF3FC8480127E2A"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
 	filename: "classe_archer"
-	title: "Arqueiro"
-	tags: [
-		"jornada_archer"
-	]
-	icon: {
-		id: "spell_engine:spell_book"
-		tag: "{spell_engine:{item_model:\"archers:item/spell_book/archer\"}}"
-	}
+	group: "7CF3FC8480127E2A"
+	id: "7353AFB354BA5381"
 	order_index: 2
+	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "7496BD1FAD357ACE"
-			title: "Primeiro ponto"
 			description: [
 				"Dano de longe com arco longo. Dispare de uma posição com visão do alvo e deixe uma saída para recarregar."
 				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
 				"Rota de armas • Bow → Arco longo composto → Arco longo de netherite."
 				"Guarde o livro de Arqueiro nos Curios. O primeiro feitiço do livro é power shot."
+				"Equipe o livro nos Curios e use os insumos na primeira arma ou na bolsa. Siga primeiro por Arma inicial."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers:item/spell_book/archer\"}}"
-			}
-			x: 0d
-			y: 0d
-			tasks: [
-				{
-					id: "2D8030AD1749C269"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "archer"
-					nodes: 1
-				}
-			]
-			rewards: [
-				{
-					id: "5549041D4540EC8E"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 24
-					team_reward: false
-				}
-			]
+			id: "7496BD1FAD357ACE"
+			rewards: [{
+				count: 3
+				id: "5549041D4540EC8E"
+				item: "minecraft:feather"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "archer"
+				id: "2D8030AD1749C269"
+				nodes: 1
+				title: "Invista no quadrado inicial"
+				type: "jornada:classe"
+			}]
+			title: "Primeiro ponto"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "3E0EEBF288294B40"
-			title: "Arma intermediária · Arco longo composto"
+			dependencies: ["77E88A8EC020BB9E"]
 			description: [
 				"Na receita, separe Stick, Bone, String. Veja as quantidades exatas no JEI."
 				"Dano de longe com arco longo. Dispare de uma posição com visão do alvo e deixe uma saída para recarregar."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para a etapa de Arco longo real, a arma que entra na ferraria para Arco longo de netherite. O JEI mostra os outros ingredientes e as opções da receita."
 			]
-			icon: "archers:composite_longbow"
-			x: 8d
-			y: -4d
-			tasks: [
-				{
-					id: "7A0B9CDBBD9ECC0B"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "archer"
-					nodes: 1
+			icon: {
+				Count: 1
+				id: "archers:composite_longbow"
+				tag: {
+					Damage: 0
 				}
-				{
-					id: "013144E926461023"
-					type: "item"
-					item: "archers:composite_longbow"
-					count: 1L
-					consume_items: false
-				}
-			]
+			}
+			id: "3E0EEBF288294B40"
 			rewards: [
+				{
+					id: "771AA03DC5DB24A6"
+					item: "minecraft:gold_ingot"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "7AAB1F401E8B023B"
 					type: "xp"
-					xp: 25
-				}
-				{
-					id: "771AA03DC5DB24A6"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-				{
-					id: "715BFFE7B3C4F928"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
+					xp: 15
 				}
 			]
-			dependencies: [
-				"77E88A8EC020BB9E"
+			tasks: [
+				{
+					class_key: "archer"
+					id: "7A0B9CDBBD9ECC0B"
+					nodes: 1
+					title: "Invista no quadrado inicial"
+					type: "jornada:classe"
+				}
+				{
+					consume_items: false
+					id: "013144E926461023"
+					item: {
+						Count: 1
+						id: "archers:composite_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
 			]
+			title: "Arma intermediária · Arco longo composto"
+			x: 8.0d
+			y: -4.0d
 		}
 		{
-			id: "7A4521CC6CEB78EA"
-			title: "Aplique sua especialização"
+			dependencies: ["691F44EA4B2A5BA2"]
 			description: [
 				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
 				"Carregue o arco e teste Power Shot. Treine alternar um disparo comum e o especial quando o alvo estiver exposto."
 				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+				"Teste a nova habilidade com a poção à mão e acumule oito nós para Domínio do ramo."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers:item/spell_book/archer\"}}"
-			}
-			x: 12d
-			y: 4d
-			tasks: [
-				{
-					id: "7A25B9B87FC9E321"
-					type: "jornada:classe"
-					title: "Invista em 4 nós deste ramo"
-					class_key: "archer"
-					nodes: 4
+			id: "7A4521CC6CEB78EA"
+			rewards: [{
+				id: "7762EC5AADA9D438"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:swiftness"
+					}
 				}
-			]
-			rewards: [
-				{
-					id: "7762EC5AADA9D438"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-				{
-					id: "7FBDE477BB82AFBF"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"691F44EA4B2A5BA2"
-			]
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "archer"
+				id: "7A25B9B87FC9E321"
+				nodes: 4
+				title: "Invista em 4 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Aplique sua especialização"
+			x: 12.0d
+			y: 4.0d
 		}
 		{
-			id: "6CB931788C91935F"
-			title: "Domínio do ramo"
+			dependencies: ["7A4521CC6CEB78EA"]
 			description: [
 				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
 				"Dano de longe com arco longo. Dispare de uma posição com visão do alvo e deixe uma saída para recarregar."
 				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+				"Use os níveis para reparar ou encantar na bigorna. Complete as linhas de arma e traje antes de Pronto para a expedição."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers:item/spell_book/archer\"}}"
-			}
-			x: 16d
-			y: 4d
-			tasks: [
-				{
-					id: "6554C90C52F69897"
-					type: "jornada:classe"
-					title: "Invista em 8 nós deste ramo"
-					class_key: "archer"
-					nodes: 8
-				}
-			]
-			rewards: [
-				{
-					id: "1A5BF8DE4EADD4A1"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "2F3BCDE2AC29DA10"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 6
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7A4521CC6CEB78EA"
-			]
+			id: "6CB931788C91935F"
+			rewards: [{
+				count: 4
+				id: "1A5BF8DE4EADD4A1"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "archer"
+				id: "6554C90C52F69897"
+				nodes: 8
+				title: "Invista em 8 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Domínio do ramo"
+			x: 16.0d
+			y: 4.0d
 		}
 		{
-			id: "77E88A8EC020BB9E"
-			title: "Arma inicial · Bow"
-			icon: "minecraft:bow"
-			x: 4d
-			y: -4d
+			dependencies: ["7496BD1FAD357ACE"]
 			description: [
 				"Consulte o JEI para ver as fontes e opções de uso desse item no pack."
 				"Dano de longe com arco longo. Dispare de uma posição com visão do alvo e deixe uma saída para recarregar."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Arco longo composto. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "minecraft:bow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "77E88A8EC020BB9E"
+			rewards: [{
+				id: "7CCC0C914803FC2E"
+				item: "minecraft:bone"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "07D09FC045EF6358"
-					type: "jornada:classe"
 					class_key: "archer"
+					id: "07D09FC045EF6358"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "6E7078EA00799793"
-					type: "item"
-					item: "minecraft:bow"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7CCC0C914803FC2E"
+					id: "6E7078EA00799793"
+					item: {
+						Count: 1
+						id: "minecraft:bow"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:arrow"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"7496BD1FAD357ACE"
-			]
+			title: "Arma inicial · Bow"
+			x: 4.0d
+			y: -4.0d
 		}
 		{
-			id: "20F6F824A7BD5238"
-			title: "Arma final · Arco longo de netherite"
-			icon: "archers:netherite_longbow"
-			x: 12d
-			y: -4d
+			dependencies: ["3E0EEBF288294B40"]
 			description: [
 				"Na bancada de ferraria, use Arco longo real, Netherite upgrade smithing template, Netherite ingot."
 				"Dano de longe com arco longo. Dispare de uma posição com visão do alvo e deixe uma saída para recarregar."
 				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+				"Leve uma reserva de flechas para testar o alcance da arma final. Complete a armadura e o treino antes de fechar a expedição."
 			]
+			icon: {
+				Count: 1
+				id: "archers:netherite_longbow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "20F6F824A7BD5238"
+			rewards: [{
+				count: 16
+				id: "0CF8A0E1573A877A"
+				item: "minecraft:arrow"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "793B1FBF6E1A8107"
-					type: "jornada:classe"
 					class_key: "archer"
+					id: "793B1FBF6E1A8107"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "709E8E2CF473CE68"
-					type: "item"
-					item: "archers:netherite_longbow"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "0CF8A0E1573A877A"
+					id: "709E8E2CF473CE68"
+					item: {
+						Count: 1
+						id: "archers:netherite_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:arrow"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"3E0EEBF288294B40"
-			]
+			title: "Arma final · Arco longo de netherite"
+			x: 12.0d
+			y: -4.0d
 		}
 		{
-			id: "7A61A7B061B09E20"
-			title: "Traje inicial · Túnica de arqueiro"
-			icon: "archers:archer_armor_chest"
-			x: 4d
-			y: 0d
+			dependencies: ["7496BD1FAD357ACE"]
 			description: [
 				"Na receita, separe Chain, Leather. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Capuz de arqueiro · Túnica de arqueiro · Calças de arqueiro · Botas de arqueiro."
+				"Separe o material do prêmio para começar uma peça de Túnica de ranger. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "archers:archer_armor_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7A61A7B061B09E20"
+			rewards: [{
+				id: "402438699565CD06"
+				item: "minecraft:rabbit_hide"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "76E886CAB08C92DC"
-					type: "jornada:classe"
 					class_key: "archer"
+					id: "76E886CAB08C92DC"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "7696F1C340C907E4"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:archer_armor_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "740518EC1A1DE219"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:archer_armor_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "28BFD24441D35C87"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:archer_armor_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "06D87E34D10C1FAD"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:archer_armor_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "402438699565CD06"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7496BD1FAD357ACE"
-			]
+			title: "Traje inicial · Túnica de arqueiro"
+			x: 4.0d
+			y: 0.0d
 		}
 		{
-			id: "7298D064003D6584"
-			title: "Traje de progressão · Túnica de ranger"
-			icon: "archers:ranger_armor_chest"
-			x: 8d
-			y: 0d
+			dependencies: ["7A61A7B061B09E20"]
 			description: [
 				"Na receita, separe Leather, Rabbit hide, Scute. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Capuz de ranger · Túnica de ranger · Calças de ranger · Botas de ranger."
+				"Prepare as peças que já tem antes de montar Túnica de ranger de netherite. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "archers:ranger_armor_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7298D064003D6584"
+			rewards: [{
+				count: 3
+				id: "71E50E2CC7B1F848"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "23FCE4E797B24860"
-					type: "jornada:classe"
 					class_key: "archer"
+					id: "23FCE4E797B24860"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "6417E6D663D76E2A"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:ranger_armor_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7583B9C4A7829A4A"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:ranger_armor_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7CCFDA0066009137"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:ranger_armor_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "78148AA0DE1A73CC"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:ranger_armor_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "71E50E2CC7B1F848"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7A61A7B061B09E20"
-			]
+			title: "Traje de progressão · Túnica de ranger"
+			x: 8.0d
+			y: 0.0d
 		}
 		{
-			id: "51604A9EA599984B"
-			title: "Traje de progressão · Túnica de ranger de netherite"
-			icon: "archers:netherite_ranger_armor_chest"
-			x: 12d
-			y: 0d
+			dependencies: ["7298D064003D6584"]
 			description: [
 				"Na bancada de ferraria, use Túnica de ranger, Netherite upgrade smithing template, Netherite ingot."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Capuz de ranger de netherite · Túnica de ranger de netherite · Calças de ranger de netherite · Botas de ranger de netherite."
+				"Prepare as peças que já tem antes de montar Túnica do Andarilho. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "archers:netherite_ranger_armor_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "51604A9EA599984B"
+			rewards: [{
+				count: 3
+				id: "705E2D138003E133"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "29C72020862C6CBE"
-					type: "jornada:classe"
 					class_key: "archer"
+					id: "29C72020862C6CBE"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "199B91AFC88871C1"
+					item: {
+						Count: 1
+						id: "archers:netherite_ranger_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:netherite_ranger_armor_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "50DDDAD275E074E1"
+					item: {
+						Count: 1
+						id: "archers:netherite_ranger_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:netherite_ranger_armor_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "77B514E59E63AE9A"
+					item: {
+						Count: 1
+						id: "archers:netherite_ranger_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:netherite_ranger_armor_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7FDDD8C37EAAAA7D"
+					item: {
+						Count: 1
+						id: "archers:netherite_ranger_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:netherite_ranger_armor_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "705E2D138003E133"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7298D064003D6584"
-			]
+			title: "Traje de progressão · Túnica de ranger de netherite"
+			x: 12.0d
+			y: 0.0d
 		}
 		{
-			id: "3CD036DBB79CD8AF"
-			title: "Traje final · Túnica do Andarilho"
-			icon: "armory_rpgs:strider_armor_chest"
-			x: 16d
-			y: 0d
+			dependencies: ["51604A9EA599984B"]
 			description: [
 				"Na bancada de ferraria, use Túnica de ranger de netherite, Modelo de Ferraria, Cristal Perdido do Dominador."
 				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
 				"Peças • Capuz do Andarilho · Túnica do Andarilho · Calças do Andarilho · Botas do Andarilho."
+				"Use a comida em um teste curto da proteção do conjunto. Combine a armadura com a arma final e oito nós para a última tarefa."
 			]
+			icon: {
+				Count: 1
+				id: "armory_rpgs:strider_armor_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3CD036DBB79CD8AF"
+			rewards: [{
+				count: 4
+				id: "7C97790BAAF3FE36"
+				item: "minecraft:cooked_salmon"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7932AA3B482EDFD3"
-					type: "jornada:classe"
 					class_key: "archer"
+					id: "7932AA3B482EDFD3"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "775111998094BD83"
+					item: {
+						Count: 1
+						id: "armory_rpgs:strider_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:strider_armor_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "4D6444CB21D66C7F"
+					item: {
+						Count: 1
+						id: "armory_rpgs:strider_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:strider_armor_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "791783FF1602ADCA"
+					item: {
+						Count: 1
+						id: "armory_rpgs:strider_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:strider_armor_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "2E7E11171EEF6DFD"
+					item: {
+						Count: 1
+						id: "armory_rpgs:strider_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:strider_armor_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "7C97790BAAF3FE36"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"51604A9EA599984B"
-			]
+			title: "Traje final · Túnica do Andarilho"
+			x: 16.0d
+			y: 0.0d
 		}
 		{
-			id: "73D32CB37DBAA0F5"
-			title: "Prepare sua bolsa"
-			icon: "minecraft:arrow"
-			x: 4d
-			y: 4d
+			dependencies: ["7496BD1FAD357ACE"]
 			description: [
 				"Separe os itens para esta especialização • Arrow ×16 · Aljava ×1."
 				"Leve o consumível ou equipamento indicado e organize um espaço livre para trocar de arma durante a luta."
 				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+				"Combine o sílex com penas e gravetos para repor as flechas usadas no treino. Leve a aljava e complete a arma indicada no primeiro combate."
 			]
+			icon: "minecraft:arrow"
+			id: "73D32CB37DBAA0F5"
+			rewards: [{
+				count: 2
+				id: "47C18650F8E29EE6"
+				item: "minecraft:flint"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "4447AAD8A7A68788"
-					type: "jornada:classe"
 					class_key: "archer"
+					id: "4447AAD8A7A68788"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7C58FA82FA2983F5"
-					type: "item"
-					item: "minecraft:arrow"
+					consume_items: false
 					count: 16L
-					consume_items: false
-				}
-				{
-					id: "18E024EAF5973AD4"
-					type: "item"
-					item: "archers:small_quiver"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "47C18650F8E29EE6"
-					type: "item"
+					id: "7C58FA82FA2983F5"
 					item: "minecraft:arrow"
-					count: 4
-					team_reward: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "18E024EAF5973AD4"
+					item: "archers:small_quiver"
+					type: "item"
 				}
 			]
-			dependencies: [
-				"7496BD1FAD357ACE"
-			]
+			title: "Prepare sua bolsa"
+			x: 4.0d
+			y: 4.0d
 		}
 		{
-			id: "691F44EA4B2A5BA2"
-			title: "Primeiro feitiço em campo"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers:item/spell_book/archer\"}}"
-			}
-			x: 8d
-			y: 4d
-			description: [
-				"Carregue o arco e teste Power Shot. Treine alternar um disparo comum e o especial quando o alvo estiver exposto."
-				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
-			]
-			tasks: [
-				{
-					id: "7F81A0BB6CBA6FF9"
-					type: "jornada:classe"
-					class_key: "archer"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "74A8BEB3D12CD54C"
-					type: "advancement"
-					advancement: "jornada:treino/archer"
-					title: "Lance o feitiço inicial"
-				}
-			]
-			rewards: [
-				{
-					id: "248FE512077B7E29"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 4
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"73D32CB37DBAA0F5"
 				"3E0EEBF288294B40"
 			]
+			description: [
+				"Carregue o arco e teste Power Shot. Treine alternar um disparo comum e o especial quando o alvo estiver exposto."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+				"Reponha a munição gasta no treino. Depois invista nos quadrados do ramo até Aplique sua especialização registrar quatro nós."
+			]
+			id: "691F44EA4B2A5BA2"
+			rewards: [{
+				count: 12
+				id: "248FE512077B7E29"
+				item: "minecraft:arrow"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "archer"
+					id: "7F81A0BB6CBA6FF9"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
+				}
+				{
+					advancement: "jornada:treino/archer"
+					criterion: ""
+					id: "74A8BEB3D12CD54C"
+					title: "Lance o feitiço inicial"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro feitiço em campo"
+			x: 8.0d
+			y: 4.0d
 		}
 		{
-			id: "04B949BD82764AAC"
-			title: "Arma secundária · Arco longo real"
-			icon: "archers:royal_longbow"
-			x: 12d
-			y: -8d
+			dependencies: ["3E0EEBF288294B40"]
 			description: [
 				"Na receita, separe Diamond, Gold ingot, String. Veja as quantidades exatas no JEI."
 				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+				"Use as penas para repor materiais da aljava e teste a alternativa antes de trocar a arma principal."
 			]
+			icon: {
+				Count: 1
+				id: "archers:royal_longbow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "04B949BD82764AAC"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "577A4619615D46DF"
+				item: "minecraft:feather"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "11C14E7D1EC51F89"
-					type: "jornada:classe"
 					class_key: "archer"
+					id: "11C14E7D1EC51F89"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7E6DAE683BF68151"
-					type: "item"
-					item: "archers:royal_longbow"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "577A4619615D46DF"
+					id: "7E6DAE683BF68151"
+					item: {
+						Count: 1
+						id: "archers:royal_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"3E0EEBF288294B40"
-			]
-			optional: true
+			title: "Arma secundária · Arco longo real"
+			x: 12.0d
+			y: -8.0d
 		}
 		{
-			id: "7D5E29E3EDD23790"
-			title: "Joias e acessórios"
-			icon: "jewelry:topaz_ring"
-			x: 8d
-			y: 8d
+			dependencies: ["73D32CB37DBAA0F5"]
 			description: [
 				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
 				"Anel de topázio • Na receita, separe Topázio, Gold ingot. Veja as quantidades exatas no JEI."
 				"Colar de topázio • Na receita, separe Topázio, Gold ingot, String. Veja as quantidades exatas no JEI."
+				"Equipe a joia no slot compatível dos Curios e compare os efeitos. A próxima etapa de variantes pede a arma final."
 			]
+			icon: "jewelry:topaz_ring"
+			id: "7D5E29E3EDD23790"
+			optional: true
+			rewards: [{
+				id: "494849DA05B11B0C"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "75778BF2BC63E79F"
-					type: "jornada:classe"
 					class_key: "archer"
+					id: "75778BF2BC63E79F"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7A6E5B8D94B5874C"
-					type: "item"
-					item: "jewelry:topaz_ring"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "494849DA05B11B0C"
+					id: "7A6E5B8D94B5874C"
+					item: "jewelry:topaz_ring"
 					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"73D32CB37DBAA0F5"
-			]
-			optional: true
+			title: "Joias e acessórios"
+			x: 8.0d
+			y: 8.0d
 		}
 		{
-			id: "67F63C13E2C75DEB"
-			title: "Tesouros e variantes"
-			icon: "minecraft:amethyst_shard"
-			x: 16d
-			y: 8d
-			description: [
-				"Arco-Falcão Sunfury • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
-				"Túnica do Perseguidor das Fendas • Na bancada de ferraria, use Túnica de ranger, Modelo de Ferraria, Cristal Esquecido do Dominador."
-				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
-			]
-			tasks: [
-				{
-					id: "0103FAC4B2036BBF"
-					type: "jornada:classe"
-					class_key: "archer"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "7DEDF6A9665E69EA"
-					type: "checkmark"
-					title: "Escolha uma alternativa depois de consultar o JEI"
-				}
-			]
-			rewards: [
-				{
-					id: "1BC9761B8F04D5B2"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 2
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"7D5E29E3EDD23790"
 				"20F6F824A7BD5238"
 			]
-			optional: true
-		}
-		{
-			id: "6737D266F7E52D1D"
-			title: "Pronto para a expedição"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers:item/spell_book/archer\"}}"
-			}
-			x: 20d
-			y: 4d
 			description: [
-				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
-				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Arco-Falcão Sunfury • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Túnica do Perseguidor das Fendas • Na bancada de ferraria, use Túnica de ranger, Modelo de Ferraria, Cristal Esquecido do Dominador."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+				"Leve as quatro flechas de lentidão para testar controle de alvo à distância com a sua variante de arma."
 			]
+			icon: "minecraft:amethyst_shard"
+			id: "67F63C13E2C75DEB"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "1BC9761B8F04D5B2"
+				item: {
+					Count: 1
+					id: "minecraft:tipped_arrow"
+					tag: {
+						Potion: "minecraft:slowness"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "092AC7FE501D5772"
-					type: "jornada:classe"
 					class_key: "archer"
-					nodes: 8
-					title: "Desbloqueie 8 nós do ramo"
+					id: "0103FAC4B2036BBF"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7FC64E978AD19E1D"
+					id: "7DEDF6A9665E69EA"
+					title: "Escolha uma alternativa depois de consultar o JEI"
 					type: "checkmark"
-					title: "Revise o equipamento e faça um teste de combate"
 				}
 			]
-			rewards: [
-				{
-					id: "7904386354CCA273"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "01AC8BF068F2C319"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-			]
+			title: "Tesouros e variantes"
+			x: 16.0d
+			y: 8.0d
+		}
+		{
 			dependencies: [
 				"20F6F824A7BD5238"
 				"3CD036DBB79CD8AF"
 				"6CB931788C91935F"
 			]
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Leve a provisão para uma expedição ou arena ainda pendente e teste o conjunto completo com sua segunda configuração, se tiver uma."
+			]
+			id: "6737D266F7E52D1D"
 			optional: true
+			rewards: [{
+				count: 8
+				id: "7904386354CCA273"
+				item: "minecraft:spectral_arrow"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "archer"
+					id: "092AC7FE501D5772"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+					type: "jornada:classe"
+				}
+				{
+					id: "7FC64E978AD19E1D"
+					title: "Revise o equipamento e faça um teste de combate"
+					type: "checkmark"
+				}
+			]
+			title: "Pronto para a expedição"
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			id: "17C504371EAF3090"
+			title: "Preparação · Vigia de longo alcance"
+			icon: "minecraft:arrow"
+			description: [
+				"Cubra a retirada com o arco. Use duas posições para evitar bloquear o tiro do outro arqueiro. Marque a volta antes de gastar os consumíveis da primeira saída."
+			]
+			x: 28
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"7496BD1FAD357ACE"
+			]
+			tasks: [
+				{
+					id: "4C39974DFA4E166E"
+					type: "jornada:classe"
+					class_key: "archer"
+					nodes: 1
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "07464042BE9C15EA"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					consume_items: false
+				}
+				{
+					id: "1325E9BD7E1467DE"
+					type: "item"
+					item: "minecraft:torch"
+					count: 6
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3B4115C5533B9B88"
+					type: "item"
+					item: "minecraft:flint"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "683CC9974296CCCD"
+			title: "Patrulha · Vigia de longo alcance"
+			icon: "archers:composite_longbow"
+			description: [
+				"Cubra a retirada com o arco. Use duas posições para evitar bloquear o tiro do outro arqueiro. A patrulha registra os abates da equipe. O resgate depende dos nós do seu próprio ramo."
+			]
+			x: 28
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"691F44EA4B2A5BA2"
+				"17C504371EAF3090"
+			]
+			tasks: [
+				{
+					id: "09FE46D2A845E45D"
+					type: "jornada:classe"
+					class_key: "archer"
+					nodes: 4
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "3C8F9D718E7F2555"
+					type: "item"
+					item: "archers:composite_longbow"
+					count: 1
+					consume_items: false
+				}
+				{
+					id: "0A279900510F9918"
+					type: "kill"
+					entity: "minecraft:skeleton"
+					value: 6
+				}
+			]
+			rewards: [
+				{
+					id: "40C8E0E2D5FAF957"
+					type: "item"
+					item: "minecraft:spectral_arrow"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "42E7BB12D2577BF5"
+			title: "Expedição em grupo · Vigia de longo alcance"
+			icon: "minecraft:golden_carrot"
+			description: [
+				"Cubra a retirada com o arco. Use duas posições para evitar bloquear o tiro do outro arqueiro. Prepare uma segunda expedição com outra formação de aliados. Use o prêmio para manter o arsenal, a cura ou a munição da sua função."
+			]
+			x: 28
+			y: 1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"683CC9974296CCCD"
+				"6CB931788C91935F"
+				"12572120C04B92F7"
+			]
+			tasks: [
+				{
+					id: "10DB4D1C19F427DB"
+					type: "jornada:classe"
+					class_key: "archer"
+					nodes: 8
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "3C27B038F582AF5B"
+					type: "kill"
+					entity: "minecraft:skeleton"
+					value: 10
+				}
+				{
+					id: "0DC52CF30AFAD3E3"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "094BDC912A643C3B"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 10
+					team_reward: false
+				}
+				{
+					id: "49CE110E49A7BD4D"
+					type: "item"
+					item: "minecraft:spectral_arrow"
+					count: 6
+					team_reward: false
+				}
+			]
 		}
 	]
-	default_quest_shape: "square"
+	tags: ["jornada_archer"]
+	title: "Arqueiro"
 }

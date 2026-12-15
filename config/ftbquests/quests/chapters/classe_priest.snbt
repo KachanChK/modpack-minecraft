@@ -1,812 +1,1041 @@
 {
-	id: "6C41158E6E56C8E8"
-	group: "7CF3FC8480127E2A"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
 	filename: "classe_priest"
-	title: "Sacerdote"
-	tags: [
-		"jornada_priest"
-	]
-	icon: {
-		id: "spell_engine:spell_book"
-		tag: "{spell_engine:{item_model:\"paladins:item/spell_book/priest\"}}"
-	}
+	group: "7CF3FC8480127E2A"
+	id: "6C41158E6E56C8E8"
 	order_index: 4
+	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "53E2CBEEA97AF8B9"
-			title: "Primeiro ponto"
 			description: [
 				"Cura à distância. Mantenha visão do grupo e separe uma reserva de runas antes de enfrentar chefes."
 				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
 				"Rota de armas • Varinha de acólito → Varinha sagrada → Cajado sagrado → Cajado sagrado de netherite."
 				"Guarde o livro de Sacerdote nos Curios. O primeiro feitiço do livro é holy beam."
+				"Equipe o livro nos Curios e use os insumos na primeira arma ou na bolsa. Siga primeiro por Arma inicial."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"paladins:item/spell_book/priest\"}}"
-			}
-			x: 0d
-			y: 0d
-			tasks: [
-				{
-					id: "3554973C84D6DD92"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "priest"
-					nodes: 1
-				}
-			]
-			rewards: [
-				{
-					id: "3449653D843F6BB5"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
+			id: "53E2CBEEA97AF8B9"
+			rewards: [{
+				count: 2
+				id: "3449653D843F6BB5"
+				item: "runes:healing_stone"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "priest"
+				id: "3554973C84D6DD92"
+				nodes: 1
+				title: "Invista no quadrado inicial"
+				type: "jornada:classe"
+			}]
+			title: "Primeiro ponto"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "4900BE778A04E1EC"
-			title: "Arma inicial · Varinha de acólito"
+			dependencies: ["53E2CBEEA97AF8B9"]
 			description: [
 				"Na receita, separe Stick, String. Veja as quantidades exatas no JEI."
 				"Cura à distância. Mantenha visão do grupo e separe uma reserva de runas antes de enfrentar chefes."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Varinha sagrada. O JEI mostra os outros ingredientes e as opções da receita."
 			]
-			icon: "paladins:acolyte_wand"
-			x: 4d
-			y: -4d
-			tasks: [
-				{
-					id: "7498ED0D68AEB50E"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "priest"
-					nodes: 1
+			icon: {
+				Count: 1
+				id: "paladins:acolyte_wand"
+				tag: {
+					Damage: 0
 				}
-				{
-					id: "68B3E4758572B65A"
-					type: "item"
-					item: "paladins:acolyte_wand"
-					count: 1L
-					consume_items: false
-				}
-			]
+			}
+			id: "4900BE778A04E1EC"
 			rewards: [
+				{
+					id: "7677BBC264098158"
+					item: "minecraft:gold_ingot"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "29D53357197EF7ED"
 					type: "xp"
-					xp: 25
-				}
-				{
-					id: "7677BBC264098158"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-				{
-					id: "78FFEBBEB315B6CD"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
+					xp: 15
 				}
 			]
-			dependencies: [
-				"53E2CBEEA97AF8B9"
+			tasks: [
+				{
+					class_key: "priest"
+					id: "7498ED0D68AEB50E"
+					nodes: 1
+					title: "Invista no quadrado inicial"
+					type: "jornada:classe"
+				}
+				{
+					consume_items: false
+					id: "68B3E4758572B65A"
+					item: {
+						Count: 1
+						id: "paladins:acolyte_wand"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
 			]
+			title: "Arma inicial · Varinha de acólito"
+			x: 4.0d
+			y: -4.0d
 		}
 		{
-			id: "78E52F7EF881C3BC"
-			title: "Aplique sua especialização"
+			dependencies: ["794A17BD7E6DBD96"]
 			description: [
 				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
 				"Canalize Holy Beam em segurança. Em grupo, acompanhe a linha de visão de um aliado em movimento."
 				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+				"Teste a nova habilidade com a poção à mão e acumule oito nós para Domínio do ramo."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"paladins:item/spell_book/priest\"}}"
-			}
-			x: 12d
-			y: 4d
-			tasks: [
-				{
-					id: "7409CECF69A03719"
-					type: "jornada:classe"
-					title: "Invista em 4 nós deste ramo"
-					class_key: "priest"
-					nodes: 4
+			id: "78E52F7EF881C3BC"
+			rewards: [{
+				id: "78EF368BAA074722"
+				item: {
+					Count: 1
+					id: "minecraft:splash_potion"
+					tag: {
+						Potion: "minecraft:healing"
+					}
 				}
-			]
-			rewards: [
-				{
-					id: "78EF368BAA074722"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-				{
-					id: "31195F2A710EE9D5"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"794A17BD7E6DBD96"
-			]
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "priest"
+				id: "7409CECF69A03719"
+				nodes: 4
+				title: "Invista em 4 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Aplique sua especialização"
+			x: 12.0d
+			y: 4.0d
 		}
 		{
-			id: "770062D29A4389C7"
-			title: "Domínio do ramo"
+			dependencies: ["78E52F7EF881C3BC"]
 			description: [
 				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
 				"Cura à distância. Mantenha visão do grupo e separe uma reserva de runas antes de enfrentar chefes."
 				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+				"Reserve as runas para o primeiro teste em arena. Complete as linhas de arma e traje para fechar Pronto para a expedição."
+			]
+			id: "770062D29A4389C7"
+			rewards: [{
+				count: 6
+				id: "7607350399A7D0F3"
+				item: "runes:healing_stone"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "priest"
+				id: "735405072BB689A0"
+				nodes: 8
+				title: "Invista em 8 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Domínio do ramo"
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4900BE778A04E1EC"]
+			description: [
+				"Na receita, separe Gold ingot, Iron ingot. Veja as quantidades exatas no JEI."
+				"Cura à distância. Mantenha visão do grupo e separe uma reserva de runas antes de enfrentar chefes."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Cajado sagrado. O JEI mostra os outros ingredientes e as opções da receita."
 			]
 			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"paladins:item/spell_book/priest\"}}"
+				Count: 1
+				id: "paladins:holy_wand"
+				tag: {
+					Damage: 0
+				}
 			}
-			x: 16d
-			y: 4d
-			tasks: [
-				{
-					id: "735405072BB689A0"
-					type: "jornada:classe"
-					title: "Invista em 8 nós deste ramo"
-					class_key: "priest"
-					nodes: 8
-				}
-			]
-			rewards: [
-				{
-					id: "7607350399A7D0F3"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "0765CE06ED476FE5"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 6
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"78E52F7EF881C3BC"
-			]
-		}
-		{
 			id: "741367F22FF1BD4A"
-			title: "Arma intermediária · Varinha sagrada"
-			icon: "paladins:holy_wand"
-			x: 8d
-			y: -4d
-			description: [
-				"Na receita, separe Gold ingot, Iron ingot. Veja as quantidades exatas no JEI."
-				"Cura à distância. Mantenha visão do grupo e separe uma reserva de runas antes de enfrentar chefes."
-				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
-			]
+			rewards: [{
+				id: "2443B1A2B699300C"
+				item: "minecraft:iron_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
+					class_key: "priest"
 					id: "19A93E212AB01464"
-					type: "jornada:classe"
-					class_key: "priest"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7B7D3174F86D1233"
-					type: "item"
-					item: "paladins:holy_wand"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "2443B1A2B699300C"
+					id: "7B7D3174F86D1233"
+					item: {
+						Count: 1
+						id: "paladins:holy_wand"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"4900BE778A04E1EC"
-			]
+			title: "Arma intermediária · Varinha sagrada"
+			x: 8.0d
+			y: -4.0d
 		}
 		{
-			id: "1D6E4A5167CD18A8"
-			title: "Arma intermediária · Cajado sagrado"
-			icon: "paladins:holy_staff"
-			x: 12d
-			y: -4d
+			dependencies: ["741367F22FF1BD4A"]
 			description: [
 				"Na receita, separe Gold ingot, Iron ingot. Veja as quantidades exatas no JEI."
 				"Cura à distância. Mantenha visão do grupo e separe uma reserva de runas antes de enfrentar chefes."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Reserve o ouro para a liga de netherita. Guarde a arma-base e reúna os detritos e o molde para Cajado sagrado de netherite."
 			]
+			icon: {
+				Count: 1
+				id: "paladins:holy_staff"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1D6E4A5167CD18A8"
+			rewards: [{
+				count: 2
+				id: "7981CD5265DAAEBE"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "716191828C8FAC87"
-					type: "jornada:classe"
 					class_key: "priest"
+					id: "716191828C8FAC87"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "714CB61A6877A9D8"
-					type: "item"
-					item: "paladins:holy_staff"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7981CD5265DAAEBE"
+					id: "714CB61A6877A9D8"
+					item: {
+						Count: 1
+						id: "paladins:holy_staff"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"741367F22FF1BD4A"
-			]
+			title: "Arma intermediária · Cajado sagrado"
+			x: 12.0d
+			y: -4.0d
 		}
 		{
-			id: "32D8D3B1DBBC4763"
-			title: "Arma final · Cajado sagrado de netherite"
-			icon: "paladins:netherite_holy_staff"
-			x: 16d
-			y: -4d
+			dependencies: ["1D6E4A5167CD18A8"]
 			description: [
 				"Na bancada de ferraria, use Cajado sagrado de diamante, Netherite upgrade smithing template, Netherite ingot."
 				"Cura à distância. Mantenha visão do grupo e separe uma reserva de runas antes de enfrentar chefes."
 				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+				"Separe uma reserva da runa do seu ramo para testar a arma final. Confira se o livro equipado corresponde à arma."
 			]
+			icon: {
+				Count: 1
+				id: "paladins:netherite_holy_staff"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "32D8D3B1DBBC4763"
+			rewards: [{
+				count: 5
+				id: "7BDF0100675EA4A5"
+				item: "runes:healing_stone"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "733043B620C6350D"
-					type: "jornada:classe"
 					class_key: "priest"
+					id: "733043B620C6350D"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "0F5A69A75CF75534"
-					type: "item"
-					item: "paladins:netherite_holy_staff"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7BDF0100675EA4A5"
+					id: "0F5A69A75CF75534"
+					item: {
+						Count: 1
+						id: "paladins:netherite_holy_staff"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"1D6E4A5167CD18A8"
-			]
+			title: "Arma final · Cajado sagrado de netherite"
+			x: 16.0d
+			y: -4.0d
 		}
 		{
-			id: "7BAAE3481334D12E"
-			title: "Traje inicial · Vestuário de sacerdote"
-			icon: "paladins:priest_robe_chest"
-			x: 4d
-			y: 0d
+			dependencies: ["53E2CBEEA97AF8B9"]
 			description: [
 				"Na receita, separe Chain. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Gola de sacerdote · Vestuário de sacerdote · Calças de sacerdote · Botas de sacerdote."
+				"Separe o material do prêmio para começar uma peça de Vestuário de prior. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "paladins:priest_robe_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7BAAE3481334D12E"
+			rewards: [{
+				id: "1C7D91D04D30BFDE"
+				item: "minecraft:white_wool"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "71F87F86D49ED8A2"
-					type: "jornada:classe"
 					class_key: "priest"
+					id: "71F87F86D49ED8A2"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "777E644757B4D8A1"
+					item: {
+						Count: 1
+						id: "paladins:priest_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "paladins:priest_robe_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "592F197EE4C141DB"
+					item: {
+						Count: 1
+						id: "paladins:priest_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "paladins:priest_robe_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "0814C024317F749F"
+					item: {
+						Count: 1
+						id: "paladins:priest_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "paladins:priest_robe_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "47B80A36A3A39CD1"
+					item: {
+						Count: 1
+						id: "paladins:priest_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "paladins:priest_robe_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "1C7D91D04D30BFDE"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"53E2CBEEA97AF8B9"
-			]
+			title: "Traje inicial · Vestuário de sacerdote"
+			x: 4.0d
+			y: 0.0d
 		}
 		{
-			id: "70CFD03D257524C8"
-			title: "Traje de progressão · Vestuário de prior"
-			icon: "paladins:prior_robe_chest"
-			x: 8d
-			y: 0d
+			dependencies: ["7BAAE3481334D12E"]
 			description: [
 				"Na receita, separe Gold ingot, Ghast tear. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Gola de prior · Vestuário de prior · Calças de prior · Botas de prior."
+				"Prepare as peças que já tem antes de montar Vestuário de prior de netherite. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "paladins:prior_robe_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "70CFD03D257524C8"
+			rewards: [{
+				count: 3
+				id: "7B4FA34D85BD3CC1"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "74B25D1781D185A4"
-					type: "jornada:classe"
 					class_key: "priest"
+					id: "74B25D1781D185A4"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "6B1F8B68AF58069E"
+					item: {
+						Count: 1
+						id: "paladins:prior_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "paladins:prior_robe_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "3A0D5157E851BA51"
+					item: {
+						Count: 1
+						id: "paladins:prior_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "paladins:prior_robe_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "72C1752221DE8ED3"
+					item: {
+						Count: 1
+						id: "paladins:prior_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "paladins:prior_robe_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "11E2CF87414DABB0"
+					item: {
+						Count: 1
+						id: "paladins:prior_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "paladins:prior_robe_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "7B4FA34D85BD3CC1"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7BAAE3481334D12E"
-			]
+			title: "Traje de progressão · Vestuário de prior"
+			x: 8.0d
+			y: 0.0d
 		}
 		{
-			id: "7AEB781A284F105A"
-			title: "Traje de progressão · Vestuário de prior de netherite"
-			icon: "paladins:netherite_prior_robe_chest"
-			x: 12d
-			y: 0d
+			dependencies: ["70CFD03D257524C8"]
 			description: [
 				"Na bancada de ferraria, use Vestuário de prior, Netherite upgrade smithing template, Netherite ingot."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Gola de prior de netherite · Vestuário de prior de netherite · Calças de prior de netherite · Botas de prior de netherite."
+				"Prepare as peças que já tem antes de montar Vestimenta do Avatar. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "paladins:netherite_prior_robe_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7AEB781A284F105A"
+			rewards: [{
+				count: 3
+				id: "5A9F7F97EC64E9BD"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "39ED11D051C68706"
-					type: "jornada:classe"
 					class_key: "priest"
+					id: "39ED11D051C68706"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "0C286203B91386DA"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "paladins:netherite_prior_robe_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7DC047407AD9116A"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "paladins:netherite_prior_robe_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "5D8BA769A28C6550"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "paladins:netherite_prior_robe_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7A1F1E0E6D4B0DE8"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "paladins:netherite_prior_robe_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "5A9F7F97EC64E9BD"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"70CFD03D257524C8"
-			]
+			title: "Traje de progressão · Vestuário de prior de netherite"
+			x: 12.0d
+			y: 0.0d
 		}
 		{
-			id: "78017B107CC58DA0"
-			title: "Traje final · Vestimenta do Avatar"
-			icon: "armory_rpgs:avatar_robe_chest"
-			x: 16d
-			y: 0d
+			dependencies: ["7AEB781A284F105A"]
 			description: [
 				"Na bancada de ferraria, use Vestuário de prior de netherite, Modelo de Ferraria, Cristal Perdido do Redentor."
 				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
 				"Peças • Capuz do Avatar · Vestimenta do Avatar · Calções do Avatar · Botas do Avatar."
+				"Use a comida em um teste curto da proteção do conjunto. Combine a armadura com a arma final e oito nós para a última tarefa."
 			]
+			icon: {
+				Count: 1
+				id: "armory_rpgs:avatar_robe_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "78017B107CC58DA0"
+			rewards: [{
+				count: 5
+				id: "721C232F617ADA62"
+				item: "minecraft:baked_potato"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7CA245CC2DAD536D"
-					type: "jornada:classe"
 					class_key: "priest"
+					id: "7CA245CC2DAD536D"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "776CA4F0DF8A83C7"
+					item: {
+						Count: 1
+						id: "armory_rpgs:avatar_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:avatar_robe_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "75225D380BAE71C2"
+					item: {
+						Count: 1
+						id: "armory_rpgs:avatar_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:avatar_robe_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7A17AEB871CB9E72"
+					item: {
+						Count: 1
+						id: "armory_rpgs:avatar_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:avatar_robe_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "75D924404146A9B1"
+					item: {
+						Count: 1
+						id: "armory_rpgs:avatar_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:avatar_robe_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "721C232F617ADA62"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7AEB781A284F105A"
-			]
+			title: "Traje final · Vestimenta do Avatar"
+			x: 16.0d
+			y: 0.0d
 		}
 		{
-			id: "66E3643BD7929EFB"
-			title: "Prepare sua bolsa"
-			icon: "runes:healing_stone"
-			x: 4d
-			y: 4d
+			dependencies: ["53E2CBEEA97AF8B9"]
 			description: [
 				"Separe os itens para esta especialização • Runa de cura ×6 · Bolsa de Runas ×1."
 				"Use a bolsa para guardar reagentes. Confira a runa indicada em cada magia no livro."
 				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+				"Use o XP para recuperar parte dos níveis de vinculação. Coloque na bolsa as runas que você reuniu e prepare o primeiro combate."
 			]
+			icon: "runes:healing_stone"
+			id: "66E3643BD7929EFB"
+			rewards: [{
+				count: 2
+				id: "745B0073EFADBE66"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "77F432D4EB9926A7"
-					type: "jornada:classe"
 					class_key: "priest"
+					id: "77F432D4EB9926A7"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7D4BAC90CCD31571"
-					type: "item"
-					item: "runes:healing_stone"
+					consume_items: false
 					count: 6L
-					consume_items: false
+					id: "7D4BAC90CCD31571"
+					item: "runes:healing_stone"
+					type: "item"
 				}
 				{
+					consume_items: false
 					id: "772E0238DC6F4E88"
-					type: "item"
 					item: "runes:small_rune_pouch"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "745B0073EFADBE66"
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"53E2CBEEA97AF8B9"
-			]
+			title: "Prepare sua bolsa"
+			x: 4.0d
+			y: 4.0d
 		}
 		{
-			id: "794A17BD7E6DBD96"
-			title: "Primeiro feitiço em campo"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"paladins:item/spell_book/priest\"}}"
-			}
-			x: 8d
-			y: 4d
-			description: [
-				"Canalize Holy Beam em segurança. Em grupo, acompanhe a linha de visão de um aliado em movimento."
-				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
-			]
-			tasks: [
-				{
-					id: "79E4705356B98F44"
-					type: "jornada:classe"
-					class_key: "priest"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "75E9BF49B8E43D7C"
-					type: "advancement"
-					advancement: "jornada:treino/priest"
-					title: "Lance o feitiço inicial"
-				}
-			]
-			rewards: [
-				{
-					id: "7B230581FD417500"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"66E3643BD7929EFB"
 				"4900BE778A04E1EC"
 			]
+			description: [
+				"Canalize Holy Beam em segurança. Em grupo, acompanhe a linha de visão de um aliado em movimento."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+				"Reponha a munição gasta no treino. Depois invista nos quadrados do ramo até Aplique sua especialização registrar quatro nós."
+			]
+			id: "794A17BD7E6DBD96"
+			rewards: [{
+				count: 4
+				id: "7B230581FD417500"
+				item: "runes:healing_stone"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "priest"
+					id: "79E4705356B98F44"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
+				}
+				{
+					advancement: "jornada:treino/priest"
+					criterion: ""
+					id: "75E9BF49B8E43D7C"
+					title: "Lance o feitiço inicial"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro feitiço em campo"
+			x: 8.0d
+			y: 4.0d
 		}
 		{
-			id: "04D37E095B6E5A16"
-			title: "Arma secundária · Varinha sagrada de netherite"
-			icon: "paladins:netherite_holy_wand"
-			x: 12d
-			y: -8d
+			dependencies: ["4900BE778A04E1EC"]
 			description: [
 				"Na bancada de ferraria, use Varinha sagrada de diamante, Netherite upgrade smithing template, Netherite ingot."
 				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+				"Use três runas do ramo para comparar a arma secundária com a principal usando o mesmo livro."
 			]
+			icon: {
+				Count: 1
+				id: "paladins:netherite_holy_wand"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "04D37E095B6E5A16"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "3047146B2036FC63"
+				item: "runes:healing_stone"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "5131AC5920A95D36"
-					type: "jornada:classe"
 					class_key: "priest"
+					id: "5131AC5920A95D36"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7089E708CE703C90"
-					type: "item"
-					item: "paladins:netherite_holy_wand"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "3047146B2036FC63"
+					id: "7089E708CE703C90"
+					item: {
+						Count: 1
+						id: "paladins:netherite_holy_wand"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"4900BE778A04E1EC"
-			]
-			optional: true
+			title: "Arma secundária · Varinha sagrada de netherite"
+			x: 12.0d
+			y: -8.0d
 		}
 		{
-			id: "71AD192C48C3F54D"
-			title: "Joias e acessórios"
-			icon: "jewelry:emerald_necklace"
-			x: 8d
-			y: 8d
+			dependencies: ["66E3643BD7929EFB"]
 			description: [
 				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
 				"Colar de esmeralda • Na receita, separe Emerald, Gold ingot, String. Veja as quantidades exatas no JEI."
 				"Abraço de anett • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Equipe a joia no slot compatível dos Curios e compare os efeitos. A próxima etapa de variantes pede a arma final."
 			]
+			icon: "jewelry:emerald_necklace"
+			id: "71AD192C48C3F54D"
+			optional: true
+			rewards: [{
+				id: "6D72573BB8B28B4D"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "1E912A8522F96C4E"
-					type: "jornada:classe"
 					class_key: "priest"
+					id: "1E912A8522F96C4E"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "6C33512233A2D1B7"
-					type: "item"
-					item: "jewelry:emerald_necklace"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "6D72573BB8B28B4D"
+					id: "6C33512233A2D1B7"
+					item: "jewelry:emerald_necklace"
 					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"66E3643BD7929EFB"
-			]
-			optional: true
+			title: "Joias e acessórios"
+			x: 8.0d
+			y: 8.0d
 		}
 		{
-			id: "571C4CC1244BDFB7"
-			title: "Tesouros e variantes"
-			icon: "minecraft:amethyst_shard"
-			x: 16d
-			y: 8d
-			description: [
-				"Vestimenta da Absolvição • Na bancada de ferraria, use Vestuário de prior de netherite, Modelo de Ferraria, Cristal Esquecido do Redentor."
-				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
-			]
-			tasks: [
-				{
-					id: "78E8B0206BFFEC15"
-					type: "jornada:classe"
-					class_key: "priest"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "71925A8E435E1C94"
-					type: "checkmark"
-					title: "Escolha uma alternativa depois de consultar o JEI"
-				}
-			]
-			rewards: [
-				{
-					id: "7335F8B42E86CD30"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 2
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"71AD192C48C3F54D"
 				"32D8D3B1DBBC4763"
 			]
-			optional: true
-		}
-		{
-			id: "7F798B45CF6830FD"
-			title: "Pronto para a expedição"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"paladins:item/spell_book/priest\"}}"
-			}
-			x: 20d
-			y: 4d
 			description: [
-				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
-				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Vestimenta da Absolvição • Na bancada de ferraria, use Vestuário de prior de netherite, Modelo de Ferraria, Cristal Esquecido do Redentor."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+				"Reserve o lápis para testar novos encantamentos no equipamento que combina com a variante."
 			]
+			icon: "minecraft:amethyst_shard"
+			id: "571C4CC1244BDFB7"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "7335F8B42E86CD30"
+				item: "minecraft:lapis_lazuli"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "77A5538394DBFA67"
-					type: "jornada:classe"
 					class_key: "priest"
-					nodes: 8
-					title: "Desbloqueie 8 nós do ramo"
+					id: "78E8B0206BFFEC15"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "72EB7EFAFDB17512"
+					id: "71925A8E435E1C94"
+					title: "Escolha uma alternativa depois de consultar o JEI"
 					type: "checkmark"
-					title: "Revise o equipamento e faça um teste de combate"
 				}
 			]
-			rewards: [
-				{
-					id: "663D8FAC57D06018"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "64C31D29898B0C7A"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-			]
+			title: "Tesouros e variantes"
+			x: 16.0d
+			y: 8.0d
+		}
+		{
 			dependencies: [
 				"32D8D3B1DBBC4763"
 				"78017B107CC58DA0"
 				"770062D29A4389C7"
 			]
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Leve a poção arremessável para apoiar aliados próximos entre as fases da arena."
+			]
+			id: "7F798B45CF6830FD"
 			optional: true
+			rewards: [{
+				id: "663D8FAC57D06018"
+				item: {
+					Count: 1
+					id: "minecraft:splash_potion"
+					tag: {
+						Potion: "minecraft:regeneration"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "priest"
+					id: "77A5538394DBFA67"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+					type: "jornada:classe"
+				}
+				{
+					id: "72EB7EFAFDB17512"
+					title: "Revise o equipamento e faça um teste de combate"
+					type: "checkmark"
+				}
+			]
+			title: "Pronto para a expedição"
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			id: "50FBA8A518401DA3"
+			title: "Preparação · Posto de cura móvel"
+			icon: "runes:healing_stone"
+			description: [
+				"Cure de um ângulo livre e preserve linha de visão quando o grupo recuar da zona anunciada. Marque a volta antes de gastar os consumíveis da primeira saída."
+			]
+			x: 28
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"53E2CBEEA97AF8B9"
+			]
+			tasks: [
+				{
+					id: "6A9ADE726C78C8C8"
+					type: "jornada:classe"
+					class_key: "priest"
+					nodes: 1
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "49B92EFF9A67F34D"
+					type: "item"
+					item: "runes:healing_stone"
+					count: 2
+					consume_items: false
+				}
+				{
+					id: "3609352B48AD6DA3"
+					type: "item"
+					item: "minecraft:torch"
+					count: 6
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0822F6F699480F35"
+					type: "item"
+					item: "minecraft:cooked_chicken"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "54776F6B784CD3D8"
+			title: "Patrulha · Posto de cura móvel"
+			icon: "paladins:acolyte_wand"
+			description: [
+				"Cure de um ângulo livre e preserve linha de visão quando o grupo recuar da zona anunciada. A patrulha registra os abates da equipe. O resgate depende dos nós do seu próprio ramo."
+			]
+			x: 28
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"794A17BD7E6DBD96"
+				"50FBA8A518401DA3"
+			]
+			tasks: [
+				{
+					id: "380F2B5C4CC625F1"
+					type: "jornada:classe"
+					class_key: "priest"
+					nodes: 4
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "092CB2962232F035"
+					type: "item"
+					item: "paladins:acolyte_wand"
+					count: 1
+					consume_items: false
+				}
+				{
+					id: "208C687472EC0413"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 6
+				}
+			]
+			rewards: [
+				{
+					id: "0240D1ED0B7A1BEE"
+					type: "item"
+					item: {
+						id: "minecraft:splash_potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:regeneration"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0D0F61A6D81EF060"
+			title: "Expedição em grupo · Posto de cura móvel"
+			icon: "minecraft:golden_carrot"
+			description: [
+				"Cure de um ângulo livre e preserve linha de visão quando o grupo recuar da zona anunciada. Prepare uma segunda expedição com outra formação de aliados. Use o prêmio para manter o arsenal, a cura ou a munição da sua função."
+			]
+			x: 28
+			y: 1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"54776F6B784CD3D8"
+				"770062D29A4389C7"
+				"776860E9581D5E81"
+			]
+			tasks: [
+				{
+					id: "0089B0AFFED52AC7"
+					type: "jornada:classe"
+					class_key: "priest"
+					nodes: 8
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "61F857083799EAD4"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 10
+				}
+				{
+					id: "757A84E0FBCC9E09"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "37DF7C4AE2D6B49E"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "2E5F60841340EA27"
+					type: "item"
+					item: {
+						id: "minecraft:splash_potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:regeneration"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
 		}
 	]
-	default_quest_shape: "square"
+	tags: ["jornada_priest"]
+	title: "Sacerdote"
 }

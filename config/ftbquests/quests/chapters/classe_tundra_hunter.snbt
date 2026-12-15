@@ -1,772 +1,995 @@
 {
-	id: "664EEB3600A8A3E3"
-	group: "7CF3FC8480127E2A"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
 	filename: "classe_tundra_hunter"
-	title: "Caçador da tundra"
-	tags: [
-		"jornada_tundra_hunter"
-	]
-	icon: {
-		id: "spell_engine:spell_book"
-		tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/tundra_hunter\"}}"
-	}
+	group: "7CF3FC8480127E2A"
+	id: "664EEB3600A8A3E3"
 	order_index: 10
+	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "78E99312584A9220"
-			title: "Primeiro ponto"
 			description: [
 				"Tiro de controle. Escolha alvos móveis e abra espaço entre eles e os aliados com ataques congelantes."
 				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
 				"Rota de armas • Bow → Arco longo composto → Arco longo de netherite."
 				"Guarde o livro de Caçador da tundra nos Curios. O primeiro feitiço do livro é frozen shot."
+				"Equipe o livro nos Curios e use os insumos na primeira arma ou na bolsa. Siga primeiro por Arma inicial."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/tundra_hunter\"}}"
-			}
-			x: 0d
-			y: 0d
-			tasks: [
-				{
-					id: "74B71EE349371823"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "tundra_hunter"
-					nodes: 1
-				}
-			]
-			rewards: [
-				{
-					id: "7F1ED603220F4F70"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 24
-					team_reward: false
-				}
-			]
+			id: "78E99312584A9220"
+			rewards: [{
+				count: 3
+				id: "7F1ED603220F4F70"
+				item: "minecraft:feather"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "tundra_hunter"
+				id: "74B71EE349371823"
+				nodes: 1
+				title: "Invista no quadrado inicial"
+				type: "jornada:classe"
+			}]
+			title: "Primeiro ponto"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "608EC331DB6F8ECF"
-			title: "Arma intermediária · Arco longo composto"
+			dependencies: ["2C82C304160018B6"]
 			description: [
 				"Na receita, separe Stick, Bone, String. Veja as quantidades exatas no JEI."
 				"Tiro de controle. Escolha alvos móveis e abra espaço entre eles e os aliados com ataques congelantes."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para a etapa de Arco longo real, a arma que entra na ferraria para Arco longo de netherite. O JEI mostra os outros ingredientes e as opções da receita."
 			]
-			icon: "archers:composite_longbow"
-			x: 8d
-			y: -4d
-			tasks: [
-				{
-					id: "04C7844298B72F8C"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "tundra_hunter"
-					nodes: 1
+			icon: {
+				Count: 1
+				id: "archers:composite_longbow"
+				tag: {
+					Damage: 0
 				}
-				{
-					id: "311A62EEAF878187"
-					type: "item"
-					item: "archers:composite_longbow"
-					count: 1L
-					consume_items: false
-				}
-			]
+			}
+			id: "608EC331DB6F8ECF"
 			rewards: [
+				{
+					id: "4B110CAD2031D685"
+					item: "minecraft:gold_ingot"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "1B1CFB8C73C706E7"
 					type: "xp"
-					xp: 25
-				}
-				{
-					id: "4B110CAD2031D685"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-				{
-					id: "76795BCC0C61F53A"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
+					xp: 15
 				}
 			]
-			dependencies: [
-				"2C82C304160018B6"
+			tasks: [
+				{
+					class_key: "tundra_hunter"
+					id: "04C7844298B72F8C"
+					nodes: 1
+					title: "Invista no quadrado inicial"
+					type: "jornada:classe"
+				}
+				{
+					consume_items: false
+					id: "311A62EEAF878187"
+					item: {
+						Count: 1
+						id: "archers:composite_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
 			]
+			title: "Arma intermediária · Arco longo composto"
+			x: 8.0d
+			y: -4.0d
 		}
 		{
-			id: "31E0D194BA1E2902"
-			title: "Aplique sua especialização"
+			dependencies: ["2E88D408B5FA779E"]
 			description: [
 				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
 				"Use Frozen Shot contra um alvo em movimento. Compare atirar de longe e esperar o inimigo se aproximar para acertar."
 				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+				"Teste a nova habilidade com a poção à mão e acumule oito nós para Domínio do ramo."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/tundra_hunter\"}}"
-			}
-			x: 12d
-			y: 4d
-			tasks: [
-				{
-					id: "3A92D277AFA6EEAC"
-					type: "jornada:classe"
-					title: "Invista em 4 nós deste ramo"
-					class_key: "tundra_hunter"
-					nodes: 4
+			id: "31E0D194BA1E2902"
+			rewards: [{
+				id: "74877B63AF6FBBE7"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:slow_falling"
+					}
 				}
-			]
-			rewards: [
-				{
-					id: "74877B63AF6FBBE7"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-				{
-					id: "435470BCA707B501"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"2E88D408B5FA779E"
-			]
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "tundra_hunter"
+				id: "3A92D277AFA6EEAC"
+				nodes: 4
+				title: "Invista em 4 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Aplique sua especialização"
+			x: 12.0d
+			y: 4.0d
 		}
 		{
-			id: "72E99E46FB9FE8DE"
-			title: "Domínio do ramo"
+			dependencies: ["31E0D194BA1E2902"]
 			description: [
 				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
 				"Tiro de controle. Escolha alvos móveis e abra espaço entre eles e os aliados com ataques congelantes."
 				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+				"Use os níveis para reparar ou encantar na bigorna. Complete as linhas de arma e traje antes de Pronto para a expedição."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/tundra_hunter\"}}"
-			}
-			x: 16d
-			y: 4d
-			tasks: [
-				{
-					id: "77A4F13F637732A6"
-					type: "jornada:classe"
-					title: "Invista em 8 nós deste ramo"
-					class_key: "tundra_hunter"
-					nodes: 8
-				}
-			]
-			rewards: [
-				{
-					id: "02393264CA8F9BC0"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "7C7A2E1FC6041314"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 6
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"31E0D194BA1E2902"
-			]
+			id: "72E99E46FB9FE8DE"
+			rewards: [{
+				count: 4
+				id: "02393264CA8F9BC0"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "tundra_hunter"
+				id: "77A4F13F637732A6"
+				nodes: 8
+				title: "Invista em 8 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Domínio do ramo"
+			x: 16.0d
+			y: 4.0d
 		}
 		{
-			id: "2C82C304160018B6"
-			title: "Arma inicial · Bow"
-			icon: "minecraft:bow"
-			x: 4d
-			y: -4d
+			dependencies: ["78E99312584A9220"]
 			description: [
 				"Consulte o JEI para ver as fontes e opções de uso desse item no pack."
 				"Tiro de controle. Escolha alvos móveis e abra espaço entre eles e os aliados com ataques congelantes."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Arco longo composto. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "minecraft:bow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2C82C304160018B6"
+			rewards: [{
+				id: "71BE991E19406E39"
+				item: "minecraft:bone"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "1C57E1C2134C67B7"
-					type: "jornada:classe"
 					class_key: "tundra_hunter"
+					id: "1C57E1C2134C67B7"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "731CF067FBD0660F"
-					type: "item"
-					item: "minecraft:bow"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "71BE991E19406E39"
+					id: "731CF067FBD0660F"
+					item: {
+						Count: 1
+						id: "minecraft:bow"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:arrow"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"78E99312584A9220"
-			]
+			title: "Arma inicial · Bow"
+			x: 4.0d
+			y: -4.0d
 		}
 		{
-			id: "72C00E24964E788D"
-			title: "Arma final · Arco longo de netherite"
-			icon: "archers:netherite_longbow"
-			x: 12d
-			y: -4d
+			dependencies: ["608EC331DB6F8ECF"]
 			description: [
 				"Na bancada de ferraria, use Arco longo real, Netherite upgrade smithing template, Netherite ingot."
 				"Tiro de controle. Escolha alvos móveis e abra espaço entre eles e os aliados com ataques congelantes."
 				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+				"Leve uma reserva de flechas para testar o alcance da arma final. Complete a armadura e o treino antes de fechar a expedição."
 			]
+			icon: {
+				Count: 1
+				id: "archers:netherite_longbow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "72C00E24964E788D"
+			rewards: [{
+				count: 16
+				id: "7DE8D8E3073B8154"
+				item: "minecraft:arrow"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7A1F07E0F346BA29"
-					type: "jornada:classe"
 					class_key: "tundra_hunter"
+					id: "7A1F07E0F346BA29"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "03EE50FD9EDC94A2"
-					type: "item"
-					item: "archers:netherite_longbow"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7DE8D8E3073B8154"
+					id: "03EE50FD9EDC94A2"
+					item: {
+						Count: 1
+						id: "archers:netherite_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:arrow"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"608EC331DB6F8ECF"
-			]
+			title: "Arma final · Arco longo de netherite"
+			x: 12.0d
+			y: -4.0d
 		}
 		{
-			id: "4EA7AF5162A879EB"
-			title: "Traje inicial · Túnica de arqueiro"
-			icon: "archers:archer_armor_chest"
-			x: 4d
-			y: 0d
+			dependencies: ["78E99312584A9220"]
 			description: [
 				"Na receita, separe Chain, Leather. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Capuz de arqueiro · Túnica de arqueiro · Calças de arqueiro · Botas de arqueiro."
+				"Prepare as peças que já tem antes de montar Tundra Tunic. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "archers:archer_armor_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4EA7AF5162A879EB"
+			rewards: [{
+				count: 3
+				id: "0D393B307B3B4087"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "708F7C21EC25800C"
-					type: "jornada:classe"
 					class_key: "tundra_hunter"
+					id: "708F7C21EC25800C"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "7516001454FA8D12"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:archer_armor_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "0A4255701ADB0178"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:archer_armor_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "76FD7A7D47C31212"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:archer_armor_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "763CD85266B6E9B9"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:archer_armor_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "0D393B307B3B4087"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"78E99312584A9220"
-			]
+			title: "Traje inicial · Túnica de arqueiro"
+			x: 4.0d
+			y: 0.0d
 		}
 		{
-			id: "6E3E33A3461B6236"
-			title: "Traje de progressão · Tundra Tunic"
-			icon: "archers_expansion:tundra_hunter_chest"
-			x: 8d
-			y: 0d
+			dependencies: ["4EA7AF5162A879EB"]
 			description: [
 				"Na receita, separe Prismarine shard, Hardened Leather. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Tundra Hood · Tundra Tunic · Tundra Leggings · Tundra Boots."
+				"Use o material para copiar seu molde e guarde todas as peças-base para Netherite Tundra Tunic."
 			]
+			icon: {
+				Count: 1
+				id: "archers_expansion:tundra_hunter_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6E3E33A3461B6236"
+			rewards: [{
+				count: 4
+				id: "787EF45C5746AB2F"
+				item: "minecraft:netherrack"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7048BA44BB235AFD"
-					type: "jornada:classe"
 					class_key: "tundra_hunter"
+					id: "7048BA44BB235AFD"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "7C7F4CCBB074FD59"
+					item: {
+						Count: 1
+						id: "archers_expansion:tundra_hunter_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:tundra_hunter_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7B02761EDA4B0959"
+					item: {
+						Count: 1
+						id: "archers_expansion:tundra_hunter_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:tundra_hunter_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7C74BE33DF127CCD"
+					item: {
+						Count: 1
+						id: "archers_expansion:tundra_hunter_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:tundra_hunter_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7F41CFBAC78538EA"
+					item: {
+						Count: 1
+						id: "archers_expansion:tundra_hunter_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:tundra_hunter_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "787EF45C5746AB2F"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"4EA7AF5162A879EB"
-			]
+			title: "Traje de progressão · Tundra Tunic"
+			x: 8.0d
+			y: 0.0d
 		}
 		{
-			id: "75C25094FF36C739"
-			title: "Traje de progressão · Netherite Tundra Tunic"
-			icon: "archers_expansion:netherite_tundra_hunter_chest"
-			x: 12d
-			y: 0d
+			dependencies: ["6E3E33A3461B6236"]
 			description: [
 				"Na bancada de ferraria, use Tundra Tunic, Netherite upgrade smithing template, Netherite ingot."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Netherite Tundra Hood · Netherite Tundra Tunic · Netherite Tundra Leggings · Netherite Tundra Boots."
+				"Prepare as peças que já tem antes de montar Polar Stalker Tunic. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "archers_expansion:netherite_tundra_hunter_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "75C25094FF36C739"
+			rewards: [{
+				count: 3
+				id: "7F099D4EBBFC11EF"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "0C185E04A60598AE"
-					type: "jornada:classe"
 					class_key: "tundra_hunter"
+					id: "0C185E04A60598AE"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "5479526CA8D3B7CF"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_tundra_hunter_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:netherite_tundra_hunter_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "17C1A3D2A965636C"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_tundra_hunter_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:netherite_tundra_hunter_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7AF2ADAE677702BF"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_tundra_hunter_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:netherite_tundra_hunter_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "649BD63197599E7A"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_tundra_hunter_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:netherite_tundra_hunter_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "7F099D4EBBFC11EF"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"6E3E33A3461B6236"
-			]
+			title: "Traje de progressão · Netherite Tundra Tunic"
+			x: 12.0d
+			y: 0.0d
 		}
 		{
-			id: "762F88DAE9401C67"
-			title: "Traje final · Polar Stalker Tunic"
-			icon: "archers_expansion:polar_stalker_chest"
-			x: 16d
-			y: 0d
+			dependencies: ["75C25094FF36C739"]
 			description: [
 				"Na bancada de ferraria, use Netherite Tundra Tunic, Modelo de Ferraria, Ravager's Lost Crystal."
 				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
 				"Peças • Polar Stalker Hood · Polar Stalker Tunic · Polar Stalker Leggings · Polar Stalker Boots."
+				"Use a comida em um teste curto da proteção do conjunto. Combine a armadura com a arma final e oito nós para a última tarefa."
 			]
+			icon: {
+				Count: 1
+				id: "archers_expansion:polar_stalker_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "762F88DAE9401C67"
+			rewards: [{
+				count: 4
+				id: "73B8EE8A26308F2E"
+				item: "minecraft:cooked_salmon"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "73CF682883439049"
-					type: "jornada:classe"
 					class_key: "tundra_hunter"
+					id: "73CF682883439049"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "4678CCB34201F609"
+					item: {
+						Count: 1
+						id: "archers_expansion:polar_stalker_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:polar_stalker_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "782FB65FA33BB7B3"
+					item: {
+						Count: 1
+						id: "archers_expansion:polar_stalker_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:polar_stalker_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "2717ED89BB2DA92F"
+					item: {
+						Count: 1
+						id: "archers_expansion:polar_stalker_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:polar_stalker_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7841C23193A12989"
+					item: {
+						Count: 1
+						id: "archers_expansion:polar_stalker_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:polar_stalker_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "73B8EE8A26308F2E"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"75C25094FF36C739"
-			]
+			title: "Traje final · Polar Stalker Tunic"
+			x: 16.0d
+			y: 0.0d
 		}
 		{
-			id: "7B7BD111BE0AB0F3"
-			title: "Prepare sua bolsa"
-			icon: "minecraft:arrow"
-			x: 4d
-			y: 4d
+			dependencies: ["78E99312584A9220"]
 			description: [
 				"Separe os itens para esta especialização • Arrow ×16 · Aljava ×1."
 				"Leve o consumível ou equipamento indicado e organize um espaço livre para trocar de arma durante a luta."
 				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+				"Combine o sílex com penas e gravetos para repor as flechas usadas no treino. Leve a aljava e complete a arma indicada no primeiro combate."
 			]
+			icon: "minecraft:arrow"
+			id: "7B7BD111BE0AB0F3"
+			rewards: [{
+				count: 2
+				id: "75420E1DC64DDB0E"
+				item: "minecraft:flint"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7B718C951AEBC37B"
-					type: "jornada:classe"
 					class_key: "tundra_hunter"
+					id: "7B718C951AEBC37B"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "430E4DE0E2CA9DBE"
-					type: "item"
-					item: "minecraft:arrow"
+					consume_items: false
 					count: 16L
-					consume_items: false
-				}
-				{
-					id: "6711F0B60004EB59"
-					type: "item"
-					item: "archers:small_quiver"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "75420E1DC64DDB0E"
-					type: "item"
+					id: "430E4DE0E2CA9DBE"
 					item: "minecraft:arrow"
-					count: 4
-					team_reward: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6711F0B60004EB59"
+					item: "archers:small_quiver"
+					type: "item"
 				}
 			]
-			dependencies: [
-				"78E99312584A9220"
-			]
+			title: "Prepare sua bolsa"
+			x: 4.0d
+			y: 4.0d
 		}
 		{
-			id: "2E88D408B5FA779E"
-			title: "Primeiro feitiço em campo"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/tundra_hunter\"}}"
-			}
-			x: 8d
-			y: 4d
-			description: [
-				"Use Frozen Shot contra um alvo em movimento. Compare atirar de longe e esperar o inimigo se aproximar para acertar."
-				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
-			]
-			tasks: [
-				{
-					id: "7FCF1089A266DDA9"
-					type: "jornada:classe"
-					class_key: "tundra_hunter"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "5A7E2B2D8CCC263E"
-					type: "advancement"
-					advancement: "jornada:treino/tundra_hunter"
-					title: "Lance o feitiço inicial"
-				}
-			]
-			rewards: [
-				{
-					id: "7D6E9A66882F0C0F"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 4
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"7B7BD111BE0AB0F3"
 				"608EC331DB6F8ECF"
 			]
+			description: [
+				"Use Frozen Shot contra um alvo em movimento. Compare atirar de longe e esperar o inimigo se aproximar para acertar."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+				"Reponha a munição gasta no treino. Depois invista nos quadrados do ramo até Aplique sua especialização registrar quatro nós."
+			]
+			id: "2E88D408B5FA779E"
+			rewards: [{
+				count: 12
+				id: "7D6E9A66882F0C0F"
+				item: "minecraft:arrow"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "tundra_hunter"
+					id: "7FCF1089A266DDA9"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
+				}
+				{
+					advancement: "jornada:treino/tundra_hunter"
+					criterion: ""
+					id: "5A7E2B2D8CCC263E"
+					title: "Lance o feitiço inicial"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro feitiço em campo"
+			x: 8.0d
+			y: 4.0d
 		}
 		{
-			id: "32D87B9C864F8714"
-			title: "Arma secundária · Arco longo real"
-			icon: "archers:royal_longbow"
-			x: 12d
-			y: -8d
+			dependencies: ["608EC331DB6F8ECF"]
 			description: [
 				"Na receita, separe Diamond, Gold ingot, String. Veja as quantidades exatas no JEI."
 				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+				"Use as penas para repor materiais da aljava e teste a alternativa antes de trocar a arma principal."
 			]
+			icon: {
+				Count: 1
+				id: "archers:royal_longbow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "32D87B9C864F8714"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "77F977360B304199"
+				item: "minecraft:feather"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "1E381F7B2037A25E"
-					type: "jornada:classe"
 					class_key: "tundra_hunter"
+					id: "1E381F7B2037A25E"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7D45EACA0C6B21C7"
-					type: "item"
-					item: "archers:royal_longbow"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "77F977360B304199"
+					id: "7D45EACA0C6B21C7"
+					item: {
+						Count: 1
+						id: "archers:royal_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"608EC331DB6F8ECF"
-			]
-			optional: true
+			title: "Arma secundária · Arco longo real"
+			x: 12.0d
+			y: -8.0d
 		}
 		{
-			id: "17DFB275AE9C09A3"
-			title: "Joias e acessórios"
-			icon: "jewelry:topaz_ring"
-			x: 8d
-			y: 8d
+			dependencies: ["7B7BD111BE0AB0F3"]
 			description: [
 				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
 				"Anel de topázio • Na receita, separe Topázio, Gold ingot. Veja as quantidades exatas no JEI."
 				"Colar de safira • Na receita, separe Safira, Gold ingot, String. Veja as quantidades exatas no JEI."
+				"Equipe a joia no slot compatível dos Curios e compare os efeitos. A próxima etapa de variantes pede a arma final."
 			]
+			icon: "jewelry:topaz_ring"
+			id: "17DFB275AE9C09A3"
+			optional: true
+			rewards: [{
+				id: "73E70BDACED99DDA"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "403C21DEAD7910D1"
-					type: "jornada:classe"
 					class_key: "tundra_hunter"
+					id: "403C21DEAD7910D1"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "0F141761542A1C1B"
-					type: "item"
-					item: "jewelry:topaz_ring"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "73E70BDACED99DDA"
+					id: "0F141761542A1C1B"
+					item: "jewelry:topaz_ring"
 					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"7B7BD111BE0AB0F3"
-			]
-			optional: true
+			title: "Joias e acessórios"
+			x: 8.0d
+			y: 8.0d
 		}
 		{
-			id: "5E9329A8A046E960"
-			title: "Tesouros e variantes"
-			icon: "minecraft:amethyst_shard"
-			x: 16d
-			y: 8d
-			description: [
-				"Arco Negro do Traidor • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
-				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
-			]
-			tasks: [
-				{
-					id: "74F90B872023C00F"
-					type: "jornada:classe"
-					class_key: "tundra_hunter"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "1E810F94C5A905A0"
-					type: "checkmark"
-					title: "Escolha uma alternativa depois de consultar o JEI"
-				}
-			]
-			rewards: [
-				{
-					id: "76AB7DFE1DCBB88A"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 2
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"17DFB275AE9C09A3"
 				"72C00E24964E788D"
 			]
-			optional: true
-		}
-		{
-			id: "3A2084B767264ABA"
-			title: "Pronto para a expedição"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/tundra_hunter\"}}"
-			}
-			x: 20d
-			y: 4d
 			description: [
-				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
-				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Arco Negro do Traidor • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+				"Leve as quatro flechas de lentidão para testar controle de alvo à distância com a sua variante de arma."
 			]
+			icon: "minecraft:amethyst_shard"
+			id: "5E9329A8A046E960"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "76AB7DFE1DCBB88A"
+				item: {
+					Count: 1
+					id: "minecraft:tipped_arrow"
+					tag: {
+						Potion: "minecraft:slowness"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "0A9E356163A6BCA5"
-					type: "jornada:classe"
 					class_key: "tundra_hunter"
-					nodes: 8
-					title: "Desbloqueie 8 nós do ramo"
+					id: "74F90B872023C00F"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7339EDF022BD1C0D"
+					id: "1E810F94C5A905A0"
+					title: "Escolha uma alternativa depois de consultar o JEI"
 					type: "checkmark"
-					title: "Revise o equipamento e faça um teste de combate"
 				}
 			]
-			rewards: [
-				{
-					id: "7AFA3E0E6CB80053"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "62D43AF707153919"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-			]
+			title: "Tesouros e variantes"
+			x: 16.0d
+			y: 8.0d
+		}
+		{
 			dependencies: [
 				"72C00E24964E788D"
 				"762F88DAE9401C67"
 				"72E99E46FB9FE8DE"
 			]
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Leve a provisão para uma expedição ou arena ainda pendente e teste o conjunto completo com sua segunda configuração, se tiver uma."
+			]
+			id: "3A2084B767264ABA"
 			optional: true
+			rewards: [{
+				count: 8
+				id: "7AFA3E0E6CB80053"
+				item: "minecraft:spectral_arrow"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "tundra_hunter"
+					id: "0A9E356163A6BCA5"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+					type: "jornada:classe"
+				}
+				{
+					id: "7339EDF022BD1C0D"
+					title: "Revise o equipamento e faça um teste de combate"
+					type: "checkmark"
+				}
+			]
+			title: "Pronto para a expedição"
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			id: "4FD19CF014B97A58"
+			title: "Preparação · Contenção à distância"
+			icon: "minecraft:arrow"
+			description: [
+				"Alterne o alvo em movimento com quem segura os mais próximos. Mantenha a munição de controle separada. Marque a volta antes de gastar os consumíveis da primeira saída."
+			]
+			x: 28
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"78E99312584A9220"
+			]
+			tasks: [
+				{
+					id: "6887EE98FF646022"
+					type: "jornada:classe"
+					class_key: "tundra_hunter"
+					nodes: 1
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "05EBFDB7D0E39261"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					consume_items: false
+				}
+				{
+					id: "108E08D0B46A3870"
+					type: "item"
+					item: "minecraft:torch"
+					count: 6
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5D34636BADA64AB8"
+					type: "item"
+					item: "minecraft:flint"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "52454B5093877A7A"
+			title: "Patrulha · Contenção à distância"
+			icon: "archers:composite_longbow"
+			description: [
+				"Alterne o alvo em movimento com quem segura os mais próximos. Mantenha a munição de controle separada. A patrulha registra os abates da equipe. O resgate depende dos nós do seu próprio ramo."
+			]
+			x: 28
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"2E88D408B5FA779E"
+				"4FD19CF014B97A58"
+			]
+			tasks: [
+				{
+					id: "37959A01C80FDA32"
+					type: "jornada:classe"
+					class_key: "tundra_hunter"
+					nodes: 4
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "6F3347D0DB62DA12"
+					type: "item"
+					item: "archers:composite_longbow"
+					count: 1
+					consume_items: false
+				}
+				{
+					id: "2807635C454D9BEB"
+					type: "kill"
+					entity: "minecraft:stray"
+					value: 6
+				}
+			]
+			rewards: [
+				{
+					id: "000A85CBF9CB4391"
+					type: "item"
+					item: {
+						id: "minecraft:tipped_arrow"
+						Count: 1
+						tag: {
+							Potion: "minecraft:slowness"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "6AAAC1FB13054281"
+			title: "Expedição em grupo · Contenção à distância"
+			icon: "minecraft:golden_carrot"
+			description: [
+				"Alterne o alvo em movimento com quem segura os mais próximos. Mantenha a munição de controle separada. Prepare uma segunda expedição com outra formação de aliados. Use o prêmio para manter o arsenal, a cura ou a munição da sua função."
+			]
+			x: 28
+			y: 1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"52454B5093877A7A"
+				"72E99E46FB9FE8DE"
+				"4E7552CF8733E4AB"
+			]
+			tasks: [
+				{
+					id: "5FD991116F55F6DF"
+					type: "jornada:classe"
+					class_key: "tundra_hunter"
+					nodes: 8
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "3B994175BEFF7151"
+					type: "kill"
+					entity: "minecraft:stray"
+					value: 10
+				}
+				{
+					id: "41B22C366FBEB460"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1293888C5CA74BD0"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 10
+					team_reward: false
+				}
+				{
+					id: "04BD6294883855F9"
+					type: "item"
+					item: {
+						id: "minecraft:tipped_arrow"
+						Count: 1
+						tag: {
+							Potion: "minecraft:slowness"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
 		}
 	]
-	default_quest_shape: "square"
+	tags: ["jornada_tundra_hunter"]
+	title: "Caçador da tundra"
 }

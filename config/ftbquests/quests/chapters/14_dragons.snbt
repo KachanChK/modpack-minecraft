@@ -1,1273 +1,1374 @@
 {
-	id: "3F08C38ADBF84DE6"
-	group: "069A96D0362429FB"
-	filename: "14_dragons"
-	title: "Saint’s Dragons · Companheiros dracônicos"
-	icon: "saintsdragons:hearty_dragon_meal"
-	order_index: 13
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
+	filename: "14_dragons"
+	group: "069A96D0362429FB"
+	icon: "saintsdragons:hearty_dragon_meal"
+	id: "3F08C38ADBF84DE6"
+	order_index: 6
+	progression_mode: "flexible"
 	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "1F680EC347944733"
-			title: "O primeiro dragão"
+			dependencies: ["1D94C7CF16BEAD50"]
 			description: [
 				"Encontre qualquer dragão registrado por Saint’s Dragons. Observe de uma posição aberta e afaste a equipe se a espécie reagir mal."
 				"Leia no Códice qual abordagem funciona para o dragão que encontrou. Espécies diferentes pedem preparações diferentes."
+				"Reserve os peixes e ovos para a Refeição Farta e abra Conheça as espécies para consultar o Códice. Esta rota é paralela à campanha principal."
 			]
 			icon: "saintsdragons:dragon_encounter_icon"
-			x: 0d
-			y: 0d
-			dependencies: [
-				"1D94C7CF16BEAD50"
-			]
-			tasks: [
-				{
-					id: "27F3C9B3D2FA76DD"
-					type: "advancement"
-					advancement: "saintsdragons:encounter_dragon"
-				}
-			]
+			id: "1F680EC347944733"
 			rewards: [
 				{
-					id: "5EA525BE5C21C96A"
-					type: "xp"
-					xp: 35
+					count: 2
+					id: "7100098B8F6AAABF"
+					item: "minecraft:salmon"
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "7100098B8F6AAABF"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 5
+					count: 2
+					id: "5EA525BE5C21C96A"
+					item: "minecraft:egg"
 					team_reward: false
+					type: "item"
 				}
 			]
+			tasks: [{
+				advancement: "saintsdragons:encounter_dragon"
+				criterion: ""
+				id: "27F3C9B3D2FA76DD"
+				type: "advancement"
+			}]
+			title: "O primeiro dragão"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "26AA9BBAF69C1176"
-			title: "Alimentação do companheiro"
+			dependencies: ["1F680EC347944733"]
 			description: [
 				"Prepare uma refeição farta para dragão e reserve ingredientes para repetir quando necessário. Confira no Códice se a espécie escolhida usa este alimento durante o vínculo ou só depois."
 				"Confira o item no JEI e registre a preparação antes de seguir."
+				"Guarde as penas e a pepita para a Escova de Dragão de Cuide do companheiro."
 			]
 			icon: "saintsdragons:hearty_dragon_meal"
-			x: 5d
-			y: -4d
-			dependencies: [
-				"1F680EC347944733"
-			]
-			tasks: [
-				{
-					id: "162388B4D11D25E6"
-					type: "item"
-					item: "saintsdragons:hearty_dragon_meal"
-					count: 1L
-					consume_items: false
-				}
-			]
+			id: "26AA9BBAF69C1176"
 			rewards: [
 				{
-					id: "4B5F8A124E4446C1"
-					type: "xp"
-					xp: 35
+					count: 2
+					id: "1D9D73A25502C21D"
+					item: "minecraft:feather"
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "1D9D73A25502C21D"
-					type: "item"
-					item: "minecraft:leather"
-					count: 4
+					id: "4B5F8A124E4446C1"
+					item: "minecraft:iron_nugget"
 					team_reward: false
+					type: "item"
 				}
 			]
+			tasks: [{
+				consume_items: false
+				id: "162388B4D11D25E6"
+				item: "saintsdragons:hearty_dragon_meal"
+				type: "item"
+			}]
+			title: "Alimentação do companheiro"
+			x: 5.0d
+			y: -4.0d
 		}
 		{
-			id: "50BF09B315FDBF1F"
-			title: "Prepare o primeiro vínculo"
+			dependencies: ["1F680EC347944733"]
 			description: [
 				"Planeje onde acomodar o primeiro dragão. Escolha uma das espécies do capítulo e confira se precisa de ovo, de uma condição do bioma ou de alimento."
 				"Deixe espaço para o animal pousar e uma saída para os jogadores. Use os controles de montaria e de interação indicados pelo mod."
+				"Prepare um recinto conforme a espécie descrita no Códice. Escolha um vínculo e deixe os ingredientes de transporte separados."
 			]
 			icon: "minecraft:saddle"
-			x: 5d
-			y: 0d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"1F680EC347944733"
-			]
-			tasks: [
-				{
-					id: "23A659B1E1B2678F"
-					type: "checkmark"
-				}
-			]
+			id: "50BF09B315FDBF1F"
 			rewards: [
+				{
+					count: 6
+					id: "4594DB956F892AF8"
+					item: "minecraft:oak_fence"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "5554956D1657BDBE"
 					type: "xp"
-					xp: 80
-				}
-				{
-					id: "4594DB956F892AF8"
-					type: "item"
-					item: "minecraft:iron_ingot"
-					count: 3
-					team_reward: false
+					xp: 48
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				id: "23A659B1E1B2678F"
+				type: "checkmark"
+			}]
+			title: "Prepare o primeiro vínculo"
+			x: 5.0d
+			y: 0.0d
 		}
 		{
-			id: "7534B2C316F41705"
-			title: "Vínculo · Cindervane"
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"Uma primeira espécie para praticar aproximação. Use o Códice para confirmar alimentação e vínculo; prepare pouso amplo e transporte."
 				"O livro registra a domesticação por avanço. Você pode seguir outras espécies em paralelo ou continuar pelo manejo de seu primeiro companheiro."
+				"Ilumine a área de pouso e guarde as escamas que recolher para o Vinculador de Cindervane."
 			]
 			icon: "saintsdragons:cindervane_binder"
-			x: 16d
-			y: 10d
+			id: "7534B2C316F41705"
 			optional: true
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
-			tasks: [
-				{
-					id: "6545598864F38884"
-					type: "advancement"
-					advancement: "saintsdragons:tame_cindervane"
-				}
-			]
 			rewards: [
+				{
+					count: 6
+					id: "7C7EB03772DBDE54"
+					item: "minecraft:torch"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "713DDBFA1FCADA7D"
 					type: "xp"
-					xp: 40
-				}
-				{
-					id: "7C7EB03772DBDE54"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 5
-					team_reward: false
+					xp: 24
 				}
 			]
+			tasks: [{
+				advancement: "saintsdragons:tame_cindervane"
+				criterion: ""
+				id: "6545598864F38884"
+				type: "advancement"
+			}]
+			title: "Vínculo · Cindervane"
+			x: 16.0d
+			y: 10.0d
 		}
 		{
-			id: "47D432AAAB32BC93"
-			title: "Vínculo · Raevyx"
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"Consulte o Códice sobre relâmpagos e eclosão. Reserve uma área descoberta apropriada à espécie, longe dos outros animais."
 				"O livro registra a domesticação por avanço. Você pode seguir outras espécies em paralelo ou continuar pelo manejo de seu primeiro companheiro."
+				"Separe cobre para um para-raios no recinto. As escamas e a netherita do vinculador ainda precisam ser obtidas."
 			]
 			icon: "saintsdragons:raevyx_binder"
-			x: 16d
-			y: 26d
+			id: "47D432AAAB32BC93"
 			optional: true
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
-			tasks: [
-				{
-					id: "4D5EEBC42622DB94"
-					type: "advancement"
-					advancement: "saintsdragons:tame_raevyx"
-				}
-			]
 			rewards: [
+				{
+					count: 2
+					id: "056693334C78617F"
+					item: "minecraft:copper_ingot"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "63EDBD0C343CE60E"
 					type: "xp"
-					xp: 60
-				}
-				{
-					id: "056693334C78617F"
-					type: "item"
-					item: "minecraft:leather"
-					count: 4
-					team_reward: false
+					xp: 36
 				}
 			]
+			tasks: [{
+				advancement: "saintsdragons:tame_raevyx"
+				criterion: ""
+				id: "4D5EEBC42622DB94"
+				type: "advancement"
+			}]
+			title: "Vínculo · Raevyx"
+			x: 16.0d
+			y: 26.0d
 		}
 		{
-			id: "17366B72281CC1A3"
-			title: "Vínculo · Ignivorus"
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"O Códice explica o ambiente da espécie. Use proteção contra calor e confira a receita do bloco incubador antes de transportar o ovo."
 				"O livro registra a domesticação por avanço. Você pode seguir outras espécies em paralelo ou continuar pelo manejo de seu primeiro companheiro."
+				"Use a poção ao circular no recinto quente. Guarde escamas e dentes para o Vinculador de Ignivorus, que também usa netherita."
 			]
 			icon: "saintsdragons:ignivorus_binder"
-			x: 16d
-			y: 30d
+			id: "17366B72281CC1A3"
 			optional: true
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
-			tasks: [
-				{
-					id: "23009FE86E00FF1C"
-					type: "advancement"
-					advancement: "saintsdragons:tame_ignivorus"
-				}
-			]
 			rewards: [
+				{
+					id: "773B7C3355728343"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:fire_resistance"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "3879AA6F38354E1B"
 					type: "xp"
-					xp: 70
-				}
-				{
-					id: "773B7C3355728343"
-					type: "item"
-					item: "minecraft:iron_ingot"
-					count: 3
-					team_reward: false
+					xp: 42
 				}
 			]
+			tasks: [{
+				advancement: "saintsdragons:tame_ignivorus"
+				criterion: ""
+				id: "23009FE86E00FF1C"
+				type: "advancement"
+			}]
+			title: "Vínculo · Ignivorus"
+			x: 16.0d
+			y: 30.0d
 		}
 		{
-			id: "40CAFE3E3E7357E4"
-			title: "Escamas de dragão"
+			dependencies: ["1F680EC347944733"]
 			description: [
 				"Obtenha uma escama de qualquer espécie indicada no Códice. Guarde a primeira no estoque da equipe para comparar as receitas de armaduras, ferramentas e equipamentos de dragão."
+				"Use combustível e ferro na oficina e reserve os recursos dracônicos para a liga ou a proteção Blood Tempest."
 			]
 			icon: "saintsdragons:dragon_scale_icon"
-			x: 5d
-			y: 5d
+			id: "40CAFE3E3E7357E4"
 			optional: true
-			dependencies: [
-				"1F680EC347944733"
-			]
-			tasks: [
-				{
-					id: "7D8BA4AD0E43C3CF"
-					type: "advancement"
-					advancement: "saintsdragons:acquire_dragon_scale"
-				}
-			]
 			rewards: [
+				{
+					count: 4
+					id: "7D0D6EBA5153656F"
+					item: "minecraft:coal"
+					team_reward: false
+					type: "item"
+				}
+				{
+					count: 2
+					id: "62E59A3E01C93A5F"
+					item: "minecraft:iron_ingot"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "156294398F4FDA86"
 					type: "xp"
-					xp: 55
-				}
-				{
-					id: "62E59A3E01C93A5F"
-					type: "item"
-					item: "minecraft:iron_ingot"
-					count: 3
-					team_reward: false
-				}
-				{
-					id: "7D0D6EBA5153656F"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 4
-					team_reward: false
+					xp: 33
 				}
 			]
+			tasks: [{
+				advancement: "saintsdragons:acquire_dragon_scale"
+				criterion: ""
+				id: "7D8BA4AD0E43C3CF"
+				type: "advancement"
+			}]
+			title: "Escamas de dragão"
+			x: 5.0d
+			y: 5.0d
 		}
 		{
-			id: "32939CBCB1221C5E"
-			title: "A ameaça draconiana"
+			dependencies: ["4985C447689E3825"]
 			description: [
 				"Derrote o enxame. Organizem defesa e cura e guardem espaço para manobrar os dragões caso usem montarias."
 				"A derrota é registrada pelo avanço de Saint’s Dragons. A forja dracônica continua com os próprios materiais do mod."
+				"Recupere-se após o enxame e leve a reserva à próxima arena enquanto trabalha no conjunto Dragonlord com os espólios obtidos."
 			]
 			icon: "saintsdragons:draconian_flesh"
-			x: 21d
-			y: 5d
-			shape: "gear"
-			size: 1.4d
+			id: "32939CBCB1221C5E"
 			optional: true
-			dependencies: [
-				"4985C447689E3825"
-			]
-			tasks: [
-				{
-					id: "7FDF3BA4966456EF"
-					type: "advancement"
-					advancement: "saintsdragons:vanquish_draconian_swarm"
-				}
-			]
 			rewards: [
 				{
-					id: "691ED4D48CBF40A9"
-					type: "xp"
-					xp: 130
-				}
-				{
 					id: "339FD2788D682081"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 6
+					item: "minecraft:golden_apple"
 					team_reward: false
+					type: "item"
 				}
 				{
 					id: "3B50709C347C03E9"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 4
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strong_healing"
+						}
+					}
 					team_reward: false
+					type: "item"
+				}
+				{
+					id: "691ED4D48CBF40A9"
+					type: "xp"
+					xp: 78
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				advancement: "saintsdragons:vanquish_draconian_swarm"
+				criterion: ""
+				id: "7FDF3BA4966456EF"
+				type: "advancement"
+			}]
+			title: "A ameaça draconiana"
+			x: 21.0d
+			y: 5.0d
 		}
 		{
-			id: "7BD066C330DCF8C0"
-			title: "Conheça as espécies"
-			icon: "saintsdragons:draconic_codex"
-			x: 0d
-			y: -6d
+			dependencies: ["1D94C7CF16BEAD50"]
 			description: [
 				"Fabrique o Códice Dracônico e confira a dieta, a domesticação e as condições de postura ou eclosão de cada espécie. Leve anotado qual dragão cada amigo procura."
 				"Cindervane, Stegonaut e Varasuchus permitem começar por regiões e rotas diferentes. O primeiro encontro abre as demais escolhas."
+				"Anote o alimento, as condições de eclosão e a receita de transporte da primeira espécie que escolher no Códice."
 			]
-			tasks: [
-				{
-					id: "79B444D9DC10402B"
-					type: "item"
-					item: "saintsdragons:draconic_codex"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "435F3F019C222244"
-					type: "item"
-					item: "minecraft:paper"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"1D94C7CF16BEAD50"
-			]
+			icon: "saintsdragons:draconic_codex"
+			id: "7BD066C330DCF8C0"
+			rewards: [{
+				count: 4
+				id: "435F3F019C222244"
+				item: "minecraft:paper"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "79B444D9DC10402B"
+				item: "saintsdragons:draconic_codex"
+				type: "item"
+			}]
+			title: "Conheça as espécies"
+			x: 0.0d
+			y: -6.0d
 		}
 		{
-			id: "3F13A50C767E036D"
-			title: "Ovo e eclosão · Cindervane"
-			icon: "saintsdragons:cindervane_egg"
-			x: 11d
-			y: 10d
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"Uma primeira espécie para praticar aproximação. Use o Códice para confirmar alimentação e vínculo; prepare pouso amplo e transporte."
 				"Obtenha o ovo e deixe o Códice orientar a eclosão. Os dois avanços registram a coleta e o nascimento."
+				"Guarde os ovos para a refeição e siga a dieta indicada pelo Códice na etapa de vínculo."
 			]
+			icon: "saintsdragons:cindervane_egg"
+			id: "3F13A50C767E036D"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "2FE2E80AA1FC4554"
+				item: "minecraft:egg"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7CEFB10DB46057F7"
-					type: "advancement"
 					advancement: "saintsdragons:acquire_cindervane_egg"
+					criterion: ""
+					id: "7CEFB10DB46057F7"
 					title: "Obtenha o ovo"
+					type: "advancement"
 				}
 				{
-					id: "3D702F45402125FD"
-					type: "advancement"
 					advancement: "saintsdragons:hatch_cindervane"
+					criterion: ""
+					id: "3D702F45402125FD"
 					title: "Faça o ovo eclodir"
+					type: "advancement"
 				}
 			]
-			rewards: [
-				{
-					id: "2FE2E80AA1FC4554"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 3
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
-			optional: true
+			title: "Ovo e eclosão · Cindervane"
+			x: 11.0d
+			y: 10.0d
 		}
 		{
-			id: "71BC4B746A99B1BC"
-			title: "Transporte · Cindervane"
+			dependencies: ["7534B2C316F41705"]
+			description: [
+				"Fabrique o vinculador compatível no JEI. Teste guardar e libertar o companheiro num lugar seguro. O vinculador serve para a espécie indicada no nome."
+				"Use as penas na Escova de Dragão e teste guardar e soltar o Cindervane perto da base."
+			]
 			icon: "saintsdragons:cindervane_binder"
-			x: 21d
-			y: 10d
-			description: [
-				"Fabrique o vinculador compatível no JEI. Teste guardar e libertar o companheiro num lugar seguro. O vinculador serve para a espécie indicada no nome."
-			]
-			tasks: [
-				{
-					id: "73E8DC2DE314D65D"
-					type: "item"
-					item: "saintsdragons:cindervane_binder"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "566D794144C62A82"
-					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7534B2C316F41705"
-			]
+			id: "71BC4B746A99B1BC"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "566D794144C62A82"
+				item: "minecraft:feather"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "73E8DC2DE314D65D"
+				item: "saintsdragons:cindervane_binder"
+				type: "item"
+			}]
+			title: "Transporte · Cindervane"
+			x: 21.0d
+			y: 10.0d
 		}
 		{
-			id: "7F0FC8E133B21098"
-			title: "Ovo e eclosão · Stegonaut"
+			dependencies: ["50BF09B315FDBF1F"]
+			description: [
+				"Escolha um ponto de observação em terra. Confira no Códice como a espécie reage e faça o primeiro manejo perto de uma rota de saída."
+				"Obtenha o ovo e deixe o Códice orientar a eclosão. Os dois avanços registram a coleta e o nascimento."
+				"Complete o cercado do filhote e procure a missão de vínculo do Stegonaut."
+			]
 			icon: "saintsdragons:stegonaut_egg"
-			x: 11d
-			y: 14d
-			description: [
-				"Escolha um ponto de observação em terra. Confira no Códice como a espécie reage e faça o primeiro manejo perto de uma rota de saída."
-				"Obtenha o ovo e deixe o Códice orientar a eclosão. Os dois avanços registram a coleta e o nascimento."
-			]
+			id: "7F0FC8E133B21098"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "7FD779B9ECC454F1"
+				item: "minecraft:oak_fence"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "705407ABDA7D0331"
-					type: "advancement"
 					advancement: "saintsdragons:acquire_stegonaut_egg"
+					criterion: ""
+					id: "705407ABDA7D0331"
 					title: "Obtenha o ovo"
-				}
-				{
-					id: "4FD4F691663D5A5F"
 					type: "advancement"
-					advancement: "saintsdragons:hatch_stegonaut"
-					title: "Faça o ovo eclodir"
 				}
-			]
-			rewards: [
 				{
-					id: "7FD779B9ECC454F1"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 3
-					team_reward: false
+					advancement: "saintsdragons:hatch_stegonaut"
+					criterion: ""
+					id: "4FD4F691663D5A5F"
+					title: "Faça o ovo eclodir"
+					type: "advancement"
 				}
 			]
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
-			optional: true
+			title: "Ovo e eclosão · Stegonaut"
+			x: 11.0d
+			y: 14.0d
 		}
 		{
-			id: "7A8821602016295B"
-			title: "Vínculo · Stegonaut"
-			icon: "saintsdragons:stegonaut_binder"
-			x: 16d
-			y: 14d
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"Escolha um ponto de observação em terra. Confira no Códice como a espécie reage e faça o primeiro manejo perto de uma rota de saída."
 				"O livro registra a domesticação por avanço. Você pode seguir outras espécies em paralelo ou continuar pelo manejo de seu primeiro companheiro."
+				"Use as barras como parte do Vinculador de Stegonaut. Separe ametistas, escamas e o núcleo."
 			]
-			tasks: [
-				{
-					id: "70C2E90AB636994F"
-					type: "advancement"
-					advancement: "saintsdragons:tame_stegonaut"
-					title: "Domestique Stegonaut"
-				}
-			]
-			rewards: [
-				{
-					id: "4FAA003C8E681264"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
-			optional: true
-		}
-		{
-			id: "4B10A57B46D807D8"
-			title: "Transporte · Stegonaut"
 			icon: "saintsdragons:stegonaut_binder"
-			x: 21d
-			y: 14d
-			description: [
-				"Fabrique o vinculador compatível no JEI. Teste guardar e libertar o companheiro num lugar seguro. O vinculador serve para a espécie indicada no nome."
-			]
-			tasks: [
-				{
-					id: "22DB3781574C3678"
-					type: "item"
-					item: "saintsdragons:stegonaut_binder"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7EB583A1EB9264A6"
-					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7A8821602016295B"
-			]
+			id: "7A8821602016295B"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "4FAA003C8E681264"
+				item: "minecraft:iron_ingot"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "saintsdragons:tame_stegonaut"
+				criterion: ""
+				id: "70C2E90AB636994F"
+				title: "Domestique Stegonaut"
+				type: "advancement"
+			}]
+			title: "Vínculo · Stegonaut"
+			x: 16.0d
+			y: 14.0d
 		}
 		{
-			id: "67B20FC9FBAA0ED6"
-			title: "Ovo e eclosão · Varasuchus"
+			dependencies: ["7A8821602016295B"]
+			description: [
+				"Fabrique o vinculador compatível no JEI. Teste guardar e libertar o companheiro num lugar seguro. O vinculador serve para a espécie indicada no nome."
+				"Use as cenouras como provisão na base e teste o vinculador em terra antes de viajar."
+			]
+			icon: "saintsdragons:stegonaut_binder"
+			id: "4B10A57B46D807D8"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "7EB583A1EB9264A6"
+				item: "minecraft:carrot"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "22DB3781574C3678"
+				item: "saintsdragons:stegonaut_binder"
+				type: "item"
+			}]
+			title: "Transporte · Stegonaut"
+			x: 21.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50BF09B315FDBF1F"]
+			description: [
+				"Estude o encontro e a alimentação da espécie pelo Códice. Vá com um aliado e prepare uma área segura antes de conduzir o dragão de volta."
+				"Obtenha o ovo e deixe o Códice orientar a eclosão. Os dois avanços registram a coleta e o nascimento."
+				"Guarde o bacalhau para a Refeição Farta e confira o manejo próprio da espécie no Códice."
+			]
 			icon: "saintsdragons:varasuchus_egg"
-			x: 11d
-			y: 18d
-			description: [
-				"Estude o encontro e a alimentação da espécie pelo Códice. Vá com um aliado e prepare uma área segura antes de conduzir o dragão de volta."
-				"Obtenha o ovo e deixe o Códice orientar a eclosão. Os dois avanços registram a coleta e o nascimento."
-			]
+			id: "67B20FC9FBAA0ED6"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "76F240B4AFDF487C"
+				item: "minecraft:cod"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "68E88D9490D5D7B0"
-					type: "advancement"
 					advancement: "saintsdragons:acquire_varasuchus_egg"
+					criterion: ""
+					id: "68E88D9490D5D7B0"
 					title: "Obtenha o ovo"
-				}
-				{
-					id: "608B41CDD830FB89"
 					type: "advancement"
-					advancement: "saintsdragons:hatch_varasuchus"
-					title: "Faça o ovo eclodir"
 				}
-			]
-			rewards: [
 				{
-					id: "76F240B4AFDF487C"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 3
-					team_reward: false
+					advancement: "saintsdragons:hatch_varasuchus"
+					criterion: ""
+					id: "608B41CDD830FB89"
+					title: "Faça o ovo eclodir"
+					type: "advancement"
 				}
 			]
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
-			optional: true
+			title: "Ovo e eclosão · Varasuchus"
+			x: 11.0d
+			y: 18.0d
 		}
 		{
-			id: "002B11BCD0A1B24D"
-			title: "Vínculo · Varasuchus"
-			icon: "saintsdragons:varasuchus_binder"
-			x: 16d
-			y: 18d
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"Estude o encontro e a alimentação da espécie pelo Códice. Vá com um aliado e prepare uma área segura antes de conduzir o dragão de volta."
 				"O livro registra a domesticação por avanço. Você pode seguir outras espécies em paralelo ou continuar pelo manejo de seu primeiro companheiro."
+				"Use a dose para recolher insumos do vinculador de Varasuchus. Preserve as conchas de náutilo e as escamas que encontrar."
 			]
-			tasks: [
-				{
-					id: "781AA6ECBA026B5D"
-					type: "advancement"
-					advancement: "saintsdragons:tame_varasuchus"
-					title: "Domestique Varasuchus"
-				}
-			]
-			rewards: [
-				{
-					id: "70465D943F2F0BAE"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
+			icon: "saintsdragons:varasuchus_binder"
+			id: "002B11BCD0A1B24D"
 			optional: true
+			rewards: [{
+				id: "70465D943F2F0BAE"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:water_breathing"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "saintsdragons:tame_varasuchus"
+				criterion: ""
+				id: "781AA6ECBA026B5D"
+				title: "Domestique Varasuchus"
+				type: "advancement"
+			}]
+			title: "Vínculo · Varasuchus"
+			x: 16.0d
+			y: 18.0d
 		}
 		{
-			id: "7213645761A314D0"
-			title: "Transporte · Varasuchus"
-			icon: "saintsdragons:varasuchus_binder"
-			x: 21d
-			y: 18d
+			dependencies: ["002B11BCD0A1B24D"]
 			description: [
 				"Fabrique o vinculador compatível no JEI. Teste guardar e libertar o companheiro num lugar seguro. O vinculador serve para a espécie indicada no nome."
+				"Reserve o peixe para a Refeição Farta e teste guardar e soltar Varasuchus perto da margem."
 			]
-			tasks: [
-				{
-					id: "7DB8F9B4A800FDBB"
-					type: "item"
-					item: "saintsdragons:varasuchus_binder"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7711E84FBA5A8DC9"
-					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"002B11BCD0A1B24D"
-			]
+			icon: "saintsdragons:varasuchus_binder"
+			id: "7213645761A314D0"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "7711E84FBA5A8DC9"
+				item: "minecraft:salmon"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "7DB8F9B4A800FDBB"
+				item: "saintsdragons:varasuchus_binder"
+				type: "item"
+			}]
+			title: "Transporte · Varasuchus"
+			x: 21.0d
+			y: 18.0d
 		}
 		{
-			id: "7488536BA10B7FE4"
-			title: "Ovo e eclosão · Volitans"
-			icon: "saintsdragons:volitans_egg"
-			x: 11d
-			y: 22d
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"Planeje o encontro em ambiente aquático quando o Códice indicar. Separe ar, comida e uma margem de retorno para a equipe."
 				"Obtenha o ovo e deixe o Códice orientar a eclosão. Os dois avanços registram a coleta e o nascimento."
+				"Use o barco para voltar à margem após a eclosão. Consulte as condições de vínculo de Volitans no Códice."
 			]
+			icon: "saintsdragons:volitans_egg"
+			id: "7488536BA10B7FE4"
+			optional: true
+			rewards: [{
+				id: "65774674C6E59196"
+				item: "minecraft:oak_boat"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7926C4710CABC717"
-					type: "advancement"
 					advancement: "saintsdragons:acquire_volitans_egg"
+					criterion: ""
+					id: "7926C4710CABC717"
 					title: "Obtenha o ovo"
-				}
-				{
-					id: "5CBEF20ADC2696FE"
 					type: "advancement"
-					advancement: "saintsdragons:hatch_volitans"
-					title: "Faça o ovo eclodir"
 				}
-			]
-			rewards: [
 				{
-					id: "65774674C6E59196"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 3
-					team_reward: false
+					advancement: "saintsdragons:hatch_volitans"
+					criterion: ""
+					id: "5CBEF20ADC2696FE"
+					title: "Faça o ovo eclodir"
+					type: "advancement"
 				}
 			]
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
-			optional: true
+			title: "Ovo e eclosão · Volitans"
+			x: 11.0d
+			y: 22.0d
 		}
 		{
-			id: "7D3D38EE79F6A0AB"
-			title: "Vínculo · Volitans"
-			icon: "saintsdragons:volitans_binder"
-			x: 16d
-			y: 22d
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"Planeje o encontro em ambiente aquático quando o Códice indicar. Separe ar, comida e uma margem de retorno para a equipe."
 				"O livro registra a domesticação por avanço. Você pode seguir outras espécies em paralelo ou continuar pelo manejo de seu primeiro companheiro."
+				"Use a visão noturna na busca pelas escamas e espinhos do Vinculador de Volitans."
 			]
-			tasks: [
-				{
-					id: "7FBFB784EFE05753"
-					type: "advancement"
-					advancement: "saintsdragons:tame_volitans"
-					title: "Domestique Volitans"
-				}
-			]
-			rewards: [
-				{
-					id: "14EB85E7049E7A45"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
+			icon: "saintsdragons:volitans_binder"
+			id: "7D3D38EE79F6A0AB"
 			optional: true
+			rewards: [{
+				id: "14EB85E7049E7A45"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:night_vision"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "saintsdragons:tame_volitans"
+				criterion: ""
+				id: "7FBFB784EFE05753"
+				title: "Domestique Volitans"
+				type: "advancement"
+			}]
+			title: "Vínculo · Volitans"
+			x: 16.0d
+			y: 22.0d
 		}
 		{
-			id: "3A40D0742DE1611C"
-			title: "Transporte · Volitans"
-			icon: "saintsdragons:volitans_binder"
-			x: 21d
-			y: 22d
+			dependencies: ["7D3D38EE79F6A0AB"]
 			description: [
 				"Fabrique o vinculador compatível no JEI. Teste guardar e libertar o companheiro num lugar seguro. O vinculador serve para a espécie indicada no nome."
+				"Guarde os peixes para a Refeição Farta e teste o vinculador de Volitans com uma margem de retorno próxima."
 			]
-			tasks: [
-				{
-					id: "1FA13B60F8653D53"
-					type: "item"
-					item: "saintsdragons:volitans_binder"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7ABFBADC2479FDDF"
-					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7D3D38EE79F6A0AB"
-			]
+			icon: "saintsdragons:volitans_binder"
+			id: "3A40D0742DE1611C"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "7ABFBADC2479FDDF"
+				item: "minecraft:cod"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1FA13B60F8653D53"
+				item: "saintsdragons:volitans_binder"
+				type: "item"
+			}]
+			title: "Transporte · Volitans"
+			x: 21.0d
+			y: 22.0d
 		}
 		{
-			id: "7AECB653052D0FA5"
-			title: "Ovo e eclosão · Raevyx"
-			icon: "saintsdragons:raevyx_egg"
-			x: 11d
-			y: 26d
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"Consulte o Códice sobre relâmpagos e eclosão. Reserve uma área descoberta apropriada à espécie, longe dos outros animais."
 				"Obtenha o ovo e deixe o Códice orientar a eclosão. Os dois avanços registram a coleta e o nascimento."
+				"Separe cobre para a estrutura de um para-raios. Use o Códice para confirmar onde conduzir o filhote."
 			]
+			icon: "saintsdragons:raevyx_egg"
+			id: "7AECB653052D0FA5"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "6D99B8AC3E5944CA"
+				item: "minecraft:copper_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "74F15ED34EA668AC"
-					type: "advancement"
 					advancement: "saintsdragons:acquire_raevyx_egg"
+					criterion: ""
+					id: "74F15ED34EA668AC"
 					title: "Obtenha o ovo"
-				}
-				{
-					id: "0E73163270A5BC45"
 					type: "advancement"
-					advancement: "saintsdragons:hatch_raevyx"
-					title: "Faça o ovo eclodir"
 				}
-			]
-			rewards: [
 				{
-					id: "6D99B8AC3E5944CA"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 3
-					team_reward: false
+					advancement: "saintsdragons:hatch_raevyx"
+					criterion: ""
+					id: "0E73163270A5BC45"
+					title: "Faça o ovo eclodir"
+					type: "advancement"
 				}
 			]
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
-			optional: true
+			title: "Ovo e eclosão · Raevyx"
+			x: 11.0d
+			y: 26.0d
 		}
 		{
-			id: "7FCC4F2958CD23C9"
-			title: "Transporte · Raevyx"
-			icon: "saintsdragons:raevyx_binder"
-			x: 21d
-			y: 26d
+			dependencies: ["47D432AAAB32BC93"]
 			description: [
 				"Fabrique o vinculador compatível no JEI. Teste guardar e libertar o companheiro num lugar seguro. O vinculador serve para a espécie indicada no nome."
+				"Use a queda lenta antes do teste de transporte e das primeiras manobras em altura com Raevyx."
 			]
-			tasks: [
-				{
-					id: "6B84CEE1B50633EB"
-					type: "item"
-					item: "saintsdragons:raevyx_binder"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7B67D2C02D5A6E18"
-					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"47D432AAAB32BC93"
-			]
+			icon: "saintsdragons:raevyx_binder"
+			id: "7FCC4F2958CD23C9"
 			optional: true
+			rewards: [{
+				id: "7B67D2C02D5A6E18"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:slow_falling"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "6B84CEE1B50633EB"
+				item: "saintsdragons:raevyx_binder"
+				type: "item"
+			}]
+			title: "Transporte · Raevyx"
+			x: 21.0d
+			y: 26.0d
 		}
 		{
-			id: "71EBF4A08473E7B6"
-			title: "Ovo e eclosão · Ignivorus"
-			icon: "saintsdragons:ignivorus_egg"
-			x: 11d
-			y: 30d
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"O Códice explica o ambiente da espécie. Use proteção contra calor e confira a receita do bloco incubador antes de transportar o ovo."
 				"Obtenha o ovo e deixe o Códice orientar a eclosão. Os dois avanços registram a coleta e o nascimento."
+				"Prepare resistência ao fogo para o manejo de Ignivorus e confira o que o Códice indica para a etapa de vínculo."
 			]
+			icon: "saintsdragons:ignivorus_egg"
+			id: "71EBF4A08473E7B6"
+			optional: true
+			rewards: [{
+				id: "5FD449363E54969D"
+				item: "minecraft:magma_cream"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "74980FA4AC9B30AA"
-					type: "advancement"
 					advancement: "saintsdragons:acquire_ignivorus_egg"
+					criterion: ""
+					id: "74980FA4AC9B30AA"
 					title: "Obtenha o ovo"
-				}
-				{
-					id: "3C2FFCD0152DE391"
 					type: "advancement"
-					advancement: "saintsdragons:hatch_ignivorus"
-					title: "Faça o ovo eclodir"
 				}
-			]
-			rewards: [
 				{
-					id: "5FD449363E54969D"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 3
-					team_reward: false
+					advancement: "saintsdragons:hatch_ignivorus"
+					criterion: ""
+					id: "3C2FFCD0152DE391"
+					title: "Faça o ovo eclodir"
+					type: "advancement"
 				}
 			]
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
-			optional: true
+			title: "Ovo e eclosão · Ignivorus"
+			x: 11.0d
+			y: 30.0d
 		}
 		{
-			id: "74C130969881EAD0"
-			title: "Transporte · Ignivorus"
-			icon: "saintsdragons:ignivorus_binder"
-			x: 21d
-			y: 30d
+			dependencies: ["17366B72281CC1A3"]
 			description: [
 				"Fabrique o vinculador compatível no JEI. Teste guardar e libertar o companheiro num lugar seguro. O vinculador serve para a espécie indicada no nome."
+				"Guarde a dose longa para o primeiro transporte de Ignivorus no Nether."
 			]
-			tasks: [
-				{
-					id: "3B11633CA17EC463"
-					type: "item"
-					item: "saintsdragons:ignivorus_binder"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7968C2C08589834D"
-					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"17366B72281CC1A3"
-			]
+			icon: "saintsdragons:ignivorus_binder"
+			id: "74C130969881EAD0"
 			optional: true
+			rewards: [{
+				id: "7968C2C08589834D"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_fire_resistance"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3B11633CA17EC463"
+				item: "saintsdragons:ignivorus_binder"
+				type: "item"
+			}]
+			title: "Transporte · Ignivorus"
+			x: 21.0d
+			y: 30.0d
 		}
 		{
-			id: "7B7EBDC0B31F47E2"
-			title: "Ovo e eclosão · Atroxiia"
-			icon: "saintsdragons:atroxiia_egg"
-			x: 11d
-			y: 34d
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"Planeje um recinto separado e estude a espécie antes de aproximar outros animais. Faça o transporte com o vinculador certo."
 				"Obtenha o ovo e deixe o Códice orientar a eclosão. Os dois avanços registram a coleta e o nascimento."
+				"Amplie o recinto separado antes de conduzir Atroxiia e confira as condições de vínculo no Códice."
 			]
+			icon: "saintsdragons:atroxiia_egg"
+			id: "7B7EBDC0B31F47E2"
+			optional: true
+			rewards: [{
+				count: 5
+				id: "79247ABAE2899925"
+				item: "minecraft:oak_fence"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "4CF33A3FE8160507"
-					type: "advancement"
 					advancement: "saintsdragons:acquire_atroxiia_egg"
+					criterion: ""
+					id: "4CF33A3FE8160507"
 					title: "Obtenha o ovo"
-				}
-				{
-					id: "70BFDBB3E3657E12"
 					type: "advancement"
-					advancement: "saintsdragons:hatch_atroxiia"
-					title: "Faça o ovo eclodir"
 				}
-			]
-			rewards: [
 				{
-					id: "79247ABAE2899925"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 3
-					team_reward: false
+					advancement: "saintsdragons:hatch_atroxiia"
+					criterion: ""
+					id: "70BFDBB3E3657E12"
+					title: "Faça o ovo eclodir"
+					type: "advancement"
 				}
 			]
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
-			optional: true
+			title: "Ovo e eclosão · Atroxiia"
+			x: 11.0d
+			y: 34.0d
 		}
 		{
-			id: "76792E8BEDE294D2"
-			title: "Vínculo · Atroxiia"
-			icon: "saintsdragons:atroxiia_binder"
-			x: 16d
-			y: 34d
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"Planeje um recinto separado e estude a espécie antes de aproximar outros animais. Faça o transporte com o vinculador certo."
 				"O livro registra a domesticação por avanço. Você pode seguir outras espécies em paralelo ou continuar pelo manejo de seu primeiro companheiro."
+				"Use as barras como parte do Vinculador de Atroxiia. O núcleo e as escamas continuam necessários."
 			]
-			tasks: [
-				{
-					id: "2185EBFCD01076CB"
-					type: "advancement"
-					advancement: "saintsdragons:tame_atroxiia"
-					title: "Domestique Atroxiia"
-				}
-			]
-			rewards: [
-				{
-					id: "7AD20C523F361220"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
+			icon: "saintsdragons:atroxiia_binder"
+			id: "76792E8BEDE294D2"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "7AD20C523F361220"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "saintsdragons:tame_atroxiia"
+				criterion: ""
+				id: "2185EBFCD01076CB"
+				title: "Domestique Atroxiia"
+				type: "advancement"
+			}]
+			title: "Vínculo · Atroxiia"
+			x: 16.0d
+			y: 34.0d
 		}
 		{
-			id: "7D94B2C02EEA85B7"
-			title: "Transporte · Atroxiia"
-			icon: "saintsdragons:atroxiia_binder"
-			x: 21d
-			y: 34d
+			dependencies: ["76792E8BEDE294D2"]
 			description: [
 				"Fabrique o vinculador compatível no JEI. Teste guardar e libertar o companheiro num lugar seguro. O vinculador serve para a espécie indicada no nome."
+				"Use as penas na escova antes de levar Atroxiia em uma expedição."
 			]
-			tasks: [
-				{
-					id: "655BCDAC5AF05AC4"
-					type: "item"
-					item: "saintsdragons:atroxiia_binder"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7F7F128ECBCABDC1"
-					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"76792E8BEDE294D2"
-			]
+			icon: "saintsdragons:atroxiia_binder"
+			id: "7D94B2C02EEA85B7"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "7F7F128ECBCABDC1"
+				item: "minecraft:feather"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "655BCDAC5AF05AC4"
+				item: "saintsdragons:atroxiia_binder"
+				type: "item"
+			}]
+			title: "Transporte · Atroxiia"
+			x: 21.0d
+			y: 34.0d
 		}
 		{
-			id: "6612883E564B9FE6"
-			title: "Vínculo · Nulljaw"
-			icon: "saintsdragons:nulljaw_binder"
-			x: 16d
-			y: 38d
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"Consulte a espécie no Códice e registre a domesticação. Guarde espaço no inventário para o vinculador específico."
 				"O livro registra a domesticação por avanço. Você pode seguir outras espécies em paralelo ou continuar pelo manejo de seu primeiro companheiro."
+				"Use a pedra como parte do Vinculador de Nulljaw. Separe também fruta do coro e o núcleo."
 			]
-			tasks: [
-				{
-					id: "61EDCF0E76F7A5F5"
-					type: "advancement"
-					advancement: "saintsdragons:tame_nulljaw"
-					title: "Domestique Nulljaw"
-				}
-			]
-			rewards: [
-				{
-					id: "7EA2609DC90BA0CB"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
+			icon: "saintsdragons:nulljaw_binder"
+			id: "6612883E564B9FE6"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "7EA2609DC90BA0CB"
+				item: "minecraft:end_stone"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "saintsdragons:tame_nulljaw"
+				criterion: ""
+				id: "61EDCF0E76F7A5F5"
+				title: "Domestique Nulljaw"
+				type: "advancement"
+			}]
+			title: "Vínculo · Nulljaw"
+			x: 16.0d
+			y: 38.0d
 		}
 		{
-			id: "39275C1F0DAF2AEA"
-			title: "Transporte · Nulljaw"
-			icon: "saintsdragons:nulljaw_binder"
-			x: 21d
-			y: 38d
+			dependencies: ["6612883E564B9FE6"]
 			description: [
 				"Fabrique o vinculador compatível no JEI. Teste guardar e libertar o companheiro num lugar seguro. O vinculador serve para a espécie indicada no nome."
+				"Guarde a poção para testar o vinculador de Nulljaw em terreno alto com retorno seguro."
 			]
-			tasks: [
-				{
-					id: "04723439128FE477"
-					type: "item"
-					item: "saintsdragons:nulljaw_binder"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "11DDC5D63E6661AC"
-					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"6612883E564B9FE6"
-			]
+			icon: "saintsdragons:nulljaw_binder"
+			id: "39275C1F0DAF2AEA"
 			optional: true
+			rewards: [{
+				id: "11DDC5D63E6661AC"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:slow_falling"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "04723439128FE477"
+				item: "saintsdragons:nulljaw_binder"
+				type: "item"
+			}]
+			title: "Transporte · Nulljaw"
+			x: 21.0d
+			y: 38.0d
 		}
 		{
-			id: "5A6D45BB511FE7E8"
-			title: "Equipamento de transporte"
-			icon: "saintsdragons:dragon_binder_core"
-			x: 10d
-			y: 0d
+			dependencies: ["50BF09B315FDBF1F"]
 			description: [
 				"Monte um núcleo de vinculador e consulte o JEI para a receita específica do companheiro que escolheu. Teste a interação numa área aberta e confira o aviso do item."
+				"Reserve as penas para a escova. Faça o vinculador específico da espécie com o núcleo que já obteve."
 			]
-			tasks: [
-				{
-					id: "46055F740481A534"
-					type: "item"
-					item: "saintsdragons:dragon_binder_core"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "705C7397AF43F919"
-					type: "item"
-					item: "minecraft:iron_ingot"
-					count: 3
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"50BF09B315FDBF1F"
-			]
+			icon: "saintsdragons:dragon_binder_core"
+			id: "5A6D45BB511FE7E8"
+			rewards: [{
+				count: 2
+				id: "705C7397AF43F919"
+				item: "minecraft:feather"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "46055F740481A534"
+				item: "saintsdragons:dragon_binder_core"
+				type: "item"
+			}]
+			title: "Equipamento de transporte"
+			x: 10.0d
+			y: 0.0d
 		}
 		{
-			id: "72B9B698F84D0573"
-			title: "Um parceiro de viagem"
-			icon: "saintsdragons:dragon_binder_icon"
-			x: 15d
-			y: 0d
+			dependencies: ["5A6D45BB511FE7E8"]
 			description: [
 				"Registre o avanço de guardar um dragão no vinculador. Qualquer companheiro compatível serve. Prepare um lugar onde possa soltá-lo sem risco de ficar preso."
+				"Use os peixes em outra Refeição Farta e siga para Cuide do companheiro se a alimentação também estiver concluída."
 			]
-			tasks: [
-				{
-					id: "7C3510DC72548DFE"
-					type: "advancement"
-					advancement: "saintsdragons:pocket_dragon"
-					title: "Guarde um companheiro no vinculador"
-				}
-			]
-			rewards: [
-				{
-					id: "7A88E1A283A22132"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"5A6D45BB511FE7E8"
-			]
+			icon: "saintsdragons:dragon_binder_icon"
+			id: "72B9B698F84D0573"
+			rewards: [{
+				count: 2
+				id: "7A88E1A283A22132"
+				item: "minecraft:salmon"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "saintsdragons:pocket_dragon"
+				criterion: ""
+				id: "7C3510DC72548DFE"
+				title: "Guarde um companheiro no vinculador"
+				type: "advancement"
+			}]
+			title: "Um parceiro de viagem"
+			x: 15.0d
+			y: 0.0d
 		}
 		{
-			id: "736DD6D2A466B536"
-			title: "Cuide do companheiro"
-			icon: "saintsdragons:dragon_brush"
-			x: 20d
-			y: -4d
-			description: [
-				"Faça uma escova e separe alimento. Teste as interações com seu dragão no recinto, consulte o Códice para a espécie e compare a escova dourada como melhoria futura."
-			]
-			tasks: [
-				{
-					id: "79552EB86F5C9D7B"
-					type: "item"
-					item: "saintsdragons:dragon_brush"
-					count: 1L
-					consume_items: false
-				}
-				{
-					id: "2A7E38EF5354C88C"
-					type: "item"
-					item: "saintsdragons:hearty_dragon_meal"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "79423AC3E5F9FA90"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 4
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"72B9B698F84D0573"
 				"26AA9BBAF69C1176"
 			]
+			description: [
+				"Faça uma escova e separe alimento. Teste as interações com seu dragão no recinto, consulte o Códice para a espécie e compare a escova dourada como melhoria futura."
+				"Reponha parte dos ingredientes da refeição já fabricada para as próximas viagens com o companheiro."
+			]
+			icon: {
+				Count: 1
+				id: "saintsdragons:dragon_brush"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "736DD6D2A466B536"
 			optional: true
+			rewards: [{
+				count: 3
+				id: "79423AC3E5F9FA90"
+				item: "minecraft:egg"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "79552EB86F5C9D7B"
+					item: {
+						Count: 1
+						id: "saintsdragons:dragon_brush"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2A7E38EF5354C88C"
+					item: "saintsdragons:hearty_dragon_meal"
+					type: "item"
+				}
+			]
+			title: "Cuide do companheiro"
+			x: 20.0d
+			y: -4.0d
 		}
 		{
-			id: "77B04678671C6961"
-			title: "Liga de coração dracônico"
-			icon: "saintsdragons:dragonheart_alloy"
-			x: 11d
-			y: 5d
+			dependencies: ["40CAFE3E3E7357E4"]
 			description: [
 				"Encontre materiais de coração dracônico e veja no JEI a rota da liga e do cadinho. Reserve os primeiros lingotes para testar a progressão de forja."
+				"Prepare comida para abordar o enxame. A liga obtida fica reservada ao Dragonlord."
 			]
+			icon: "saintsdragons:dragonheart_alloy"
+			id: "77B04678671C6961"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "7FB7118D81D2DA00"
+				item: "minecraft:cooked_beef"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "1195A55CB2AD7121"
-					type: "item"
-					item: "saintsdragons:dragonheart_alloy"
+					consume_items: false
 					count: 2L
-					consume_items: false
+					id: "1195A55CB2AD7121"
+					item: "saintsdragons:dragonheart_alloy"
+					type: "item"
 				}
 				{
+					consume_items: false
 					id: "7E4DE5CC43B17EB8"
-					type: "item"
 					item: "saintsdragons:draconic_crucible"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7FB7118D81D2DA00"
 					type: "item"
-					item: "minecraft:iron_ingot"
-					count: 4
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"40CAFE3E3E7357E4"
-			]
-			optional: true
+			title: "Liga de coração dracônico"
+			x: 11.0d
+			y: 5.0d
 		}
 		{
-			id: "4985C447689E3825"
-			title: "Reconheça o enxame"
-			icon: "saintsdragons:draconian_controller"
-			x: 16d
-			y: 5d
+			dependencies: ["77B04678671C6961"]
 			description: [
 				"Consulte a origem e a função do controlador no Códice. Registre o encontro antes de enfrentar o enxame, em campo aberto e com o grupo abastecido."
+				"Deixe a regeneração pronta para enfrentar o enxame e combine uma rota de retirada para a equipe."
 			]
-			tasks: [
-				{
-					id: "35F7EFE314569718"
-					type: "advancement"
-					advancement: "saintsdragons:encounter_draconian_swarm"
-					title: "Encontre o enxame"
-				}
-			]
-			rewards: [
-				{
-					id: "72B25AF47535512E"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"77B04678671C6961"
-			]
+			icon: "saintsdragons:draconian_controller"
+			id: "4985C447689E3825"
 			optional: true
+			rewards: [{
+				id: "72B25AF47535512E"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:regeneration"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "saintsdragons:encounter_draconian_swarm"
+				criterion: ""
+				id: "35F7EFE314569718"
+				title: "Encontre o enxame"
+				type: "advancement"
+			}]
+			title: "Reconheça o enxame"
+			x: 16.0d
+			y: 5.0d
 		}
 		{
-			id: "73543DC72ABD3803"
-			title: "Equipamento de Dragonlord"
-			icon: "saintsdragons:dragonlord_sword"
-			x: 26d
-			y: 5d
-			description: [
-				"Consulte o conjunto de Dragonlord no JEI. Monte a espada e verifique quais peças de armadura aproveitam melhor os materiais restantes."
-			]
-			tasks: [
-				{
-					id: "7F0C26CC9E6A9A9F"
-					type: "item"
-					item: "saintsdragons:dragonlord_sword"
-					count: 1L
-					consume_items: false
-				}
-				{
-					id: "7ADED2BC32D2958A"
-					type: "advancement"
-					advancement: "saintsdragons:dragonlord_armor_set"
-					title: "Complete o conjunto Dragonlord"
-				}
-			]
-			rewards: [
-				{
-					id: "1FBAE1B1ECAEC947"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 5
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"77B04678671C6961"
 				"32939CBCB1221C5E"
 			]
+			description: [
+				"Consulte o conjunto de Dragonlord no JEI. Monte a espada e verifique quais peças de armadura aproveitam melhor os materiais restantes."
+				"Leve provisões para testar a mobilidade e a proteção do conjunto em uma saída curta."
+			]
+			icon: {
+				Count: 1
+				id: "saintsdragons:dragonlord_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "73543DC72ABD3803"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "1FBAE1B1ECAEC947"
+				item: "minecraft:golden_carrot"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "7F0C26CC9E6A9A9F"
+					item: {
+						Count: 1
+						id: "saintsdragons:dragonlord_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "saintsdragons:dragonlord_armor_set"
+					criterion: ""
+					id: "7ADED2BC32D2958A"
+					title: "Complete o conjunto Dragonlord"
+					type: "advancement"
+				}
+			]
+			title: "Equipamento de Dragonlord"
+			x: 26.0d
+			y: 5.0d
 		}
 		{
-			id: "7CB700A59A8A2234"
-			title: "Armadura Blood Tempest"
-			icon: "saintsdragons:blood_tempest_chestplate"
-			x: 26d
-			y: 10d
+			dependencies: ["40CAFE3E3E7357E4"]
 			description: [
 				"Explore a rota alternativa da armadura Blood Tempest e compare o conjunto completo com seu equipamento de classe. Reserve os espólios e confira as receitas no JEI."
+				"Use a velocidade para comparar a mobilidade do conjunto em uma expedição de reconhecimento."
+			]
+			icon: {
+				Count: 1
+				id: "saintsdragons:blood_tempest_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7CB700A59A8A2234"
+			optional: true
+			rewards: [{
+				id: "7CEBA5C1BED1063E"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:swiftness"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "saintsdragons:blood_tempest_armor_set"
+				criterion: ""
+				id: "784D50C78C8B3B03"
+				title: "Complete o conjunto Blood Tempest"
+				type: "advancement"
+			}]
+			title: "Armadura Blood Tempest"
+			x: 26.0d
+			y: 10.0d
+		}
+		{
+			id: "43A5300D365CDAAA"
+			title: "Abrigo de dois companheiros"
+			icon: "minecraft:oak_fence"
+			description: [
+				"Prepare espaços separados e uma rota de pouso. A comida repõe parte dos ingredientes do manejo."
+			]
+			x: 36
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"736DD6D2A466B536"
 			]
 			tasks: [
 				{
-					id: "784D50C78C8B3B03"
-					type: "advancement"
-					advancement: "saintsdragons:blood_tempest_armor_set"
-					title: "Complete o conjunto Blood Tempest"
+					id: "0B044CD95136AFBC"
+					type: "item"
+					item: "minecraft:oak_fence"
+					count: 12
+					consume_items: false
+				}
+				{
+					id: "453CF4006D12550C"
+					type: "item"
+					item: "saintsdragons:hearty_dragon_meal"
+					count: 2
+					consume_items: false
+				}
+				{
+					id: "4AB410BB034ABD7D"
+					type: "item"
+					item: "minecraft:hay_block"
+					count: 4
+					consume_items: false
 				}
 			]
 			rewards: [
 				{
-					id: "7CEBA5C1BED1063E"
+					id: "6B7C35515D7818DB"
 					type: "item"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:salmon"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "73AFE20C5A1BEAF8"
+					type: "item"
+					item: "minecraft:egg"
 					count: 4
 					team_reward: false
 				}
 			]
-			dependencies: [
-				"40CAFE3E3E7357E4"
+		}
+		{
+			id: "2A4960A1921918C1"
+			title: "Enxame com cobertura"
+			icon: "minecraft:golden_apple"
+			description: [
+				"Divida a equipe entre quem protege as montarias e quem segura o chão. Mantenha cura separada da área onde os dragões manobram. Os prêmios marcados como recompensa de equipe são compartilhados."
 			]
+			x: 36
+			y: -1.7
 			optional: true
+			shape: "square"
+			dependencies: [
+				"32939CBCB1221C5E"
+				"72B9B698F84D0573"
+			]
+			tasks: [
+				{
+					id: "49CF67ABE4E6F22A"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+					consume_items: false
+				}
+				{
+					id: "42C5583FE5EF087C"
+					type: "item"
+					item: "minecraft:splash_potion"
+					count: 2
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "090B583B6B87BFEB"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 1
+					team_reward: true
+				}
+				{
+					id: "0FCB28766E1A4F36"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "02926A6A61385F7A"
+			title: "Patrulha aérea avançada"
+			icon: "minecraft:firework_rocket"
+			description: [
+				"Testem os dois conjuntos em uma saída de reconhecimento, com um ponto de volta terrestre. A campanha principal segue disponível em paralelo. Os prêmios marcados como recompensa de equipe são compartilhados."
+			]
+			x: 36
+			y: 1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"73543DC72ABD3803"
+				"7CB700A59A8A2234"
+			]
+			tasks: [
+				{
+					id: "68BDD4B0A63DF8A7"
+					type: "item"
+					item: "minecraft:firework_rocket"
+					count: 12
+					consume_items: false
+				}
+				{
+					id: "4D9AB339DDC4DB47"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1FBE91779661D22F"
+					type: "item"
+					item: "minecraft:netherite_scrap"
+					count: 1
+					team_reward: true
+				}
+				{
+					id: "39CC6FC37D597F87"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 1
+					team_reward: true
+				}
+			]
 		}
 	]
-	subtitle: "Expedição da campanha que pode ser seguida em paralelo"
-	progression_mode: "flexible"
+	title: "Saint’s Dragons · Companheiros dracônicos"
 }

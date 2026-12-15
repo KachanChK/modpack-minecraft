@@ -1,0 +1,239 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_apple",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:experience_bottle",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "additional_rpg_jewelry:aquamarine",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "additional_rpg_jewelry:malachite",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ae2:fluix_glass_cable",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "alexscaves:polymer_plate",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "archers:medium_quiver",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "archers_expansion:tundra_hunter_head",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bards_rpg:diamond_lyre",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "betternether:cincinnasite_ingot",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "born_in_chaos_v1:dark_metal_ingot",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:black_steel_nugget",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dungeonnowloading:item_scraps",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "druids:fatal_poison_potion",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "explorerscompass:explorerscompass",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forcemaster_rpg:iron_knuckle",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:topaz",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:sapphire",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:relic_experience_bottle",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics_rpgs:lesser_evasion",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "more_relics:lesser_proc_earth_nature",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:prosperity_shard",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "paladins:iron_kite_shield",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rogues:iron_glaive",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "runes:small_rune_pouch",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saintsdragons:worldroot_ingot",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sophisticatedbackpacks:feeding_upgrade",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "spell_engine:spell_binding",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "supplementaries:antique_ink",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tconstruct:cobalt_nugget",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "twilightforest:charm_of_keeping_1",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "waystones:attuned_shard",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "witcher_rpg:dark_iron_ingot",
+          "weight": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="jornada_coop"
+version="1.0.0"
+displayName="Jornada Medieval - Expedições cooperativas"
+description='''Contratos, saque de exploração e chefes ajustados para grupos.'''
+[[dependencies.jornada_coop]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.28,48)"
+ordering="NONE"
+side="BOTH"

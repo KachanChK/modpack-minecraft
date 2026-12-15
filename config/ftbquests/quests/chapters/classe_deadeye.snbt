@@ -1,772 +1,983 @@
 {
-	id: "4E797A759B3E4F5E"
-	group: "7CF3FC8480127E2A"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
 	filename: "classe_deadeye"
-	title: "Atirador de elite"
-	tags: [
-		"jornada_deadeye"
-	]
-	icon: {
-		id: "spell_engine:spell_book"
-		tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/deadeye\"}}"
-	}
+	group: "7CF3FC8480127E2A"
+	id: "4E797A759B3E4F5E"
 	order_index: 9
+	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "74469FB7C40A3ACF"
-			title: "Primeiro ponto"
 			description: [
 				"Besta rápida e sequência de disparos. Leve munição extra e escolha posições onde possa recarregar protegido."
 				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
 				"Rota de armas • Crossbow → Besta rápida → Besta rápida de netherite."
 				"Guarde o livro de Atirador de elite nos Curios. O primeiro feitiço do livro é fast shot."
+				"Equipe o livro nos Curios e use os insumos na primeira arma ou na bolsa. Siga primeiro por Arma inicial."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/deadeye\"}}"
-			}
-			x: 0d
-			y: 0d
-			tasks: [
-				{
-					id: "763194752BE4B9D2"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "deadeye"
-					nodes: 1
-				}
-			]
-			rewards: [
-				{
-					id: "4EDEA80F67BB9A85"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 24
-					team_reward: false
-				}
-			]
+			id: "74469FB7C40A3ACF"
+			rewards: [{
+				count: 3
+				id: "4EDEA80F67BB9A85"
+				item: "minecraft:flint"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "deadeye"
+				id: "763194752BE4B9D2"
+				nodes: 1
+				title: "Invista no quadrado inicial"
+				type: "jornada:classe"
+			}]
+			title: "Primeiro ponto"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "60462E9C882E7C44"
-			title: "Arma intermediária · Besta rápida"
+			dependencies: ["080AC2796BE6EC21"]
 			description: [
 				"Na receita, separe Iron ingot, Redstone, Tripwire hook, String. Veja as quantidades exatas no JEI."
 				"Besta rápida e sequência de disparos. Leve munição extra e escolha posições onde possa recarregar protegido."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Reserve o ouro para a liga de netherita. Guarde a arma-base e reúna os detritos e o molde para Besta rápida de netherite."
 			]
-			icon: "archers:rapid_crossbow"
-			x: 8d
-			y: -4d
-			tasks: [
-				{
-					id: "0EC93B327D63EC45"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "deadeye"
-					nodes: 1
+			icon: {
+				Count: 1
+				id: "archers:rapid_crossbow"
+				tag: {
+					Damage: 0
 				}
-				{
-					id: "7C872C641EA3EC29"
-					type: "item"
-					item: "archers:rapid_crossbow"
-					count: 1L
-					consume_items: false
-				}
-			]
+			}
+			id: "60462E9C882E7C44"
 			rewards: [
+				{
+					count: 2
+					id: "7E19114EAEFC7EF1"
+					item: "minecraft:gold_ingot"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "1A5749B88AC320F8"
 					type: "xp"
-					xp: 25
-				}
-				{
-					id: "7E19114EAEFC7EF1"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-				{
-					id: "5D8425A542369294"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
+					xp: 15
 				}
 			]
-			dependencies: [
-				"080AC2796BE6EC21"
+			tasks: [
+				{
+					class_key: "deadeye"
+					id: "0EC93B327D63EC45"
+					nodes: 1
+					title: "Invista no quadrado inicial"
+					type: "jornada:classe"
+				}
+				{
+					consume_items: false
+					id: "7C872C641EA3EC29"
+					item: {
+						Count: 1
+						id: "archers:rapid_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
 			]
+			title: "Arma intermediária · Besta rápida"
+			x: 8.0d
+			y: -4.0d
 		}
 		{
-			id: "7F64F6E07FDCDDCC"
-			title: "Aplique sua especialização"
+			dependencies: ["2CB15783250322C2"]
 			description: [
 				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
 				"Teste Fast Shot depois de preparar a besta. Observe o intervalo entre a primeira sequência e a recarga."
 				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+				"Teste a nova habilidade com a poção à mão e acumule oito nós para Domínio do ramo."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/deadeye\"}}"
-			}
-			x: 12d
-			y: 4d
-			tasks: [
-				{
-					id: "15947E7F423F75A4"
-					type: "jornada:classe"
-					title: "Invista em 4 nós deste ramo"
-					class_key: "deadeye"
-					nodes: 4
+			id: "7F64F6E07FDCDDCC"
+			rewards: [{
+				id: "40A4B0C828852B6F"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:night_vision"
+					}
 				}
-			]
-			rewards: [
-				{
-					id: "40A4B0C828852B6F"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-				{
-					id: "74603E45B2EE987F"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"2CB15783250322C2"
-			]
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "deadeye"
+				id: "15947E7F423F75A4"
+				nodes: 4
+				title: "Invista em 4 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Aplique sua especialização"
+			x: 12.0d
+			y: 4.0d
 		}
 		{
-			id: "7046E40FBBDD5CDD"
-			title: "Domínio do ramo"
+			dependencies: ["7F64F6E07FDCDDCC"]
 			description: [
 				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
 				"Besta rápida e sequência de disparos. Leve munição extra e escolha posições onde possa recarregar protegido."
 				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+				"Use os níveis para reparar ou encantar na bigorna. Complete as linhas de arma e traje antes de Pronto para a expedição."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/deadeye\"}}"
-			}
-			x: 16d
-			y: 4d
-			tasks: [
-				{
-					id: "7F1ABD6DCBCF4AD7"
-					type: "jornada:classe"
-					title: "Invista em 8 nós deste ramo"
-					class_key: "deadeye"
-					nodes: 8
-				}
-			]
-			rewards: [
-				{
-					id: "573E478D67E40D11"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "78AE1D6B3FEA987A"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 6
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7F64F6E07FDCDDCC"
-			]
+			id: "7046E40FBBDD5CDD"
+			rewards: [{
+				count: 4
+				id: "573E478D67E40D11"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "deadeye"
+				id: "7F1ABD6DCBCF4AD7"
+				nodes: 8
+				title: "Invista em 8 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Domínio do ramo"
+			x: 16.0d
+			y: 4.0d
 		}
 		{
-			id: "080AC2796BE6EC21"
-			title: "Arma inicial · Crossbow"
-			icon: "minecraft:crossbow"
-			x: 4d
-			y: -4d
+			dependencies: ["74469FB7C40A3ACF"]
 			description: [
 				"Consulte o JEI para ver as fontes e opções de uso desse item no pack."
 				"Besta rápida e sequência de disparos. Leve munição extra e escolha posições onde possa recarregar protegido."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Besta rápida. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "minecraft:crossbow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "080AC2796BE6EC21"
+			rewards: [{
+				id: "7451DDE26EE108D6"
+				item: "minecraft:redstone"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7F4C80629A323EC9"
-					type: "jornada:classe"
 					class_key: "deadeye"
+					id: "7F4C80629A323EC9"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "58E211DCE1BB5C4E"
-					type: "item"
-					item: "minecraft:crossbow"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7451DDE26EE108D6"
+					id: "58E211DCE1BB5C4E"
+					item: {
+						Count: 1
+						id: "minecraft:crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:arrow"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"74469FB7C40A3ACF"
-			]
+			title: "Arma inicial · Crossbow"
+			x: 4.0d
+			y: -4.0d
 		}
 		{
-			id: "51E3E49F5D1DAEEC"
-			title: "Arma final · Besta rápida de netherite"
-			icon: "archers:netherite_rapid_crossbow"
-			x: 12d
-			y: -4d
+			dependencies: ["60462E9C882E7C44"]
 			description: [
 				"Na bancada de ferraria, use Besta rápida, Netherite upgrade smithing template, Netherite ingot."
 				"Besta rápida e sequência de disparos. Leve munição extra e escolha posições onde possa recarregar protegido."
 				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+				"Leve uma reserva de flechas para testar o alcance da arma final. Complete a armadura e o treino antes de fechar a expedição."
 			]
+			icon: {
+				Count: 1
+				id: "archers:netherite_rapid_crossbow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "51E3E49F5D1DAEEC"
+			rewards: [{
+				count: 16
+				id: "7046CB97DCE12B83"
+				item: "minecraft:arrow"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "77658D23B8081A5F"
-					type: "jornada:classe"
 					class_key: "deadeye"
+					id: "77658D23B8081A5F"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "3B305B027EE0F686"
-					type: "item"
-					item: "archers:netherite_rapid_crossbow"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7046CB97DCE12B83"
+					id: "3B305B027EE0F686"
+					item: {
+						Count: 1
+						id: "archers:netherite_rapid_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:arrow"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"60462E9C882E7C44"
-			]
+			title: "Arma final · Besta rápida de netherite"
+			x: 12.0d
+			y: -4.0d
 		}
 		{
-			id: "7A35C03B6D885964"
-			title: "Traje inicial · Túnica de arqueiro"
-			icon: "archers:archer_armor_chest"
-			x: 4d
-			y: 0d
+			dependencies: ["74469FB7C40A3ACF"]
 			description: [
 				"Na receita, separe Chain, Leather. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Capuz de arqueiro · Túnica de arqueiro · Calças de arqueiro · Botas de arqueiro."
+				"Separe o material do prêmio para começar uma peça de Deadeye Tunic. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "archers:archer_armor_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7A35C03B6D885964"
+			rewards: [{
+				id: "4E55A78F2093EF31"
+				item: "more_rpg_classes:hardened_leather"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "79B5657C7281DA75"
-					type: "jornada:classe"
 					class_key: "deadeye"
+					id: "79B5657C7281DA75"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "78C353A2FDE0CFC8"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:archer_armor_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7D7E01CFB5859AB6"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:archer_armor_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7B9E3140D8C05193"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:archer_armor_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "6C816F71D5C3E384"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers:archer_armor_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "4E55A78F2093EF31"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"74469FB7C40A3ACF"
-			]
+			title: "Traje inicial · Túnica de arqueiro"
+			x: 4.0d
+			y: 0.0d
 		}
 		{
-			id: "3DB5A7829A42AAE1"
-			title: "Traje de progressão · Deadeye Tunic"
-			icon: "archers_expansion:deadeye_chest"
-			x: 8d
-			y: 0d
+			dependencies: ["7A35C03B6D885964"]
 			description: [
 				"Na receita, separe Gold ingot, Hardened Leather, Rabbit hide, Spider eye. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Deadeye Hood · Deadeye Tunic · Deadeye Leggings · Deadeye Boots."
+				"Use o material para copiar seu molde e guarde todas as peças-base para Netherite Deadeye Tunic."
 			]
+			icon: {
+				Count: 1
+				id: "archers_expansion:deadeye_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3DB5A7829A42AAE1"
+			rewards: [{
+				count: 4
+				id: "45FD78C7752EDEBF"
+				item: "minecraft:netherrack"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "3336D97690C4819A"
-					type: "jornada:classe"
 					class_key: "deadeye"
+					id: "3336D97690C4819A"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "79C07227C9233227"
+					item: {
+						Count: 1
+						id: "archers_expansion:deadeye_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:deadeye_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "61360A11246E4F26"
+					item: {
+						Count: 1
+						id: "archers_expansion:deadeye_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:deadeye_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "4453F2989B9B3590"
+					item: {
+						Count: 1
+						id: "archers_expansion:deadeye_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:deadeye_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7F209E5023518296"
+					item: {
+						Count: 1
+						id: "archers_expansion:deadeye_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:deadeye_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "45FD78C7752EDEBF"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7A35C03B6D885964"
-			]
+			title: "Traje de progressão · Deadeye Tunic"
+			x: 8.0d
+			y: 0.0d
 		}
 		{
-			id: "724C7EF6DEADBB55"
-			title: "Traje de progressão · Netherite Deadeye Tunic"
-			icon: "archers_expansion:netherite_deadeye_chest"
-			x: 12d
-			y: 0d
+			dependencies: ["3DB5A7829A42AAE1"]
 			description: [
 				"Na bancada de ferraria, use Deadeye Tunic, Netherite upgrade smithing template, Netherite ingot."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Netherite Deadeye Hood · Netherite Deadeye Tunic · Netherite Deadeye Leggings · Netherite Deadeye Boots."
+				"Prepare as peças que já tem antes de montar Bounty Hunter Tunic. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "archers_expansion:netherite_deadeye_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "724C7EF6DEADBB55"
+			rewards: [{
+				count: 3
+				id: "5349A79BE69758CA"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "758F563BCEB97EE3"
-					type: "jornada:classe"
 					class_key: "deadeye"
+					id: "758F563BCEB97EE3"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "16835C41F272F88D"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_deadeye_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:netherite_deadeye_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "0199F879AC907469"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_deadeye_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:netherite_deadeye_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "729250EA1B2B6DF3"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_deadeye_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:netherite_deadeye_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "742BBE739CC813B8"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_deadeye_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:netherite_deadeye_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "5349A79BE69758CA"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"3DB5A7829A42AAE1"
-			]
+			title: "Traje de progressão · Netherite Deadeye Tunic"
+			x: 12.0d
+			y: 0.0d
 		}
 		{
-			id: "71A80DA16BAC9BD0"
-			title: "Traje final · Bounty Hunter Tunic"
-			icon: "archers_expansion:bounty_hunter_chest"
-			x: 16d
-			y: 0d
+			dependencies: ["724C7EF6DEADBB55"]
 			description: [
 				"Na bancada de ferraria, use Deadeye Tunic, Modelo de Ferraria, General's Lost Crystal."
 				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
 				"Peças • Bounty Hunter Hood · Bounty Hunter Tunic · Bounty Hunter Leggings · Bounty Hunter Boots."
+				"Use a comida em um teste curto da proteção do conjunto. Combine a armadura com a arma final e oito nós para a última tarefa."
 			]
+			icon: {
+				Count: 1
+				id: "archers_expansion:bounty_hunter_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "71A80DA16BAC9BD0"
+			rewards: [{
+				count: 4
+				id: "0E54DE732A41FEB5"
+				item: "minecraft:cooked_salmon"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "786E066F56508C8A"
-					type: "jornada:classe"
 					class_key: "deadeye"
+					id: "786E066F56508C8A"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "31416B9961BB04E1"
+					item: {
+						Count: 1
+						id: "archers_expansion:bounty_hunter_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:bounty_hunter_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "460734387DB4423D"
+					item: {
+						Count: 1
+						id: "archers_expansion:bounty_hunter_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:bounty_hunter_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "2E9474BD9665211A"
+					item: {
+						Count: 1
+						id: "archers_expansion:bounty_hunter_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:bounty_hunter_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7F2541C9B597E407"
+					item: {
+						Count: 1
+						id: "archers_expansion:bounty_hunter_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "archers_expansion:bounty_hunter_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "0E54DE732A41FEB5"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"724C7EF6DEADBB55"
-			]
+			title: "Traje final · Bounty Hunter Tunic"
+			x: 16.0d
+			y: 0.0d
 		}
 		{
-			id: "7E9178670C6A053D"
-			title: "Prepare sua bolsa"
-			icon: "minecraft:arrow"
-			x: 4d
-			y: 4d
+			dependencies: ["74469FB7C40A3ACF"]
 			description: [
 				"Separe os itens para esta especialização • Arrow ×16 · Aljava ×1."
 				"Leve o consumível ou equipamento indicado e organize um espaço livre para trocar de arma durante a luta."
 				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+				"Combine o sílex com penas e gravetos para repor as flechas usadas no treino. Leve a aljava e complete a arma indicada no primeiro combate."
 			]
+			icon: "minecraft:arrow"
+			id: "7E9178670C6A053D"
+			rewards: [{
+				count: 2
+				id: "27361C276A5F61C4"
+				item: "minecraft:flint"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "2693CD8101C82D98"
-					type: "jornada:classe"
 					class_key: "deadeye"
+					id: "2693CD8101C82D98"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7799A136AE70650D"
-					type: "item"
-					item: "minecraft:arrow"
+					consume_items: false
 					count: 16L
-					consume_items: false
-				}
-				{
-					id: "7C34D9864E498014"
-					type: "item"
-					item: "archers:small_quiver"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "27361C276A5F61C4"
-					type: "item"
+					id: "7799A136AE70650D"
 					item: "minecraft:arrow"
-					count: 4
-					team_reward: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7C34D9864E498014"
+					item: "archers:small_quiver"
+					type: "item"
 				}
 			]
-			dependencies: [
-				"74469FB7C40A3ACF"
-			]
+			title: "Prepare sua bolsa"
+			x: 4.0d
+			y: 4.0d
 		}
 		{
-			id: "2CB15783250322C2"
-			title: "Primeiro feitiço em campo"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/deadeye\"}}"
-			}
-			x: 8d
-			y: 4d
-			description: [
-				"Teste Fast Shot depois de preparar a besta. Observe o intervalo entre a primeira sequência e a recarga."
-				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
-			]
-			tasks: [
-				{
-					id: "7246E8096EACB798"
-					type: "jornada:classe"
-					class_key: "deadeye"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "7307F28200B2B3E0"
-					type: "advancement"
-					advancement: "jornada:treino/deadeye"
-					title: "Lance o feitiço inicial"
-				}
-			]
-			rewards: [
-				{
-					id: "30619B7FE5865A81"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 4
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"7E9178670C6A053D"
 				"60462E9C882E7C44"
 			]
+			description: [
+				"Teste Fast Shot depois de preparar a besta. Observe o intervalo entre a primeira sequência e a recarga."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+				"Reponha a munição gasta no treino. Depois invista nos quadrados do ramo até Aplique sua especialização registrar quatro nós."
+			]
+			id: "2CB15783250322C2"
+			rewards: [{
+				count: 12
+				id: "30619B7FE5865A81"
+				item: "minecraft:arrow"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "deadeye"
+					id: "7246E8096EACB798"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
+				}
+				{
+					advancement: "jornada:treino/deadeye"
+					criterion: ""
+					id: "7307F28200B2B3E0"
+					title: "Lance o feitiço inicial"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro feitiço em campo"
+			x: 8.0d
+			y: 4.0d
 		}
 		{
-			id: "5ACF994190BA60FF"
-			title: "Arma secundária · Arco curto mecânico"
-			icon: "archers:mechanic_shortbow"
-			x: 12d
-			y: -8d
+			dependencies: ["60462E9C882E7C44"]
 			description: [
 				"Na receita, separe Iron ingot, Redstone, String. Veja as quantidades exatas no JEI."
 				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+				"Use as penas para repor materiais da aljava e teste a alternativa antes de trocar a arma principal."
 			]
+			icon: {
+				Count: 1
+				id: "archers:mechanic_shortbow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5ACF994190BA60FF"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "792F87399F4EAE61"
+				item: "minecraft:feather"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "77FECC3487D34F71"
-					type: "jornada:classe"
 					class_key: "deadeye"
+					id: "77FECC3487D34F71"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7DC265F458D53919"
-					type: "item"
-					item: "archers:mechanic_shortbow"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "792F87399F4EAE61"
+					id: "7DC265F458D53919"
+					item: {
+						Count: 1
+						id: "archers:mechanic_shortbow"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"60462E9C882E7C44"
-			]
-			optional: true
+			title: "Arma secundária · Arco curto mecânico"
+			x: 12.0d
+			y: -8.0d
 		}
 		{
-			id: "746552CB1E92A836"
-			title: "Joias e acessórios"
-			icon: "jewelry:topaz_ring"
-			x: 8d
-			y: 8d
+			dependencies: ["7E9178670C6A053D"]
 			description: [
 				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
 				"Anel de topázio • Na receita, separe Topázio, Gold ingot. Veja as quantidades exatas no JEI."
 				"Amuleto do estride darnassiano • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Equipe a joia no slot compatível dos Curios e compare os efeitos. A próxima etapa de variantes pede a arma final."
 			]
+			icon: "jewelry:topaz_ring"
+			id: "746552CB1E92A836"
+			optional: true
+			rewards: [{
+				id: "0A4C5A348FA70ED5"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "751A39EC8DD00E1D"
-					type: "jornada:classe"
 					class_key: "deadeye"
+					id: "751A39EC8DD00E1D"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "755D0970456C1363"
-					type: "item"
-					item: "jewelry:topaz_ring"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "0A4C5A348FA70ED5"
+					id: "755D0970456C1363"
+					item: "jewelry:topaz_ring"
 					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"7E9178670C6A053D"
-			]
-			optional: true
+			title: "Joias e acessórios"
+			x: 8.0d
+			y: 8.0d
 		}
 		{
-			id: "7B053B6A7726E1A0"
-			title: "Tesouros e variantes"
-			icon: "minecraft:amethyst_shard"
-			x: 16d
-			y: 8d
-			description: [
-				"Besta dos Golpes Implacáveis • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
-				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
-			]
-			tasks: [
-				{
-					id: "7B58651C5B8F6419"
-					type: "jornada:classe"
-					class_key: "deadeye"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "1039B2C5F41E776F"
-					type: "checkmark"
-					title: "Escolha uma alternativa depois de consultar o JEI"
-				}
-			]
-			rewards: [
-				{
-					id: "7328CBDE50519C77"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 2
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"746552CB1E92A836"
 				"51E3E49F5D1DAEEC"
 			]
-			optional: true
-		}
-		{
-			id: "2E7B2444F6B13E86"
-			title: "Pronto para a expedição"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/deadeye\"}}"
-			}
-			x: 20d
-			y: 4d
 			description: [
-				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
-				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Besta dos Golpes Implacáveis • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+				"Leve as quatro flechas de lentidão para testar controle de alvo à distância com a sua variante de arma."
 			]
+			icon: "minecraft:amethyst_shard"
+			id: "7B053B6A7726E1A0"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "7328CBDE50519C77"
+				item: {
+					Count: 1
+					id: "minecraft:tipped_arrow"
+					tag: {
+						Potion: "minecraft:slowness"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "04B4421E01688F20"
-					type: "jornada:classe"
 					class_key: "deadeye"
-					nodes: 8
-					title: "Desbloqueie 8 nós do ramo"
+					id: "7B58651C5B8F6419"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7C283BF70C978275"
+					id: "1039B2C5F41E776F"
+					title: "Escolha uma alternativa depois de consultar o JEI"
 					type: "checkmark"
-					title: "Revise o equipamento e faça um teste de combate"
 				}
 			]
-			rewards: [
-				{
-					id: "3B73F5317D5A0770"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "4B63D32045616741"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-			]
+			title: "Tesouros e variantes"
+			x: 16.0d
+			y: 8.0d
+		}
+		{
 			dependencies: [
 				"51E3E49F5D1DAEEC"
 				"71A80DA16BAC9BD0"
 				"7046E40FBBDD5CDD"
 			]
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Leve a provisão para uma expedição ou arena ainda pendente e teste o conjunto completo com sua segunda configuração, se tiver uma."
+			]
+			id: "2E7B2444F6B13E86"
 			optional: true
+			rewards: [{
+				count: 8
+				id: "3B73F5317D5A0770"
+				item: "minecraft:spectral_arrow"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "deadeye"
+					id: "04B4421E01688F20"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+					type: "jornada:classe"
+				}
+				{
+					id: "7C283BF70C978275"
+					title: "Revise o equipamento e faça um teste de combate"
+					type: "checkmark"
+				}
+			]
+			title: "Pronto para a expedição"
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			id: "16E2B8E0861E9202"
+			title: "Preparação · Fogo de cobertura"
+			icon: "minecraft:arrow"
+			description: [
+				"Recarregue atrás de cobertura e avise quando a janela do próximo disparo estiver pronta. Marque a volta antes de gastar os consumíveis da primeira saída."
+			]
+			x: 28
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"74469FB7C40A3ACF"
+			]
+			tasks: [
+				{
+					id: "2FCEF7F9396B6B38"
+					type: "jornada:classe"
+					class_key: "deadeye"
+					nodes: 1
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "118DD65F20FB6E4B"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					consume_items: false
+				}
+				{
+					id: "6BE6E807D84BC43A"
+					type: "item"
+					item: "minecraft:torch"
+					count: 6
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3F0516461EF472D0"
+					type: "item"
+					item: "minecraft:flint"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "7A7D85DF30AB5A7D"
+			title: "Patrulha · Fogo de cobertura"
+			icon: "archers:rapid_crossbow"
+			description: [
+				"Recarregue atrás de cobertura e avise quando a janela do próximo disparo estiver pronta. A patrulha registra os abates da equipe. O resgate depende dos nós do seu próprio ramo."
+			]
+			x: 28
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"2CB15783250322C2"
+				"16E2B8E0861E9202"
+			]
+			tasks: [
+				{
+					id: "6E5F5A50E7FEFB65"
+					type: "jornada:classe"
+					class_key: "deadeye"
+					nodes: 4
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "4E1CA5AC5513BAE1"
+					type: "item"
+					item: "archers:rapid_crossbow"
+					count: 1
+					consume_items: false
+				}
+				{
+					id: "52CB0331F5F1C5B5"
+					type: "kill"
+					entity: "minecraft:pillager"
+					value: 6
+				}
+			]
+			rewards: [
+				{
+					id: "000955B94343E280"
+					type: "item"
+					item: "minecraft:spectral_arrow"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5911C4D21BFA2D21"
+			title: "Expedição em grupo · Fogo de cobertura"
+			icon: "minecraft:golden_carrot"
+			description: [
+				"Recarregue atrás de cobertura e avise quando a janela do próximo disparo estiver pronta. Prepare uma segunda expedição com outra formação de aliados. Use o prêmio para manter o arsenal, a cura ou a munição da sua função."
+			]
+			x: 28
+			y: 1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"7A7D85DF30AB5A7D"
+				"7046E40FBBDD5CDD"
+				"71E2ED345776C1E4"
+			]
+			tasks: [
+				{
+					id: "36801080C660E197"
+					type: "jornada:classe"
+					class_key: "deadeye"
+					nodes: 8
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "4209440A53DC14DE"
+					type: "kill"
+					entity: "minecraft:pillager"
+					value: 10
+				}
+				{
+					id: "3D85C1CA32A0AEA1"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "56FEEA4DDCDBB76A"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 10
+					team_reward: false
+				}
+				{
+					id: "397495BFB6032B3A"
+					type: "item"
+					item: "minecraft:spectral_arrow"
+					count: 6
+					team_reward: false
+				}
+			]
 		}
 	]
-	default_quest_shape: "square"
+	tags: ["jornada_deadeye"]
+	title: "Atirador de elite"
 }

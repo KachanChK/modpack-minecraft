@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "package": "jornada.mixin",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "SkillsAccess",
+    "PlayerDataAccess",
+    "SkillsMixin",
+    "ClaimMixin",
+    "ClassGearMixin",
+    "SpellBookMixin",
+    "EquippedBookMixin"
+  ],
+  "client": [
+    "SkillViewMixin",
+    "BookHudMixin",
+    "ClientStateAccess",
+    "SpellHotbarMixin",
+    "WeaponAttackMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

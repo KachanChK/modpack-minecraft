@@ -1,1160 +1,1206 @@
 {
-	id: "5ECDEF936D949DF0"
-	group: "21860DA5E29697B5"
-	filename: "15_cataclysm"
-	title: "Cataclysm · A caçada aos colossos"
-	icon: "cataclysm:black_steel_ingot"
-	order_index: 14
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
+	filename: "15_cataclysm"
+	group: "21860DA5E29697B5"
+	hide_quest_details_until_startable: false
+	icon: "cataclysm:black_steel_ingot"
+	id: "5ECDEF936D949DF0"
+	order_index: 0
+	progression_mode: "linear"
 	quest_links: [ ]
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "7A9CD0FCA6C93912"
-			title: "Prepare a caçada aos colossos"
-			description: [
-				"A guilda abre a caçada após concluir O Labirinto conquistado, O guardião de ferro, Night Lich e Chamas da fortaleza."
-				"Comece por Ancient Remnant, Netherite Monstrosity e The Harbinger. As expedições seguintes abrem conforme as derrotas. Os localizadores são opcionais."
-				"Antes de atacar um colosso, confirme que a missão de combate está aberta. Registre a descoberta da estrutura no livro para liberar a luta."
-				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
-			]
-			icon: "cataclysm:black_steel_ingot"
-			x: 0.00d
-			y: 0.00d
-			shape: "gear"
-			size: 1.4d
 			dependencies: [
 				"513E63E5558F0E81"
 				"397CE7F85E735B18"
 				"699709978664E97C"
 				"69C992F7B6303E7A"
 			]
-			tasks: [
-				{
-					id: "785D072CE8988FB7"
-					type: "checkmark"
-				}
+			description: [
+				"A guilda abre a caçada após concluir O Labirinto conquistado, O guardião de ferro, Night Lich e Chamas da fortaleza."
+				"Comece por Ancient Remnant, Netherite Monstrosity e The Harbinger. As expedições seguintes abrem conforme as derrotas. Os localizadores são opcionais."
+				"Antes de atacar um colosso, confirme que a missão de combate está aberta. Registre a descoberta da estrutura no livro para liberar a luta."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Prepare escudo e comida. Ancient Remnant, Harbinger e a Monstruosidade são as entradas da caçada conforme a dimensão já aberta."
 			]
+			icon: "cataclysm:black_steel_ingot"
+			id: "7A9CD0FCA6C93912"
 			rewards: [
+				{
+					count: 4
+					id: "789C9E1EBBAF3CE7"
+					item: "minecraft:golden_carrot"
+					team_reward: false
+					type: "item"
+				}
+				{
+					count: 2
+					id: "58426547FD3318B6"
+					item: "minecraft:iron_ingot"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "7526089BC43D81B7"
 					type: "xp"
-					xp: 55
-				}
-				{
-					id: "789C9E1EBBAF3CE7"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "58426547FD3318B6"
-					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 4
-					team_reward: false
+					xp: 33
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				id: "785D072CE8988FB7"
+				type: "checkmark"
+			}]
+			title: "Prepare a caçada aos colossos"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "5BD01D0F2F623064"
-			title: "Localizador · Ancient Remnant"
+			dependencies: ["7A9CD0FCA6C93912"]
 			description: [
 				"Obtenha o olho apropriado. Consulte a receita e siga suas pistas para localizar a estrutura. O olho é uma ajuda; descobrir a arena diretamente também permite lutar."
 				"Objetivo de inventário • Olho do Deserto. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Marque os caminhos da pirâmide para recuar quando começar a luta do Remnant."
 			]
 			icon: "cataclysm:desert_eye"
-			x: 5.40d
-			y: -9.20d
+			id: "5BD01D0F2F623064"
 			optional: true
-			dependencies: [
-				"7A9CD0FCA6C93912"
-			]
-			tasks: [
-				{
-					id: "00877B11276C9E0F"
-					type: "item"
-					item: "cataclysm:desert_eye"
-					count: 1L
-					consume_items: false
-				}
-			]
 			rewards: [
+				{
+					count: 8
+					id: "4BB8BA76B84B6A05"
+					item: "minecraft:torch"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "5B7FBCEB84AABC76"
 					type: "xp"
-					xp: 25
-				}
-				{
-					id: "4BB8BA76B84B6A05"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
+					xp: 15
 				}
 			]
+			tasks: [{
+				consume_items: false
+				id: "00877B11276C9E0F"
+				item: "cataclysm:desert_eye"
+				type: "item"
+			}]
+			title: "Localizador · Ancient Remnant"
+			x: 5.4d
+			y: -9.2d
 		}
 		{
-			id: "15429BBAD78627D4"
-			title: "Encontre · Ancient Remnant"
+			dependencies: ["7A9CD0FCA6C93912"]
 			description: [
 				"Procure a Cursed Pyramid com Desert Eye. Enfrente o Remnant evitando suas áreas de ataque. O avanço de localização registra a descoberta."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Use a velocidade para reposicionar na pirâmide depois de localizar a arena."
 			]
 			icon: "cataclysm:sandstone_poison_dart_trap"
-			x: 5.40d
-			y: -6.90d
-			dependencies: [
-				"7A9CD0FCA6C93912"
-			]
-			tasks: [
-				{
-					id: "68FB0FA75BD559CA"
-					type: "advancement"
-					advancement: "cataclysm:find_cursed_pyramid"
-				}
-			]
+			id: "15429BBAD78627D4"
 			rewards: [
+				{
+					id: "7612DA8C5A9D2320"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:swiftness"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "02D3B01A43F3504F"
 					type: "xp"
-					xp: 45
-				}
-				{
-					id: "7612DA8C5A9D2320"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 5
-					team_reward: false
+					xp: 27
 				}
 			]
+			tasks: [{
+				advancement: "cataclysm:find_cursed_pyramid"
+				criterion: ""
+				id: "68FB0FA75BD559CA"
+				type: "advancement"
+			}]
+			title: "Encontre · Ancient Remnant"
+			x: 5.4d
+			y: -6.9d
 		}
 		{
-			id: "6F8D349AA4866FB2"
-			title: "Derrote Ancient Remnant"
+			dependencies: ["15429BBAD78627D4"]
 			description: [
 				"Procure a Cursed Pyramid com Desert Eye. Enfrente o Remnant evitando suas áreas de ataque. A vitória é detectada pelo avanço nativo de Cataclysm."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
 				"Procure o altar e verifique o item de ativação no JEI antes de gastar materiais. Mantenha uma saída livre na entrada da pirâmide e separe uma posição para os ataques distantes."
+				"Guarde a respiração aquática para a Cidade Submersa. A rota do Leviathan também pede Harbinger, e Maledictus pede a Monstruosidade."
 			]
 			icon: "cataclysm:remnant_skull"
-			x: 10.80d
-			y: -4.60d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"15429BBAD78627D4"
-			]
-			tasks: [
-				{
-					id: "69405FA20F7034AA"
-					type: "advancement"
-					advancement: "cataclysm:kill_remnant"
-				}
-			]
+			id: "6F8D349AA4866FB2"
 			rewards: [
 				{
-					id: "1E7194C4423A0426"
-					type: "xp"
-					xp: 150
+					id: "74717C89D2EC1B5B"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:water_breathing"
+						}
+					}
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "74717C89D2EC1B5B"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 4
+					count: 2
+					id: "1E7194C4423A0426"
+					item: "minecraft:iron_ingot"
 					team_reward: false
+					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				advancement: "cataclysm:kill_remnant"
+				criterion: ""
+				id: "69405FA20F7034AA"
+				type: "advancement"
+			}]
+			title: "Derrote Ancient Remnant"
+			x: 10.8d
+			y: -4.6d
 		}
 		{
-			id: "65A8B07E4E586227"
-			title: "Localizador · Maledictus"
+			dependencies: [
+				"7A9CD0FCA6C93912"
+				"6F8D349AA4866FB2"
+				"44D766BDF44E7013"
+			]
 			description: [
 				"Obtenha o olho apropriado. Consulte a receita e siga suas pistas para localizar a estrutura. O olho é uma ajuda; descobrir a arena diretamente também permite lutar."
 				"Objetivo de inventário • Olho da Maldição. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Use o couro para uma bolsa de reposição e leve seu localizador para a Prisão Congelada."
 			]
 			icon: "cataclysm:cursed_eye"
-			x: 16.20d
-			y: -5.75d
+			id: "65A8B07E4E586227"
 			optional: true
+			rewards: [
+				{
+					count: 3
+					id: "79166DDDD426A433"
+					item: "minecraft:leather"
+					team_reward: false
+					type: "item"
+				}
+				{
+					id: "4FE8B3526802CC5E"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "4396C922DAC7A41E"
+				item: "cataclysm:cursed_eye"
+				type: "item"
+			}]
+			title: "Localizador · Maledictus"
+			x: 16.2d
+			y: -5.75d
+		}
+		{
 			dependencies: [
 				"7A9CD0FCA6C93912"
 				"6F8D349AA4866FB2"
 				"44D766BDF44E7013"
 			]
-			tasks: [
-				{
-					id: "4396C922DAC7A41E"
-					type: "item"
-					item: "cataclysm:cursed_eye"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "4FE8B3526802CC5E"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "79166DDDD426A433"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 16
-					team_reward: false
-				}
-			]
-		}
-		{
-			id: "57381D2773B4B269"
-			title: "Encontre · Maledictus"
 			description: [
 				"Localize Frosted Prison e enfrente o cavaleiro espectral. Prepare mobilidade, cura e equipamentos de alta resistência. O avanço de localização registra a descoberta."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Deixe a cura reforçada ao alcance para enfrentar Maledictus. Preserve a arma ou o espólio que sair da luta."
 			]
 			icon: "cataclysm:door_of_seal"
-			x: 16.20d
-			y: -3.45d
-			dependencies: [
-				"7A9CD0FCA6C93912"
-				"6F8D349AA4866FB2"
-				"44D766BDF44E7013"
-			]
-			tasks: [
-				{
-					id: "436F92AB98604904"
-					type: "advancement"
-					advancement: "cataclysm:find_frosted_prison"
-				}
-			]
+			id: "57381D2773B4B269"
 			rewards: [
+				{
+					id: "74618DE30D2AFBE6"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strong_healing"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "689C50D78B62D854"
 					type: "xp"
-					xp: 45
-				}
-				{
-					id: "74618DE30D2AFBE6"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
+					xp: 27
 				}
 			]
+			tasks: [{
+				advancement: "cataclysm:find_frosted_prison"
+				criterion: ""
+				id: "436F92AB98604904"
+				type: "advancement"
+			}]
+			title: "Encontre · Maledictus"
+			x: 16.2d
+			y: -3.45d
 		}
 		{
-			id: "71E2ED345776C1E4"
-			title: "Derrote Maledictus"
+			dependencies: ["57381D2773B4B269"]
 			description: [
 				"Localize Frosted Prison e enfrente o cavaleiro espectral. Prepare mobilidade, cura e equipamentos de alta resistência. A vitória é detectada pelo avanço nativo de Cataclysm."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
 				"Marque a entrada da prisão no gelo e leve blocos para sair do terreno irregular. Evite que a equipe se espalhe por lados opostos da arena."
+				"Reponha níveis na bigorna e guarde a maçã para o Colosso ainda pendente. Maledictus conta para o fechamento dos oito abates."
 			]
 			icon: "cataclysm:cursed_tombstone"
-			x: 21.60d
-			y: -3.45d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"57381D2773B4B269"
-			]
-			tasks: [
-				{
-					id: "4B968938780E9460"
-					type: "advancement"
-					advancement: "cataclysm:kill_maledictus"
-				}
-			]
+			id: "71E2ED345776C1E4"
 			rewards: [
 				{
-					id: "2F838F655F94A37A"
-					type: "xp"
-					xp: 180
+					id: "328843E54E6B1FD1"
+					item: "minecraft:golden_apple"
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "328843E54E6B1FD1"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 5
+					count: 3
+					id: "2F838F655F94A37A"
+					item: "minecraft:experience_bottle"
 					team_reward: false
+					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				advancement: "cataclysm:kill_maledictus"
+				criterion: ""
+				id: "4B968938780E9460"
+				type: "advancement"
+			}]
+			title: "Derrote Maledictus"
+			x: 21.6d
+			y: -3.45d
 		}
 		{
-			id: "78F73497FF3F1F57"
-			title: "Localizador · Netherite Monstrosity"
+			dependencies: [
+				"7A9CD0FCA6C93912"
+				"0E8C0A176D9F5D72"
+			]
 			description: [
 				"Obtenha o olho apropriado. Consulte a receita e siga suas pistas para localizar a estrutura. O olho é uma ajuda; descobrir a arena diretamente também permite lutar."
 				"Objetivo de inventário • Olho da Forja. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Use a obsidiana para reforçar o abrigo perto da volta no Nether e siga o localizador até a forja."
 			]
 			icon: "cataclysm:monstrous_eye"
-			x: 5.40d
-			y: -4.60d
+			id: "78F73497FF3F1F57"
 			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7DC1C33C7237D91D"
+					item: "minecraft:obsidian"
+					team_reward: false
+					type: "item"
+				}
+				{
+					id: "7D91C65FEAE3379C"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "07099ACF74F868AF"
+				item: "cataclysm:monstrous_eye"
+				type: "item"
+			}]
+			title: "Localizador · Netherite Monstrosity"
+			x: 5.4d
+			y: -4.6d
+		}
+		{
 			dependencies: [
 				"7A9CD0FCA6C93912"
 				"0E8C0A176D9F5D72"
 			]
-			tasks: [
-				{
-					id: "07099ACF74F868AF"
-					type: "item"
-					item: "cataclysm:monstrous_eye"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7D91C65FEAE3379C"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "7DC1C33C7237D91D"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 4
-					team_reward: false
-				}
-			]
-		}
-		{
-			id: "1DED5CD8C282BF8C"
-			title: "Encontre · Netherite Monstrosity"
 			description: [
 				"Encontre Soul Blacksmith no Nether. Proteção contra fogo e espaço para evitar ataques pesados ajudam. O avanço de localização registra a descoberta."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Beba a poção antes de atravessar lava ou fogo durante a luta na Forja das Almas."
 			]
 			icon: "minecraft:blackstone"
-			x: 5.40d
-			y: -2.30d
-			dependencies: [
-				"7A9CD0FCA6C93912"
-				"0E8C0A176D9F5D72"
-			]
-			tasks: [
-				{
-					id: "53D82DEA9FEC0EAA"
-					type: "advancement"
-					advancement: "cataclysm:find_soul_black_smith"
-				}
-			]
+			id: "1DED5CD8C282BF8C"
 			rewards: [
+				{
+					id: "4EF49ADF7D74476F"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:fire_resistance"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "110E8B4F01E4E537"
 					type: "xp"
-					xp: 45
-				}
-				{
-					id: "4EF49ADF7D74476F"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 16
-					team_reward: false
+					xp: 27
 				}
 			]
+			tasks: [{
+				advancement: "cataclysm:find_soul_black_smith"
+				criterion: ""
+				id: "53D82DEA9FEC0EAA"
+				type: "advancement"
+			}]
+			title: "Encontre · Netherite Monstrosity"
+			x: 5.4d
+			y: -2.3d
 		}
 		{
-			id: "44D766BDF44E7013"
-			title: "Derrote Netherite Monstrosity"
+			dependencies: ["1DED5CD8C282BF8C"]
 			description: [
 				"Encontre Soul Blacksmith no Nether. Proteção contra fogo e espaço para evitar ataques pesados ajudam. A vitória é detectada pelo avanço nativo de Cataclysm."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
 				"Monte uma rota de volta antes da luta no Nether. Leve resistência ao fogo e espaço para que o grupo se mova fora da lava."
+				"Leve a resistência prolongada para a Arena Ardente de Ignis. Este abate também libera Maledictus quando Ancient Remnant estiver concluído."
 			]
 			icon: "cataclysm:infernal_forge"
-			x: 10.80d
-			y: -2.30d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"1DED5CD8C282BF8C"
-			]
-			tasks: [
-				{
-					id: "42EF70479D72824E"
-					type: "advancement"
-					advancement: "cataclysm:kill_monstrosity"
-				}
-			]
+			id: "44D766BDF44E7013"
 			rewards: [
 				{
 					id: "1C804D0463B29636"
-					type: "xp"
-					xp: 160
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_fire_resistance"
+						}
+					}
+					team_reward: false
+					type: "item"
 				}
 				{
+					count: 3
 					id: "79CFD767AFA2F493"
-					type: "item"
 					item: "minecraft:golden_carrot"
-					count: 5
 					team_reward: false
+					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				advancement: "cataclysm:kill_monstrosity"
+				criterion: ""
+				id: "42EF70479D72824E"
+				type: "advancement"
+			}]
+			title: "Derrote Netherite Monstrosity"
+			x: 10.8d
+			y: -2.3d
 		}
 		{
-			id: "6192E14172BDB5D2"
-			title: "Localizador · Ignis"
+			dependencies: [
+				"7A9CD0FCA6C93912"
+				"0E8C0A176D9F5D72"
+				"44D766BDF44E7013"
+			]
 			description: [
 				"Obtenha o olho apropriado. Consulte a receita e siga suas pistas para localizar a estrutura. O olho é uma ajuda; descobrir a arena diretamente também permite lutar."
 				"Objetivo de inventário • Olho Flamejante. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Abasteça a aljava para o reconhecimento da Arena Ardente. Guarde o localizador para encontrar a entrada."
 			]
 			icon: "cataclysm:flame_eye"
-			x: 16.20d
-			y: -1.15d
+			id: "6192E14172BDB5D2"
 			optional: true
+			rewards: [
+				{
+					count: 12
+					id: "7A76AF09463DA1CE"
+					item: "minecraft:arrow"
+					team_reward: false
+					type: "item"
+				}
+				{
+					id: "385B1ACFE77266D9"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "5E4F14901902AA63"
+				item: "cataclysm:flame_eye"
+				type: "item"
+			}]
+			title: "Localizador · Ignis"
+			x: 16.2d
+			y: -1.15d
+		}
+		{
 			dependencies: [
 				"7A9CD0FCA6C93912"
 				"0E8C0A176D9F5D72"
 				"44D766BDF44E7013"
 			]
-			tasks: [
-				{
-					id: "5E4F14901902AA63"
-					type: "item"
-					item: "cataclysm:flame_eye"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "385B1ACFE77266D9"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "7A76AF09463DA1CE"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 5
-					team_reward: false
-				}
-			]
-		}
-		{
-			id: "3E2E474044682659"
-			title: "Encontre · Ignis"
 			description: [
 				"Localize Burning Arena no Nether; prepare a invocação e enfrente Ignis. Coordene cura e distância. O avanço de localização registra a descoberta."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Deixe a maçã à mão para a fase mais agressiva de Ignis. A luta de Scylla exige outros abates além deste."
 			]
 			icon: "cataclysm:altar_of_fire"
-			x: 16.20d
-			y: 1.15d
-			dependencies: [
-				"7A9CD0FCA6C93912"
-				"0E8C0A176D9F5D72"
-				"44D766BDF44E7013"
-			]
-			tasks: [
-				{
-					id: "1E3B89420676C38D"
-					type: "advancement"
-					advancement: "cataclysm:find_burning_arena"
-				}
-			]
+			id: "3E2E474044682659"
 			rewards: [
+				{
+					id: "305EA68B52E48752"
+					item: "minecraft:golden_apple"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "52FA0AB82FBC5508"
 					type: "xp"
-					xp: 45
-				}
-				{
-					id: "305EA68B52E48752"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 4
-					team_reward: false
+					xp: 27
 				}
 			]
+			tasks: [{
+				advancement: "cataclysm:find_burning_arena"
+				criterion: ""
+				id: "1E3B89420676C38D"
+				type: "advancement"
+			}]
+			title: "Encontre · Ignis"
+			x: 16.2d
+			y: 1.15d
 		}
 		{
-			id: "48403230E6E29EA3"
-			title: "Derrote Ignis"
+			dependencies: ["3E2E474044682659"]
 			description: [
 				"Localize Burning Arena no Nether; prepare a invocação e enfrente Ignis. Coordene cura e distância. A vitória é detectada pelo avanço nativo de Cataclysm."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
 				"Verifique o altar da arena e a forma de invocar Ignis. Prepare uma posição de cura, e mantenha o caminho de recuo longe de falhas no piso."
+				"Reserve a queda lenta para os desníveis e arremessos em expedições como a de Scylla. A rota também exige Leviathan e o Dragão do End."
 			]
 			icon: "cataclysm:bulwark_of_the_flame"
-			x: 21.60d
-			y: -1.15d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"3E2E474044682659"
-			]
-			tasks: [
-				{
-					id: "68846B96A2B0BB5F"
-					type: "advancement"
-					advancement: "cataclysm:kill_ignis"
-				}
-			]
+			id: "48403230E6E29EA3"
 			rewards: [
 				{
-					id: "467D6D2054EDCFDD"
-					type: "xp"
-					xp: 185
+					id: "7044B6AE5DFFE6B0"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:slow_falling"
+						}
+					}
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "7044B6AE5DFFE6B0"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 16
+					count: 3
+					id: "467D6D2054EDCFDD"
+					item: "minecraft:experience_bottle"
 					team_reward: false
+					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				advancement: "cataclysm:kill_ignis"
+				criterion: ""
+				id: "68846B96A2B0BB5F"
+				type: "advancement"
+			}]
+			title: "Derrote Ignis"
+			x: 21.6d
+			y: -1.15d
 		}
 		{
-			id: "4951103BEBDECF25"
-			title: "Localizador · The Harbinger"
+			dependencies: ["7A9CD0FCA6C93912"]
 			description: [
 				"Obtenha o olho apropriado. Consulte a receita e siga suas pistas para localizar a estrutura. O olho é uma ajuda; descobrir a arena diretamente também permite lutar."
 				"Objetivo de inventário • Olho Mecânico. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Reserve ferro para refazer o escudo antes de entrar na Fábrica Antiga."
 			]
 			icon: "cataclysm:mech_eye"
-			x: 5.40d
-			y: 0.00d
+			id: "4951103BEBDECF25"
 			optional: true
-			dependencies: [
-				"7A9CD0FCA6C93912"
-			]
-			tasks: [
-				{
-					id: "3C12CDEE81857CB0"
-					type: "item"
-					item: "cataclysm:mech_eye"
-					count: 1L
-					consume_items: false
-				}
-			]
 			rewards: [
+				{
+					count: 2
+					id: "7144D1FF703780F4"
+					item: "minecraft:iron_ingot"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "533E7E60A1C61770"
 					type: "xp"
-					xp: 25
-				}
-				{
-					id: "7144D1FF703780F4"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
+					xp: 15
 				}
 			]
+			tasks: [{
+				consume_items: false
+				id: "3C12CDEE81857CB0"
+				item: "cataclysm:mech_eye"
+				type: "item"
+			}]
+			title: "Localizador · The Harbinger"
+			x: 5.4d
+			y: 0.0d
 		}
 		{
-			id: "3ED2F571D03A0B2E"
-			title: "Encontre · The Harbinger"
+			dependencies: ["7A9CD0FCA6C93912"]
 			description: [
 				"Encontre Ancient Factory. Explore a arena mecânica e derrote o boss. O avanço de localização registra a descoberta."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Use o leite para limpar um efeito prejudicial na Fábrica. Beba antes de reaplicar suas poções de combate."
 			]
 			icon: "cataclysm:emp"
-			x: 5.40d
-			y: 2.30d
-			dependencies: [
-				"7A9CD0FCA6C93912"
-			]
-			tasks: [
-				{
-					id: "03F963773F3EECE7"
-					type: "advancement"
-					advancement: "cataclysm:find_ancient_factory"
-				}
-			]
+			id: "3ED2F571D03A0B2E"
 			rewards: [
+				{
+					id: "7C123D279DC5E4BF"
+					item: "minecraft:milk_bucket"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "291E147159E48992"
 					type: "xp"
-					xp: 45
-				}
-				{
-					id: "7C123D279DC5E4BF"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 5
-					team_reward: false
+					xp: 27
 				}
 			]
+			tasks: [{
+				advancement: "cataclysm:find_ancient_factory"
+				criterion: ""
+				id: "03F963773F3EECE7"
+				type: "advancement"
+			}]
+			title: "Encontre · The Harbinger"
+			x: 5.4d
+			y: 2.3d
 		}
 		{
-			id: "3C011C1BB1428D64"
-			title: "Derrote The Harbinger"
+			dependencies: ["3ED2F571D03A0B2E"]
 			description: [
 				"Encontre Ancient Factory. Explore a arena mecânica e derrote o boss. A vitória é detectada pelo avanço nativo de Cataclysm."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
 				"Faça a expedição à fábrica com espaço para transportar espólios mecânicos. Confirme os componentes de ativação e a próxima rota no JEI."
+				"Use a respiração prolongada para alcançar a Cidade Submersa. A outra exigência da rota é Ancient Remnant."
 			]
 			icon: "cataclysm:witherite_ingot"
-			x: 10.80d
-			y: 0.00d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"3ED2F571D03A0B2E"
-			]
-			tasks: [
-				{
-					id: "54838552E07BE05C"
-					type: "advancement"
-					advancement: "cataclysm:kill_harbinger"
-				}
-			]
+			id: "3C011C1BB1428D64"
 			rewards: [
 				{
-					id: "1D18D25238AA6582"
-					type: "xp"
-					xp: 175
+					id: "6C8912BB74A4C244"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_water_breathing"
+						}
+					}
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "6C8912BB74A4C244"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 4
+					count: 3
+					id: "1D18D25238AA6582"
+					item: "minecraft:golden_carrot"
 					team_reward: false
+					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				advancement: "cataclysm:kill_harbinger"
+				criterion: ""
+				id: "54838552E07BE05C"
+				type: "advancement"
+			}]
+			title: "Derrote The Harbinger"
+			x: 10.8d
+			y: 0.0d
 		}
 		{
-			id: "13A7F8FAE29AD4C9"
-			title: "Localizador · The Leviathan"
+			dependencies: [
+				"7A9CD0FCA6C93912"
+				"3C011C1BB1428D64"
+				"6F8D349AA4866FB2"
+			]
 			description: [
 				"Obtenha o olho apropriado. Consulte a receita e siga suas pistas para localizar a estrutura. O olho é uma ajuda; descobrir a arena diretamente também permite lutar."
 				"Objetivo de inventário • Olho do Abismo. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Use a visão noturna para reconhecer a Cidade Submersa antes de mergulhar até a arena."
 			]
 			icon: "cataclysm:abyss_eye"
-			x: 16.20d
-			y: 3.45d
+			id: "13A7F8FAE29AD4C9"
 			optional: true
+			rewards: [
+				{
+					id: "471168C0C153A3AB"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:night_vision"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
+				{
+					id: "1BF16D455FF0B7D0"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "505F68711DB6F6D5"
+				item: "cataclysm:abyss_eye"
+				type: "item"
+			}]
+			title: "Localizador · The Leviathan"
+			x: 16.2d
+			y: 3.45d
+		}
+		{
 			dependencies: [
 				"7A9CD0FCA6C93912"
 				"3C011C1BB1428D64"
 				"6F8D349AA4866FB2"
 			]
-			tasks: [
-				{
-					id: "505F68711DB6F6D5"
-					type: "item"
-					item: "cataclysm:abyss_eye"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "1BF16D455FF0B7D0"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "471168C0C153A3AB"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 16
-					team_reward: false
-				}
-			]
-		}
-		{
-			id: "146925E8A9A37D46"
-			title: "Encontre · The Leviathan"
 			description: [
 				"Localize Sunken City; prepare respiração aquática e combatentes capazes de lutar debaixo de água. Não tente tirá-lo de seu ambiente. O avanço de localização registra a descoberta."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Reserve uma dose para a aproximação e os frascos para preparar reforços no retorno à base."
 			]
 			icon: "cataclysm:stone_tiles"
-			x: 16.20d
-			y: 5.75d
-			dependencies: [
-				"7A9CD0FCA6C93912"
-				"3C011C1BB1428D64"
-				"6F8D349AA4866FB2"
-			]
-			tasks: [
-				{
-					id: "1326279E87808AA3"
-					type: "advancement"
-					advancement: "cataclysm:find_sunken_city"
-				}
-			]
+			id: "146925E8A9A37D46"
 			rewards: [
 				{
-					id: "3D806EC46DDB5A41"
-					type: "xp"
-					xp: 45
+					id: "743A87A23E71A3DB"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:water_breathing"
+						}
+					}
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "743A87A23E71A3DB"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
+					count: 2
+					id: "3D806EC46DDB5A41"
+					item: "minecraft:glass_bottle"
 					team_reward: false
+					type: "item"
 				}
 			]
+			tasks: [{
+				advancement: "cataclysm:find_sunken_city"
+				criterion: ""
+				id: "1326279E87808AA3"
+				type: "advancement"
+			}]
+			title: "Encontre · The Leviathan"
+			x: 16.2d
+			y: 5.75d
 		}
 		{
-			id: "776860E9581D5E81"
-			title: "Derrote The Leviathan"
+			dependencies: ["146925E8A9A37D46"]
 			description: [
 				"Localize Sunken City; prepare respiração aquática e combatentes capazes de lutar debaixo de água. Não tente tirá-lo de seu ambiente. A vitória é detectada pelo avanço nativo de Cataclysm."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
 				"Leve respiração aquática e uma saída para a superfície. Defina a direção de retorno antes de entrar na cidade submersa."
+				"Guarde a regeneração para Scylla e use os níveis na manutenção. A rota também exige Ignis e o Dragão do End."
 			]
 			icon: "cataclysm:tidal_claws"
-			x: 21.60d
-			y: 1.15d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"146925E8A9A37D46"
-			]
-			tasks: [
-				{
-					id: "4DA30896506D9C6D"
-					type: "advancement"
-					advancement: "cataclysm:kill_leviathan"
-				}
-			]
+			id: "776860E9581D5E81"
 			rewards: [
 				{
-					id: "1B4A0E2E327376DC"
-					type: "xp"
-					xp: 200
+					id: "7A7F23F216E5BA90"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:regeneration"
+						}
+					}
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "7A7F23F216E5BA90"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 5
+					count: 3
+					id: "1B4A0E2E327376DC"
+					item: "minecraft:experience_bottle"
 					team_reward: false
+					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				advancement: "cataclysm:kill_leviathan"
+				criterion: ""
+				id: "4DA30896506D9C6D"
+				type: "advancement"
+			}]
+			title: "Derrote The Leviathan"
+			x: 21.6d
+			y: 1.15d
 		}
 		{
-			id: "27AF7245052697EE"
-			title: "Localizador · Scylla"
+			dependencies: [
+				"7A9CD0FCA6C93912"
+				"776860E9581D5E81"
+				"48403230E6E29EA3"
+				"620A2A00F78C219D"
+			]
 			description: [
 				"Obtenha o olho apropriado. Consulte a receita e siga suas pistas para localizar a estrutura. O olho é uma ajuda; descobrir a arena diretamente também permite lutar."
 				"Objetivo de inventário • Olho da Tempestade. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Deixe escadas nos acessos altos da Acrópole para a volta e marque a entrada antes da luta."
 			]
 			icon: "cataclysm:storm_eye"
-			x: 27.00d
-			y: -1.15d
+			id: "27AF7245052697EE"
 			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "75821F9F8B76614A"
+					item: "minecraft:ladder"
+					team_reward: false
+					type: "item"
+				}
+				{
+					id: "2CDB9E630D0C0D2C"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "1DE5C1142089B741"
+				item: "cataclysm:storm_eye"
+				type: "item"
+			}]
+			title: "Localizador · Scylla"
+			x: 27.0d
+			y: -1.15d
+		}
+		{
 			dependencies: [
 				"7A9CD0FCA6C93912"
 				"776860E9581D5E81"
 				"48403230E6E29EA3"
 				"620A2A00F78C219D"
 			]
-			tasks: [
-				{
-					id: "1DE5C1142089B741"
-					type: "item"
-					item: "cataclysm:storm_eye"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "2CDB9E630D0C0D2C"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "75821F9F8B76614A"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 4
-					team_reward: false
-				}
-			]
-		}
-		{
-			id: "44B3D85E136400FC"
-			title: "Encontre · Scylla"
 			description: [
 				"Localize Acropolis com Storm Eye e derrote Scylla. Traga suprimentos de fim de jogo e suporte. O avanço de localização registra a descoberta."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Beba quando a próxima queda for um risco na Acrópole e deixe uma saída demarcada."
 			]
 			icon: "cataclysm:lacrima"
-			x: 27.00d
-			y: 1.15d
-			dependencies: [
-				"7A9CD0FCA6C93912"
-				"776860E9581D5E81"
-				"48403230E6E29EA3"
-				"620A2A00F78C219D"
-			]
-			tasks: [
-				{
-					id: "543CFF34CFD1046A"
-					type: "advancement"
-					advancement: "cataclysm:find_acropolis"
-				}
-			]
+			id: "44B3D85E136400FC"
 			rewards: [
+				{
+					id: "576A71A3749B8609"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:slow_falling"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "03634F0123C26B1C"
 					type: "xp"
-					xp: 45
-				}
-				{
-					id: "576A71A3749B8609"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 16
-					team_reward: false
+					xp: 27
 				}
 			]
+			tasks: [{
+				advancement: "cataclysm:find_acropolis"
+				criterion: ""
+				id: "543CFF34CFD1046A"
+				type: "advancement"
+			}]
+			title: "Encontre · Scylla"
+			x: 27.0d
+			y: 1.15d
 		}
 		{
-			id: "556683DBFD48B3EA"
-			title: "Derrote Scylla"
+			dependencies: ["44B3D85E136400FC"]
 			description: [
 				"Localize Acropolis com Storm Eye e derrote Scylla. Traga suprimentos de fim de jogo e suporte. A vitória é detectada pelo avanço nativo de Cataclysm."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
 				"Quando a Acrópole abrir, leve materiais para uma rota entre a entrada e o campo de luta. Revisem o alcance das magias e os consumíveis antes da investida final."
+				"Reponha cura e saturação antes de enfrentar os últimos Colossos. Guarde os espólios de Scylla para testes na forja."
 			]
 			icon: "cataclysm:essence_of_the_storm"
-			x: 32.40d
-			y: 0.00d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"44B3D85E136400FC"
-			]
-			tasks: [
-				{
-					id: "70B9E7936A8BA2C7"
-					type: "advancement"
-					advancement: "cataclysm:kill_scylla"
-				}
-			]
+			id: "556683DBFD48B3EA"
 			rewards: [
 				{
 					id: "379AE84358DC7462"
-					type: "xp"
-					xp: 210
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strong_healing"
+						}
+					}
+					team_reward: false
+					type: "item"
 				}
 				{
+					count: 4
 					id: "74680733D9BDF938"
-					type: "item"
 					item: "minecraft:golden_carrot"
-					count: 5
 					team_reward: false
+					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				advancement: "cataclysm:kill_scylla"
+				criterion: ""
+				id: "70B9E7936A8BA2C7"
+				type: "advancement"
+			}]
+			title: "Derrote Scylla"
+			x: 32.4d
+			y: 0.0d
 		}
 		{
-			id: "1E5071FC872CB99F"
-			title: "Localizador · Ender Guardian"
+			dependencies: [
+				"7A9CD0FCA6C93912"
+				"620A2A00F78C219D"
+			]
 			description: [
 				"Obtenha o olho apropriado. Consulte a receita e siga suas pistas para localizar a estrutura. O olho é uma ajuda; descobrir a arena diretamente também permite lutar."
 				"Objetivo de inventário • Olho do Vazio. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Guarde a pérola para um reposicionamento seguro na Cidadela em Ruínas."
 			]
 			icon: "cataclysm:void_eye"
-			x: 5.40d
-			y: 4.60d
+			id: "1E5071FC872CB99F"
 			optional: true
+			rewards: [
+				{
+					id: "51CCD75C60D10D90"
+					item: "minecraft:ender_pearl"
+					team_reward: false
+					type: "item"
+				}
+				{
+					id: "54EC3B7019C16117"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "29DD9BDAE14E2BE9"
+				item: "cataclysm:void_eye"
+				type: "item"
+			}]
+			title: "Localizador · Ender Guardian"
+			x: 5.4d
+			y: 4.6d
+		}
+		{
 			dependencies: [
 				"7A9CD0FCA6C93912"
 				"620A2A00F78C219D"
 			]
-			tasks: [
-				{
-					id: "29DD9BDAE14E2BE9"
-					type: "item"
-					item: "cataclysm:void_eye"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "54EC3B7019C16117"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "51CCD75C60D10D90"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 5
-					team_reward: false
-				}
-			]
-		}
-		{
-			id: "678AB6DA65918875"
-			title: "Encontre · Ender Guardian"
 			description: [
 				"Explore Ruined Citadel no End e enfrente seu guardião. Atenção aos ataques de área. O avanço de localização registra a descoberta."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Reserve a força para as janelas de contra-ataque na Cidadela. O guardião menor também pode ser enfrentado aqui."
 			]
 			icon: "cataclysm:chiseled_end_stone_bricks"
-			x: 5.40d
-			y: 6.90d
-			dependencies: [
-				"7A9CD0FCA6C93912"
-				"620A2A00F78C219D"
-			]
-			tasks: [
-				{
-					id: "5EDDC4D3CA20E619"
-					type: "advancement"
-					advancement: "cataclysm:find_ruined_citadel"
-				}
-			]
+			id: "678AB6DA65918875"
 			rewards: [
+				{
+					id: "739EFAFDAD2A00C0"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strength"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "25BE0077B314333F"
 					type: "xp"
-					xp: 45
-				}
-				{
-					id: "739EFAFDAD2A00C0"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 4
-					team_reward: false
+					xp: 27
 				}
 			]
+			tasks: [{
+				advancement: "cataclysm:find_ruined_citadel"
+				criterion: ""
+				id: "5EDDC4D3CA20E619"
+				type: "advancement"
+			}]
+			title: "Encontre · Ender Guardian"
+			x: 5.4d
+			y: 6.9d
 		}
 		{
-			id: "6E571E46130FE816"
-			title: "Derrote Ender Guardian"
+			dependencies: ["678AB6DA65918875"]
 			description: [
 				"Explore Ruined Citadel no End e enfrente seu guardião. Atenção aos ataques de área. A vitória é detectada pelo avanço nativo de Cataclysm."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
 				"No End, garanta plataformas e blocos de retorno antes de entrar na cidadela. Marque o portal de saída e evite concentrar todo o grupo de costas para o vazio."
+				"Use os níveis para preparar o equipamento e guarde a cura para completar os abates restantes."
 			]
 			icon: "cataclysm:gauntlet_of_guard"
-			x: 10.80d
-			y: 2.30d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"678AB6DA65918875"
-			]
-			tasks: [
-				{
-					id: "4BD0A93430A11F8F"
-					type: "advancement"
-					advancement: "cataclysm:kill_ender_guardian"
-				}
-			]
+			id: "6E571E46130FE816"
 			rewards: [
 				{
-					id: "5658105F1D04AA62"
-					type: "xp"
-					xp: 175
+					count: 4
+					id: "52AD74A995278B8A"
+					item: "minecraft:experience_bottle"
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "52AD74A995278B8A"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 16
+					id: "5658105F1D04AA62"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strong_healing"
+						}
+					}
 					team_reward: false
+					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				advancement: "cataclysm:kill_ender_guardian"
+				criterion: ""
+				id: "4BD0A93430A11F8F"
+				type: "advancement"
+			}]
+			title: "Derrote Ender Guardian"
+			x: 10.8d
+			y: 2.3d
 		}
 		{
-			id: "258D3EC7A3A564B5"
-			title: "O guardião menor"
+			dependencies: ["678AB6DA65918875"]
 			description: [
 				"Na Ruined Citadel, derrote Ender Golem antes ou depois de enfrentar Ender Guardian."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Reponha o escudo e guarde a velocidade para voltar ao Ender Guardian."
 			]
 			icon: "cataclysm:void_core"
-			x: 10.80d
-			y: 4.60d
+			id: "258D3EC7A3A564B5"
 			optional: true
-			dependencies: [
-				"678AB6DA65918875"
-			]
-			tasks: [
-				{
-					id: "4255F671050B03FC"
-					type: "advancement"
-					advancement: "cataclysm:kill_ender_golem"
-				}
-			]
 			rewards: [
 				{
-					id: "4E09EC1B03A23370"
-					type: "xp"
-					xp: 95
+					count: 2
+					id: "338729FBA9510B7B"
+					item: "minecraft:iron_ingot"
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "338729FBA9510B7B"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
+					id: "4E09EC1B03A23370"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:swiftness"
+						}
+					}
 					team_reward: false
+					type: "item"
 				}
 			]
+			tasks: [{
+				advancement: "cataclysm:kill_ender_golem"
+				criterion: ""
+				id: "4255F671050B03FC"
+				type: "advancement"
+			}]
+			title: "O guardião menor"
+			x: 10.8d
+			y: 4.6d
 		}
 		{
-			id: "3F3BEB93B793C29D"
-			title: "A sentinela incandescente"
+			dependencies: ["3E2E474044682659"]
 			description: [
 				"Na Burning Arena, enfrente Ignited Revenant para preparar o desafio de Ignis."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Deixe a cura à mão ao avançar da sentinela para Ignis e marque o acesso à arena."
 			]
 			icon: "cataclysm:burning_ashes"
-			x: 21.60d
-			y: 3.45d
+			id: "3F3BEB93B793C29D"
 			optional: true
-			dependencies: [
-				"3E2E474044682659"
-			]
-			tasks: [
-				{
-					id: "6166F3B9666048FE"
-					type: "advancement"
-					advancement: "cataclysm:kill_revenant"
-				}
-			]
 			rewards: [
 				{
-					id: "17A29D8F2E63368C"
-					type: "xp"
-					xp: 100
+					id: "19B7C0AB8CF42602"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:healing"
+						}
+					}
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "19B7C0AB8CF42602"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 5
+					count: 6
+					id: "17A29D8F2E63368C"
+					item: "minecraft:torch"
 					team_reward: false
+					type: "item"
 				}
 			]
+			tasks: [{
+				advancement: "cataclysm:kill_revenant"
+				criterion: ""
+				id: "6166F3B9666048FE"
+				type: "advancement"
+			}]
+			title: "A sentinela incandescente"
+			x: 21.6d
+			y: 3.45d
 		}
 		{
-			id: "728F69E737873E0B"
-			title: "Clawdian"
+			dependencies: ["7A9CD0FCA6C93912"]
 			description: [
 				"Enfrente Clawdian durante as expedições marítimas. Objetivo extra da versão instalada."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Use a respiração na próxima exploração costeira ou submersa, como a procura pela Cidade Submersa."
 			]
 			icon: "cataclysm:chitin_claw"
-			x: 5.40d
-			y: 9.20d
+			id: "728F69E737873E0B"
 			optional: true
-			dependencies: [
-				"7A9CD0FCA6C93912"
-			]
-			tasks: [
-				{
-					id: "064E934FDFEA671B"
-					type: "advancement"
-					advancement: "cataclysm:kill_clawdian"
-				}
-			]
 			rewards: [
 				{
-					id: "4EA7D0D9E0DFBD73"
-					type: "xp"
-					xp: 100
+					id: "6395A6EAF7E6663A"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:water_breathing"
+						}
+					}
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "6395A6EAF7E6663A"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 4
+					count: 3
+					id: "4EA7D0D9E0DFBD73"
+					item: "minecraft:cooked_salmon"
 					team_reward: false
+					type: "item"
 				}
 			]
+			tasks: [{
+				advancement: "cataclysm:kill_clawdian"
+				criterion: ""
+				id: "064E934FDFEA671B"
+				type: "advancement"
+			}]
+			title: "Clawdian"
+			x: 5.4d
+			y: 9.2d
 		}
 		{
-			id: "23E64DE42A2DF7B1"
-			title: "Forja dos colossos"
+			dependencies: ["7A9CD0FCA6C93912"]
 			description: [
 				"Fabrique a Mechanical Fusion Anvil. Consulte a combinação de loot dos bosses para novas armas e artefatos."
 				"Objetivo de inventário • Mechanical fusion anvil. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Use os materiais na oficina e confira as combinações da bigorna mecânica. Os componentes especiais ainda vêm dos chefes."
 			]
 			icon: "cataclysm:mechanical_fusion_anvil"
-			x: 7.70d
-			y: -9.20d
+			id: "23E64DE42A2DF7B1"
 			optional: true
-			dependencies: [
-				"7A9CD0FCA6C93912"
-			]
-			tasks: [
-				{
-					id: "5361D604354B14AA"
-					type: "item"
-					item: "cataclysm:mechanical_fusion_anvil"
-					count: 1L
-					consume_items: false
-				}
-			]
 			rewards: [
 				{
-					id: "5315AC2D4F79E760"
-					type: "xp"
-					xp: 60
+					count: 2
+					id: "3C7DCF83633AC77C"
+					item: "minecraft:iron_ingot"
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "3C7DCF83633AC77C"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 16
+					count: 3
+					id: "5315AC2D4F79E760"
+					item: "minecraft:redstone"
 					team_reward: false
+					type: "item"
 				}
 			]
+			tasks: [{
+				consume_items: false
+				id: "5361D604354B14AA"
+				item: "cataclysm:mechanical_fusion_anvil"
+				type: "item"
+			}]
+			title: "Forja dos colossos"
+			x: 7.7d
+			y: -9.2d
 		}
 		{
-			id: "455B5770E8B1BFE4"
-			title: "Colossos derrotados"
-			description: [
-				"Conclua as oito expedições principais de Cataclysm. Os minibosses e a forja são desafios adicionais."
-				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
-				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
-				"Resgate um ponto de classe por o fim da caçada aos colossos. A campanha oferece três pontos individuais ao todo."
-			]
-			icon: "cataclysm:the_incinerator"
-			x: 37.80d
-			y: 0.00d
-			shape: "gear"
-			size: 1.4d
 			dependencies: [
 				"6F8D349AA4866FB2"
 				"71E2ED345776C1E4"
@@ -1165,78 +1211,297 @@
 				"556683DBFD48B3EA"
 				"6E571E46130FE816"
 			]
+			description: [
+				"Conclua as oito expedições principais de Cataclysm. Os minibosses e a forja são desafios adicionais."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Registre a descoberta da arena no livro primeiro. Leve uma fonte de cura, reponha os consumíveis e combinem onde recuar."
+				"Resgate um ponto de classe por o fim da caçada aos colossos. A campanha oferece três pontos individuais ao todo."
+				"Repare o conjunto com os níveis e confira A guilda dos campeões para os requisitos de End, Dualidade e titãs. Resgate seu ponto no livro."
+			]
+			icon: "cataclysm:the_incinerator"
+			id: "455B5770E8B1BFE4"
+			rewards: [
+				{
+					count: 5
+					id: "560A5EA4011E7F26"
+					item: "minecraft:experience_bottle"
+					team_reward: false
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7DF30C2D482859A8"
+					item: "minecraft:golden_carrot"
+					team_reward: false
+					type: "item"
+				}
+				{
+					id: "2D3EC795FC67D138"
+					team_reward: false
+					type: "jornada:ponto_de_classe"
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				id: "6769C949D4D05428"
+				type: "checkmark"
+			}]
+			title: "Colossos derrotados"
+			x: 37.8d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"23E64DE42A2DF7B1"
+				"3C011C1BB1428D64"
+			]
+			description: [
+				"Use a Bigorna de Fusão Mecânica para consultar as combinações dos espólios obtidos. Consulte materiais, produto e efeito de uma peça antes de montar um item raro."
+				"A fusão é um objetivo de inspeção da receita. Separe os espólios do Harbinger e confira o resultado no JEI antes de fabricá-lo."
+			]
+			icon: "cataclysm:mechanical_fusion_anvil"
+			id: "7E62C13E10A7E7DF"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "7AFFB7C229B45CBD"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "6769C949D4D05428"
+					consume_items: false
+					id: "61547030011D8E30"
+					item: "cataclysm:mechanical_fusion_anvil"
+					type: "item"
+				}
+				{
+					id: "7B24869E2FBB0866"
+					title: "Escolha no JEI uma fusão de fim de jogo e confira os ingredientes"
 					type: "checkmark"
+				}
+			]
+			title: "A primeira fusão verificada"
+			x: 24.0d
+			y: -12.0d
+		}
+		{
+			id: "5F5FBC85A2D0D061"
+			title: "Investida em duas frentes"
+			icon: "minecraft:golden_apple"
+			description: [
+				"Alterne quem atrai os golpes e quem aproveita a abertura. Saia da zona anunciada antes de reentrar e deixe um curador com linha de visão. Os prêmios marcados como recompensa de equipe são compartilhados."
+			]
+			x: 48
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"6F8D349AA4866FB2"
+				"44D766BDF44E7013"
+			]
+			tasks: [
+				{
+					id: "3F902E1C79CCAF79"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+					consume_items: false
+				}
+				{
+					id: "7EB8A3EDC618C894"
+					type: "item"
+					item: "minecraft:milk_bucket"
+					count: 1
+					consume_items: false
+				}
+				{
+					id: "72C4BE63F8483566"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 8
+					consume_items: false
 				}
 			]
 			rewards: [
 				{
-					id: "3173B4B6B344A25A"
-					type: "xp"
-					xp: 240
-				}
-				{
-					id: "560A5EA4011E7F26"
+					id: "17131B666DB1BB46"
 					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 10
-					team_reward: false
+					item: "minecraft:netherite_scrap"
+					count: 1
+					team_reward: true
 				}
 				{
-					id: "7DF30C2D482859A8"
+					id: "4F21A09464EE2CDD"
 					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 8
-					team_reward: false
-				}
-				{
-					id: "2D3EC795FC67D138"
-					type: "jornada:ponto_de_classe"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:strong_healing"
+						}
+					}
+					count: 2
 					team_reward: false
 				}
 			]
 		}
 		{
-			id: "7E62C13E10A7E7DF"
-			title: "A primeira fusão verificada"
-			icon: "cataclysm:mechanical_fusion_anvil"
-			x: 24d
-			y: -12d
+			id: "2097A1EABE33B63D"
+			title: "A Cidade Submersa em equipe"
+			icon: "minecraft:prismarine_shard"
 			description: [
-				"Use a Bigorna de Fusão Mecânica para consultar as combinações dos espólios obtidos. Consulte materiais, produto e efeito de uma peça antes de montar um item raro."
+				"Prepare um bote de retorno e um plano para trocar o jogador que fica mais próximo do chefe. A respiração reserva tempo para recuperar um aliado. Os prêmios marcados como recompensa de equipe são compartilhados."
+			]
+			x: 48
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"776860E9581D5E81"
+				"3C011C1BB1428D64"
 			]
 			tasks: [
 				{
-					id: "61547030011D8E30"
+					id: "734B74D09E5BC629"
 					type: "item"
-					item: "cataclysm:mechanical_fusion_anvil"
-					count: 1L
+					item: "minecraft:prismarine_shard"
+					count: 8
 					consume_items: false
 				}
 				{
-					id: "7B24869E2FBB0866"
-					type: "checkmark"
-					title: "Escolha no JEI uma fusão de fim de jogo e confira os ingredientes"
+					id: "2172F9AE33D77DF7"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+					consume_items: false
 				}
 			]
 			rewards: [
 				{
-					id: "7AFFB7C229B45CBD"
+					id: "5CBE6BCE218E9FC2"
 					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 4
+					item: "minecraft:diamond"
+					count: 1
+					team_reward: true
+				}
+				{
+					id: "5AD324DBB2656B9D"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:long_water_breathing"
+						}
+					}
+					count: 2
 					team_reward: false
 				}
 			]
-			dependencies: [
-				"23E64DE42A2DF7B1"
-				"3C011C1BB1428D64"
+		}
+		{
+			id: "61A848CA479879DB"
+			title: "Os últimos escalões"
+			icon: "minecraft:compass"
+			description: [
+				"Treinem cobertura contra levitação e ataques aéreos antes de voltar a uma arena. Alternem o jogador que fica na linha de frente. Os prêmios marcados como recompensa de equipe são compartilhados."
 			]
+			x: 48
+			y: 1.7
 			optional: true
+			shape: "square"
+			dependencies: [
+				"556683DBFD48B3EA"
+				"6E571E46130FE816"
+			]
+			tasks: [
+				{
+					id: "531C7CC4BF59FA9B"
+					type: "kill"
+					entity: "minecraft:shulker"
+					value: 10
+				}
+				{
+					id: "2CC2994FD634E1C6"
+					type: "kill"
+					entity: "minecraft:phantom"
+					value: 8
+				}
+			]
+			rewards: [
+				{
+					id: "5A970934A1B996CE"
+					type: "item"
+					item: "minecraft:netherite_scrap"
+					count: 1
+					team_reward: true
+				}
+				{
+					id: "3CDD966E9FB2F9F0"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:slow_falling"
+						}
+					}
+					count: 2
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5E5F8764FD614FBC"
+			title: "Desafio da segunda formação"
+			icon: "minecraft:compass"
+			description: [
+				"Reabram duas arenas com as tarefas disponíveis e mudem a composição. O lingote é um prêmio único da equipe, depois dos oito abates, com o molde ainda necessário. Os prêmios marcados como recompensa de equipe são compartilhados."
+			]
+			x: 48
+			y: 5.1
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"455B5770E8B1BFE4"
+				"5F5FBC85A2D0D061"
+				"2097A1EABE33B63D"
+				"61A848CA479879DB"
+			]
+			tasks: [
+				{
+					id: "4A61628298C3E93D"
+					type: "kill"
+					entity: "cataclysm:maledictus"
+					value: 1
+				}
+				{
+					id: "7BF376F5694EE5A7"
+					type: "kill"
+					entity: "cataclysm:the_harbinger"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "3DC766B20DDB9F73"
+					type: "item"
+					item: "minecraft:enchanted_golden_apple"
+					count: 1
+					team_reward: true
+				}
+				{
+					id: "765D5C520AFD6C9C"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+					count: 1
+					team_reward: true
+				}
+			]
 		}
 	]
-	hide_quest_details_until_startable: true
-	progression_mode: "linear"
+	title: "Cataclysm · A caçada aos colossos"
 }

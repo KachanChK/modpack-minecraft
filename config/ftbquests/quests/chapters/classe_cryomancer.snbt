@@ -1,812 +1,1042 @@
 {
-	id: "238BF1CA0A11AC7B"
-	group: "7CF3FC8480127E2A"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
 	filename: "classe_cryomancer"
-	title: "Criomante"
-	tags: [
-		"jornada_cryomancer"
-	]
-	icon: {
-		id: "spell_engine:spell_book"
-		tag: "{spell_engine:{item_model:\"wizards:item/spell_book/frost\"}}"
-	}
+	group: "7CF3FC8480127E2A"
+	id: "238BF1CA0A11AC7B"
 	order_index: 7
+	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "79FD661E616E46F1"
-			title: "Primeiro ponto"
 			description: [
 				"Controle de proximidade. Use gelo para ganhar tempo e deixe um aliado aproveitar o espaço aberto."
 				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
 				"Rota de armas • Varinha de novato → Varinha de gelo → Cajado de gelo → Cajado de gelo de netherita."
 				"Guarde o livro de Criomante nos Curios. O primeiro feitiço do livro é frost nova."
+				"Equipe o livro nos Curios e use os insumos na primeira arma ou na bolsa. Siga primeiro por Arma inicial."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"wizards:item/spell_book/frost\"}}"
-			}
-			x: 0d
-			y: 0d
-			tasks: [
-				{
-					id: "7E17829EABEE9FF0"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "cryomancer"
-					nodes: 1
-				}
-			]
-			rewards: [
-				{
-					id: "77265AEE72908770"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 8
-					team_reward: false
-				}
-			]
+			id: "79FD661E616E46F1"
+			rewards: [{
+				count: 2
+				id: "77265AEE72908770"
+				item: "minecraft:coal"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "cryomancer"
+				id: "7E17829EABEE9FF0"
+				nodes: 1
+				title: "Invista no quadrado inicial"
+				type: "jornada:classe"
+			}]
+			title: "Primeiro ponto"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "77C6B5B65C34F3F8"
-			title: "Arma intermediária · Varinha de gelo"
+			dependencies: ["73265C78F47C4777"]
 			description: [
 				"Na receita, separe Iron ingot, Snowball. Veja as quantidades exatas no JEI."
 				"Controle de proximidade. Use gelo para ganhar tempo e deixe um aliado aproveitar o espaço aberto."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Cajado de gelo. O JEI mostra os outros ingredientes e as opções da receita."
 			]
-			icon: "wizards:wand_frost"
-			x: 8d
-			y: -4d
-			tasks: [
-				{
-					id: "4874DA5C98A52271"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "cryomancer"
-					nodes: 1
+			icon: {
+				Count: 1
+				id: "wizards:wand_frost"
+				tag: {
+					Damage: 0
 				}
-				{
-					id: "1FEF3D2EDDB617E2"
-					type: "item"
-					item: "wizards:wand_frost"
-					count: 1L
-					consume_items: false
-				}
-			]
+			}
+			id: "77C6B5B65C34F3F8"
 			rewards: [
+				{
+					id: "050C87050EC3DF0A"
+					item: "minecraft:prismarine_crystals"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "7060EC3ACABA41EE"
 					type: "xp"
-					xp: 25
-				}
-				{
-					id: "050C87050EC3DF0A"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-				{
-					id: "74288E31BBE6AF3F"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
+					xp: 15
 				}
 			]
-			dependencies: [
-				"73265C78F47C4777"
+			tasks: [
+				{
+					class_key: "cryomancer"
+					id: "4874DA5C98A52271"
+					nodes: 1
+					title: "Invista no quadrado inicial"
+					type: "jornada:classe"
+				}
+				{
+					consume_items: false
+					id: "1FEF3D2EDDB617E2"
+					item: {
+						Count: 1
+						id: "wizards:wand_frost"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
 			]
+			title: "Arma intermediária · Varinha de gelo"
+			x: 8.0d
+			y: -4.0d
 		}
 		{
-			id: "7D9F2886BFF4E004"
-			title: "Aplique sua especialização"
+			dependencies: ["777214122C3F9096"]
 			description: [
 				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
 				"Conjure Frost Nova perto de inimigos comuns. Pratique recuar após usar a nova e recuperar a distância para o próximo ataque."
 				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+				"Teste a nova habilidade com a poção à mão e acumule oito nós para Domínio do ramo."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"wizards:item/spell_book/frost\"}}"
-			}
-			x: 12d
-			y: 4d
-			tasks: [
-				{
-					id: "4F84079B75262FCC"
-					type: "jornada:classe"
-					title: "Invista em 4 nós deste ramo"
-					class_key: "cryomancer"
-					nodes: 4
+			id: "7D9F2886BFF4E004"
+			rewards: [{
+				id: "66BF28E7C256515A"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:swiftness"
+					}
 				}
-			]
-			rewards: [
-				{
-					id: "66BF28E7C256515A"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-				{
-					id: "768BBC48ACE114DA"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"777214122C3F9096"
-			]
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "cryomancer"
+				id: "4F84079B75262FCC"
+				nodes: 4
+				title: "Invista em 4 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Aplique sua especialização"
+			x: 12.0d
+			y: 4.0d
 		}
 		{
-			id: "35AA0701DFF53BEA"
-			title: "Domínio do ramo"
+			dependencies: ["7D9F2886BFF4E004"]
 			description: [
 				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
 				"Controle de proximidade. Use gelo para ganhar tempo e deixe um aliado aproveitar o espaço aberto."
 				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+				"Reserve as runas para o primeiro teste em arena. Complete as linhas de arma e traje para fechar Pronto para a expedição."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"wizards:item/spell_book/frost\"}}"
-			}
-			x: 16d
-			y: 4d
-			tasks: [
-				{
-					id: "59015705E4F7057C"
-					type: "jornada:classe"
-					title: "Invista em 8 nós deste ramo"
-					class_key: "cryomancer"
-					nodes: 8
-				}
-			]
-			rewards: [
-				{
-					id: "62B554A037FCB8AE"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "3DAF45CE427241D8"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 6
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7D9F2886BFF4E004"
-			]
+			id: "35AA0701DFF53BEA"
+			rewards: [{
+				count: 6
+				id: "62B554A037FCB8AE"
+				item: "runes:frost_stone"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "cryomancer"
+				id: "59015705E4F7057C"
+				nodes: 8
+				title: "Invista em 8 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Domínio do ramo"
+			x: 16.0d
+			y: 4.0d
 		}
 		{
-			id: "73265C78F47C4777"
-			title: "Arma inicial · Varinha de novato"
-			icon: "wizards:wand_novice"
-			x: 4d
-			y: -4d
+			dependencies: ["79FD661E616E46F1"]
 			description: [
 				"Na receita, separe Coal, Stick. Veja as quantidades exatas no JEI."
 				"Controle de proximidade. Use gelo para ganhar tempo e deixe um aliado aproveitar o espaço aberto."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Varinha de gelo. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "wizards:wand_novice"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "73265C78F47C4777"
+			rewards: [{
+				id: "740EDD9ADA77D8ED"
+				item: "minecraft:snowball"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7FF754C35220BB35"
-					type: "jornada:classe"
 					class_key: "cryomancer"
+					id: "7FF754C35220BB35"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "74CA15D8B0CDBDA8"
-					type: "item"
-					item: "wizards:wand_novice"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "740EDD9ADA77D8ED"
+					id: "74CA15D8B0CDBDA8"
+					item: {
+						Count: 1
+						id: "wizards:wand_novice"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"79FD661E616E46F1"
-			]
+			title: "Arma inicial · Varinha de novato"
+			x: 4.0d
+			y: -4.0d
 		}
 		{
-			id: "7FEC31CE66CDBE4A"
-			title: "Arma intermediária · Cajado de gelo"
-			icon: "wizards:staff_frost"
-			x: 12d
-			y: -4d
+			dependencies: ["77C6B5B65C34F3F8"]
 			description: [
 				"Na receita, separe Snowball, Iron ingot, Prismarine crystals, Stick. Veja as quantidades exatas no JEI."
 				"Controle de proximidade. Use gelo para ganhar tempo e deixe um aliado aproveitar o espaço aberto."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Reserve o ouro para a liga de netherita. Guarde a arma-base e reúna os detritos e o molde para Cajado de gelo de netherita."
 			]
+			icon: {
+				Count: 1
+				id: "wizards:staff_frost"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7FEC31CE66CDBE4A"
+			rewards: [{
+				count: 2
+				id: "7E9596481E2AD172"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "0474D7AB78576B25"
-					type: "jornada:classe"
 					class_key: "cryomancer"
+					id: "0474D7AB78576B25"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7062C09A00CE4978"
-					type: "item"
-					item: "wizards:staff_frost"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7E9596481E2AD172"
+					id: "7062C09A00CE4978"
+					item: {
+						Count: 1
+						id: "wizards:staff_frost"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"77C6B5B65C34F3F8"
-			]
+			title: "Arma intermediária · Cajado de gelo"
+			x: 12.0d
+			y: -4.0d
 		}
 		{
-			id: "70C17244D3590D67"
-			title: "Arma final · Cajado de gelo de netherita"
-			icon: "wizards:staff_netherite_frost"
-			x: 16d
-			y: -4d
+			dependencies: ["7FEC31CE66CDBE4A"]
 			description: [
 				"Na bancada de ferraria, use Cajado de gelo, Netherite upgrade smithing template, Netherite ingot."
 				"Controle de proximidade. Use gelo para ganhar tempo e deixe um aliado aproveitar o espaço aberto."
 				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+				"Separe uma reserva da runa do seu ramo para testar a arma final. Confira se o livro equipado corresponde à arma."
 			]
+			icon: {
+				Count: 1
+				id: "wizards:staff_netherite_frost"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "70C17244D3590D67"
+			rewards: [{
+				count: 5
+				id: "274760FA9EAF1817"
+				item: "runes:frost_stone"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "787E2860079112EA"
-					type: "jornada:classe"
 					class_key: "cryomancer"
+					id: "787E2860079112EA"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "5095289A866586A6"
-					type: "item"
-					item: "wizards:staff_netherite_frost"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "274760FA9EAF1817"
+					id: "5095289A866586A6"
+					item: {
+						Count: 1
+						id: "wizards:staff_netherite_frost"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"7FEC31CE66CDBE4A"
-			]
+			title: "Arma final · Cajado de gelo de netherita"
+			x: 16.0d
+			y: -4.0d
 		}
 		{
-			id: "1EBE6ED7D5C3E726"
-			title: "Traje inicial · Túnica de mago"
-			icon: "wizards:wizard_robe_chest"
-			x: 4d
-			y: 0d
+			dependencies: ["79FD661E616E46F1"]
 			description: [
 				"Na receita, separe Lapis lazuli. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Chapéu de mago · Túnica de mago · Calças de mago · Botas de mago."
+				"Separe o material do prêmio para começar uma peça de Túnica de gelo. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "wizards:wizard_robe_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1EBE6ED7D5C3E726"
+			rewards: [{
+				count: 2
+				id: "7B24CBE3D0526F5E"
+				item: "minecraft:white_wool"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7B22060F3A2A9747"
-					type: "jornada:classe"
 					class_key: "cryomancer"
+					id: "7B22060F3A2A9747"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "4DFEF8CE87428540"
+					item: {
+						Count: 1
+						id: "wizards:wizard_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "wizards:wizard_robe_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "29327B52C77B1E5C"
+					item: {
+						Count: 1
+						id: "wizards:wizard_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "wizards:wizard_robe_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "498CFF2F53706DE5"
+					item: {
+						Count: 1
+						id: "wizards:wizard_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "wizards:wizard_robe_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7D63A0D3C64E3BE9"
+					item: {
+						Count: 1
+						id: "wizards:wizard_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "wizards:wizard_robe_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "7B24CBE3D0526F5E"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"79FD661E616E46F1"
-			]
+			title: "Traje inicial · Túnica de mago"
+			x: 4.0d
+			y: 0.0d
 		}
 		{
-			id: "79B647C3C2C0B4CF"
-			title: "Traje de progressão · Túnica de gelo"
-			icon: "wizards:frost_robe_chest"
-			x: 8d
-			y: 0d
+			dependencies: ["1EBE6ED7D5C3E726"]
 			description: [
 				"Na receita, separe Prismarine shard. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Chapéu de gelo · Túnica de gelo · Calças de gelo · Botas de gelo."
+				"Use o material para copiar seu molde e guarde todas as peças-base para Túnica de gelo de netherita."
 			]
+			icon: {
+				Count: 1
+				id: "wizards:frost_robe_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "79B647C3C2C0B4CF"
+			rewards: [{
+				count: 4
+				id: "7EFE45A5645CB9E3"
+				item: "minecraft:netherrack"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "12ECACD18B4AB898"
-					type: "jornada:classe"
 					class_key: "cryomancer"
+					id: "12ECACD18B4AB898"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "73054BAD23F000A0"
+					item: {
+						Count: 1
+						id: "wizards:frost_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "wizards:frost_robe_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "73C4EEA32366C88C"
+					item: {
+						Count: 1
+						id: "wizards:frost_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "wizards:frost_robe_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "36803C3CDA1F7942"
+					item: {
+						Count: 1
+						id: "wizards:frost_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "wizards:frost_robe_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "715BCB6D7E812360"
+					item: {
+						Count: 1
+						id: "wizards:frost_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "wizards:frost_robe_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "7EFE45A5645CB9E3"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"1EBE6ED7D5C3E726"
-			]
+			title: "Traje de progressão · Túnica de gelo"
+			x: 8.0d
+			y: 0.0d
 		}
 		{
-			id: "71B740204C8FC111"
-			title: "Traje de progressão · Túnica de gelo de netherita"
-			icon: "wizards:netherite_frost_robe_chest"
-			x: 12d
-			y: 0d
+			dependencies: ["79B647C3C2C0B4CF"]
 			description: [
 				"Na bancada de ferraria, use Túnica de gelo, Netherite upgrade smithing template, Netherite ingot."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Chapéu de gelo de netherita · Túnica de gelo de netherita · Calças de gelo de netherita · Botas de gelo de netherita."
+				"Prepare as peças que já tem antes de montar Túnica Glacial. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "wizards:netherite_frost_robe_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "71B740204C8FC111"
+			rewards: [{
+				count: 3
+				id: "7645B69D9AAA2BC7"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "6791DD8100563D53"
-					type: "jornada:classe"
 					class_key: "cryomancer"
+					id: "6791DD8100563D53"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "00F05F6ED437B281"
+					item: {
+						Count: 1
+						id: "wizards:netherite_frost_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "wizards:netherite_frost_robe_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "750F078EEB9458F8"
+					item: {
+						Count: 1
+						id: "wizards:netherite_frost_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "wizards:netherite_frost_robe_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7E5F9CFBD5196EEE"
+					item: {
+						Count: 1
+						id: "wizards:netherite_frost_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "wizards:netherite_frost_robe_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "26E9A6A4AFA8482F"
+					item: {
+						Count: 1
+						id: "wizards:netherite_frost_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "wizards:netherite_frost_robe_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "7645B69D9AAA2BC7"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"79B647C3C2C0B4CF"
-			]
+			title: "Traje de progressão · Túnica de gelo de netherita"
+			x: 12.0d
+			y: 0.0d
 		}
 		{
-			id: "7EDD6CDEE61566C0"
-			title: "Traje final · Túnica Glacial"
-			icon: "armory_rpgs:glacier_robe_chest"
-			x: 16d
-			y: 0d
+			dependencies: ["71B740204C8FC111"]
 			description: [
 				"Na bancada de ferraria, use Túnica de gelo, Modelo de Ferraria, Cristal Perdido do Dominador."
 				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
 				"Peças • Chapéu Glacial · Túnica Glacial · Calções Glaciais · Botas Glaciais."
+				"Use a comida em um teste curto da proteção do conjunto. Combine a armadura com a arma final e oito nós para a última tarefa."
 			]
+			icon: {
+				Count: 1
+				id: "armory_rpgs:glacier_robe_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7EDD6CDEE61566C0"
+			rewards: [{
+				count: 5
+				id: "7CC8036A2D298D7C"
+				item: "minecraft:baked_potato"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "74E66D57D2EEF4B7"
-					type: "jornada:classe"
 					class_key: "cryomancer"
+					id: "74E66D57D2EEF4B7"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "40A400CC5F69B439"
+					item: {
+						Count: 1
+						id: "armory_rpgs:glacier_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:glacier_robe_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7250C4339A298FDC"
+					item: {
+						Count: 1
+						id: "armory_rpgs:glacier_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:glacier_robe_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "35B0F0ACC4E07495"
+					item: {
+						Count: 1
+						id: "armory_rpgs:glacier_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:glacier_robe_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "388520EFB6EFA428"
+					item: {
+						Count: 1
+						id: "armory_rpgs:glacier_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:glacier_robe_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "7CC8036A2D298D7C"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"71B740204C8FC111"
-			]
+			title: "Traje final · Túnica Glacial"
+			x: 16.0d
+			y: 0.0d
 		}
 		{
-			id: "00B0B694385F7346"
-			title: "Prepare sua bolsa"
-			icon: "runes:frost_stone"
-			x: 4d
-			y: 4d
+			dependencies: ["79FD661E616E46F1"]
 			description: [
 				"Separe os itens para esta especialização • Runa de gelo ×6 · Bolsa de Runas ×1."
 				"Use a bolsa para guardar reagentes. Confira a runa indicada em cada magia no livro."
 				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+				"Use o XP para recuperar parte dos níveis de vinculação. Coloque na bolsa as runas que você reuniu e prepare o primeiro combate."
 			]
+			icon: "runes:frost_stone"
+			id: "00B0B694385F7346"
+			rewards: [{
+				count: 2
+				id: "7563CF969711B82C"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "290B493DAAB13A51"
-					type: "jornada:classe"
 					class_key: "cryomancer"
+					id: "290B493DAAB13A51"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "198D941CCE7C87E8"
-					type: "item"
-					item: "runes:frost_stone"
+					consume_items: false
 					count: 6L
-					consume_items: false
+					id: "198D941CCE7C87E8"
+					item: "runes:frost_stone"
+					type: "item"
 				}
 				{
+					consume_items: false
 					id: "7B48A35418B00EA7"
-					type: "item"
 					item: "runes:small_rune_pouch"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7563CF969711B82C"
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"79FD661E616E46F1"
-			]
+			title: "Prepare sua bolsa"
+			x: 4.0d
+			y: 4.0d
 		}
 		{
-			id: "777214122C3F9096"
-			title: "Primeiro feitiço em campo"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"wizards:item/spell_book/frost\"}}"
-			}
-			x: 8d
-			y: 4d
-			description: [
-				"Conjure Frost Nova perto de inimigos comuns. Pratique recuar após usar a nova e recuperar a distância para o próximo ataque."
-				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
-			]
-			tasks: [
-				{
-					id: "231F7CF872307ED1"
-					type: "jornada:classe"
-					class_key: "cryomancer"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "3C35B78F6D8CD7B3"
-					type: "advancement"
-					advancement: "jornada:treino/cryomancer"
-					title: "Lance o feitiço inicial"
-				}
-			]
-			rewards: [
-				{
-					id: "7F1EF0CF48298FE7"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"00B0B694385F7346"
 				"77C6B5B65C34F3F8"
 			]
+			description: [
+				"Conjure Frost Nova perto de inimigos comuns. Pratique recuar após usar a nova e recuperar a distância para o próximo ataque."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+				"Reponha a munição gasta no treino. Depois invista nos quadrados do ramo até Aplique sua especialização registrar quatro nós."
+			]
+			id: "777214122C3F9096"
+			rewards: [{
+				count: 4
+				id: "7F1EF0CF48298FE7"
+				item: "runes:frost_stone"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "cryomancer"
+					id: "231F7CF872307ED1"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
+				}
+				{
+					advancement: "jornada:treino/cryomancer"
+					criterion: ""
+					id: "3C35B78F6D8CD7B3"
+					title: "Lance o feitiço inicial"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro feitiço em campo"
+			x: 8.0d
+			y: 4.0d
 		}
 		{
-			id: "726C744B5D9C0D48"
-			title: "Arma secundária · Varinha de gelo de netherita"
-			icon: "wizards:wand_netherite_frost"
-			x: 12d
-			y: -8d
+			dependencies: ["77C6B5B65C34F3F8"]
 			description: [
 				"Na bancada de ferraria, use Varinha de gelo, Netherite upgrade smithing template, Netherite ingot."
 				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+				"Use três runas do ramo para comparar a arma secundária com a principal usando o mesmo livro."
 			]
+			icon: {
+				Count: 1
+				id: "wizards:wand_netherite_frost"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "726C744B5D9C0D48"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "431BCB99992DC2CE"
+				item: "runes:frost_stone"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "1549F934A9F19CEC"
-					type: "jornada:classe"
 					class_key: "cryomancer"
+					id: "1549F934A9F19CEC"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "3F3F86AFB750F268"
-					type: "item"
-					item: "wizards:wand_netherite_frost"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "431BCB99992DC2CE"
+					id: "3F3F86AFB750F268"
+					item: {
+						Count: 1
+						id: "wizards:wand_netherite_frost"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"77C6B5B65C34F3F8"
-			]
-			optional: true
+			title: "Arma secundária · Varinha de gelo de netherita"
+			x: 12.0d
+			y: -8.0d
 		}
 		{
-			id: "7A97FC37C546A00A"
-			title: "Joias e acessórios"
-			icon: "jewelry:sapphire_ring"
-			x: 8d
-			y: 8d
+			dependencies: ["00B0B694385F7346"]
 			description: [
 				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
 				"Anel de safira • Na receita, separe Safira, Gold ingot. Veja as quantidades exatas no JEI."
 				"Colar de safira • Na receita, separe Safira, Gold ingot, String. Veja as quantidades exatas no JEI."
+				"Equipe a joia no slot compatível dos Curios e compare os efeitos. A próxima etapa de variantes pede a arma final."
 			]
+			icon: "jewelry:sapphire_ring"
+			id: "7A97FC37C546A00A"
+			optional: true
+			rewards: [{
+				id: "1E66B5FD7E41DAB5"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "06B9D6736A404D75"
-					type: "jornada:classe"
 					class_key: "cryomancer"
+					id: "06B9D6736A404D75"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "71D8C5E68950384C"
-					type: "item"
-					item: "jewelry:sapphire_ring"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "1E66B5FD7E41DAB5"
+					id: "71D8C5E68950384C"
+					item: "jewelry:sapphire_ring"
 					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"00B0B694385F7346"
-			]
-			optional: true
+			title: "Joias e acessórios"
+			x: 8.0d
+			y: 8.0d
 		}
 		{
-			id: "72B6A71C974B8E2F"
-			title: "Tesouros e variantes"
-			icon: "minecraft:amethyst_shard"
-			x: 16d
-			y: 8d
-			description: [
-				"Túnica da Trama de Geada • Na bancada de ferraria, use Túnica de gelo de netherita, Modelo de Ferraria, Cristal Esquecido do Dominador."
-				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
-			]
-			tasks: [
-				{
-					id: "17DE4489AC02CD4A"
-					type: "jornada:classe"
-					class_key: "cryomancer"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "4A2D20D03931BFCD"
-					type: "checkmark"
-					title: "Escolha uma alternativa depois de consultar o JEI"
-				}
-			]
-			rewards: [
-				{
-					id: "7CD7C17133CC20FE"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 2
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"7A97FC37C546A00A"
 				"70C17244D3590D67"
 			]
-			optional: true
-		}
-		{
-			id: "68590C2BFE93DF9C"
-			title: "Pronto para a expedição"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"wizards:item/spell_book/frost\"}}"
-			}
-			x: 20d
-			y: 4d
 			description: [
-				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
-				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Túnica da Trama de Geada • Na bancada de ferraria, use Túnica de gelo de netherita, Modelo de Ferraria, Cristal Esquecido do Dominador."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+				"Reserve o lápis para testar novos encantamentos no equipamento que combina com a variante."
 			]
+			icon: "minecraft:amethyst_shard"
+			id: "72B6A71C974B8E2F"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "7CD7C17133CC20FE"
+				item: "minecraft:lapis_lazuli"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7F5FDB11B6C62DC9"
-					type: "jornada:classe"
 					class_key: "cryomancer"
-					nodes: 8
-					title: "Desbloqueie 8 nós do ramo"
+					id: "17DE4489AC02CD4A"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7057ED1408008B58"
+					id: "4A2D20D03931BFCD"
+					title: "Escolha uma alternativa depois de consultar o JEI"
 					type: "checkmark"
-					title: "Revise o equipamento e faça um teste de combate"
 				}
 			]
-			rewards: [
-				{
-					id: "77A84F9953113474"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "726EDC81772567E4"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-			]
+			title: "Tesouros e variantes"
+			x: 16.0d
+			y: 8.0d
+		}
+		{
 			dependencies: [
 				"70C17244D3590D67"
 				"7EDD6CDEE61566C0"
 				"35AA0701DFF53BEA"
 			]
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Leve a provisão para uma expedição ou arena ainda pendente e teste o conjunto completo com sua segunda configuração, se tiver uma."
+			]
+			id: "68590C2BFE93DF9C"
 			optional: true
+			rewards: [{
+				id: "77A84F9953113474"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:slow_falling"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "cryomancer"
+					id: "7F5FDB11B6C62DC9"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+					type: "jornada:classe"
+				}
+				{
+					id: "7057ED1408008B58"
+					title: "Revise o equipamento e faça um teste de combate"
+					type: "checkmark"
+				}
+			]
+			title: "Pronto para a expedição"
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			id: "7DB4939C9D4E2588"
+			title: "Preparação · Passagem gelada"
+			icon: "minecraft:snowball"
+			description: [
+				"Use o controle para criar tempo de recuperação. Evite concentrar todos os conjuradores no mesmo ponto. Marque a volta antes de gastar os consumíveis da primeira saída."
+			]
+			x: 28
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"79FD661E616E46F1"
+			]
+			tasks: [
+				{
+					id: "19F97722799BE079"
+					type: "jornada:classe"
+					class_key: "cryomancer"
+					nodes: 1
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "7B2B0C14140599A0"
+					type: "item"
+					item: "minecraft:snowball"
+					count: 2
+					consume_items: false
+				}
+				{
+					id: "098BE4675F0EB0D6"
+					type: "item"
+					item: "minecraft:torch"
+					count: 6
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "407C78F03565B480"
+					type: "item"
+					item: "minecraft:cooked_chicken"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "604837C49779F17E"
+			title: "Patrulha · Passagem gelada"
+			icon: "wizards:wand_frost"
+			description: [
+				"Use o controle para criar tempo de recuperação. Evite concentrar todos os conjuradores no mesmo ponto. A patrulha registra os abates da equipe. O resgate depende dos nós do seu próprio ramo."
+			]
+			x: 28
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"777214122C3F9096"
+				"7DB4939C9D4E2588"
+			]
+			tasks: [
+				{
+					id: "73B5AAAFF266005E"
+					type: "jornada:classe"
+					class_key: "cryomancer"
+					nodes: 4
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "17433B50B07B51F2"
+					type: "item"
+					item: "wizards:wand_frost"
+					count: 1
+					consume_items: false
+				}
+				{
+					id: "10117809B731740E"
+					type: "kill"
+					entity: "minecraft:stray"
+					value: 6
+				}
+			]
+			rewards: [
+				{
+					id: "4D347B98B850E1C8"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:slow_falling"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "3FC610093155F208"
+			title: "Expedição em grupo · Passagem gelada"
+			icon: "minecraft:golden_carrot"
+			description: [
+				"Use o controle para criar tempo de recuperação. Evite concentrar todos os conjuradores no mesmo ponto. Prepare uma segunda expedição com outra formação de aliados. Use o prêmio para manter o arsenal, a cura ou a munição da sua função."
+			]
+			x: 28
+			y: 1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"604837C49779F17E"
+				"35AA0701DFF53BEA"
+				"60B6F80AD0B016E5"
+			]
+			tasks: [
+				{
+					id: "4DF843A35B14D703"
+					type: "jornada:classe"
+					class_key: "cryomancer"
+					nodes: 8
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "0CC9C87119CB70C0"
+					type: "kill"
+					entity: "minecraft:stray"
+					value: 10
+				}
+				{
+					id: "7BD2164660119FC8"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3E07EED55032742A"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "166B20C1AA58B947"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:slow_falling"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
 		}
 	]
-	default_quest_shape: "square"
+	tags: ["jornada_cryomancer"]
+	title: "Criomante"
 }

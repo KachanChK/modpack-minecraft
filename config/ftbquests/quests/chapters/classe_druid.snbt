@@ -1,709 +1,918 @@
 {
-	id: "12F63A82628C7B9C"
-	group: "7CF3FC8480127E2A"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
 	filename: "classe_druid"
-	title: "Druida"
-	tags: [
-		"jornada_druid"
-	]
-	icon: {
-		id: "spell_engine:spell_book"
-		tag: "{spell_engine:{item_model:\"druids:item/spell_book/nature\"}}"
-	}
+	group: "7CF3FC8480127E2A"
+	id: "12F63A82628C7B9C"
 	order_index: 19
+	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "729F347B3EE1A85C"
-			title: "Primeiro ponto"
 			description: [
 				"Proteção e controle de área pela natureza. A aba Armas druídicas aprofunda o cajado quando o ramo estiver escolhido."
 				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
 				"Rota de armas • Varinha de natureza → Cajado de natureza → Cajado de natureza de netherita."
 				"Guarde o livro de Druida nos Curios. O primeiro feitiço do livro é barkskin."
+				"Equipe o livro nos Curios e use os insumos na primeira arma ou na bolsa. Siga primeiro por Arma inicial."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"druids:item/spell_book/nature\"}}"
-			}
-			x: 0d
-			y: 0d
-			tasks: [
-				{
-					id: "208E44F7017F8208"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "druid"
-					nodes: 1
-				}
-			]
-			rewards: [
-				{
-					id: "3B0B78B6A44EB207"
-					type: "item"
-					item: "minecraft:bread"
-					count: 6
-					team_reward: false
-				}
-			]
+			id: "729F347B3EE1A85C"
+			rewards: [{
+				count: 2
+				id: "3B0B78B6A44EB207"
+				item: "minecraft:stick"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "druid"
+				id: "208E44F7017F8208"
+				nodes: 1
+				title: "Invista no quadrado inicial"
+				type: "jornada:classe"
+			}]
+			title: "Primeiro ponto"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "74DF4DC9E7987830"
-			title: "Arma intermediária · Cajado de natureza"
+			dependencies: ["76636ABA7694E912"]
 			description: [
 				"Na receita, separe Emerald. Veja as quantidades exatas no JEI."
 				"Proteção e controle de área pela natureza. A aba Armas druídicas aprofunda o cajado quando o ramo estiver escolhido."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Reserve o ouro para a liga de netherita. Guarde a arma-base e reúna os detritos e o molde para Cajado de natureza de netherita."
 			]
-			icon: "druids:staff_nature"
-			x: 8d
-			y: -4d
+			icon: {
+				Count: 1
+				id: "druids:staff_nature"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "74DF4DC9E7987830"
+			rewards: [{
+				count: 2
+				id: "23E83709C697DE26"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "709DA06FCD3EFDD3"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
 					class_key: "druid"
+					id: "709DA06FCD3EFDD3"
 					nodes: 1
+					title: "Invista no quadrado inicial"
+					type: "jornada:classe"
 				}
 				{
-					id: "567DBC7A4793712B"
-					type: "item"
-					item: "druids:staff_nature"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "23E83709C697DE26"
+					id: "567DBC7A4793712B"
+					item: {
+						Count: 1
+						id: "druids:staff_nature"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-				{
-					id: "71DE622C5EA16520"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"76636ABA7694E912"
-			]
+			title: "Arma intermediária · Cajado de natureza"
+			x: 8.0d
+			y: -4.0d
 		}
 		{
-			id: "77F03D5F907F994F"
-			title: "Aplique sua especialização"
+			dependencies: ["7E350542239BDD66"]
 			description: [
 				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
 				"Use Barkskin antes de receber o primeiro golpe. Compare o tempo de proteção com a preparação dos ataques do seu grupo."
 				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+				"Teste a nova habilidade com a poção à mão e acumule oito nós para Domínio do ramo."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"druids:item/spell_book/nature\"}}"
-			}
-			x: 12d
-			y: 4d
-			tasks: [
-				{
-					id: "7BEBC3D502AEE99B"
-					type: "jornada:classe"
-					title: "Invista em 4 nós deste ramo"
-					class_key: "druid"
-					nodes: 4
+			id: "77F03D5F907F994F"
+			rewards: [{
+				id: "17B966AF7A222790"
+				item: {
+					Count: 1
+					id: "minecraft:splash_potion"
+					tag: {
+						Potion: "minecraft:healing"
+					}
 				}
-			]
-			rewards: [
-				{
-					id: "17B966AF7A222790"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-				{
-					id: "78ACBE02FFA58511"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7E350542239BDD66"
-			]
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "druid"
+				id: "7BEBC3D502AEE99B"
+				nodes: 4
+				title: "Invista em 4 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Aplique sua especialização"
+			x: 12.0d
+			y: 4.0d
 		}
 		{
-			id: "6134357C1618197F"
-			title: "Domínio do ramo"
+			dependencies: ["77F03D5F907F994F"]
 			description: [
 				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
 				"Proteção e controle de área pela natureza. A aba Armas druídicas aprofunda o cajado quando o ramo estiver escolhido."
 				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+				"Reserve as runas para o primeiro teste em arena. Complete as linhas de arma e traje para fechar Pronto para a expedição."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"druids:item/spell_book/nature\"}}"
-			}
-			x: 16d
-			y: 4d
-			tasks: [
-				{
-					id: "4D30D67A7407CA5E"
-					type: "jornada:classe"
-					title: "Invista em 8 nós deste ramo"
-					class_key: "druid"
-					nodes: 8
-				}
-			]
-			rewards: [
-				{
-					id: "77F43D99CDEC3F34"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "076400F9D147F9D1"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 6
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"77F03D5F907F994F"
-			]
+			id: "6134357C1618197F"
+			rewards: [{
+				count: 6
+				id: "77F43D99CDEC3F34"
+				item: "more_rpg_classes:nature_stone"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "druid"
+				id: "4D30D67A7407CA5E"
+				nodes: 8
+				title: "Invista em 8 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Domínio do ramo"
+			x: 16.0d
+			y: 4.0d
 		}
 		{
-			id: "76636ABA7694E912"
-			title: "Arma inicial · Varinha de natureza"
-			icon: "druids:wand_nature"
-			x: 4d
-			y: -4d
+			dependencies: ["729F347B3EE1A85C"]
 			description: [
 				"Na receita, separe Emerald. Veja as quantidades exatas no JEI."
 				"Proteção e controle de área pela natureza. A aba Armas druídicas aprofunda o cajado quando o ramo estiver escolhido."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Cajado de natureza. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "druids:wand_nature"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "76636ABA7694E912"
+			rewards: [{
+				id: "706277553618622B"
+				item: "minecraft:emerald"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7F05B6CFCC60327E"
-					type: "jornada:classe"
 					class_key: "druid"
+					id: "7F05B6CFCC60327E"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7C299F330F3C404C"
-					type: "item"
-					item: "druids:wand_nature"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: 706277553618622B
+					id: "7C299F330F3C404C"
+					item: {
+						Count: 1
+						id: "druids:wand_nature"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"729F347B3EE1A85C"
-			]
+			title: "Arma inicial · Varinha de natureza"
+			x: 4.0d
+			y: -4.0d
 		}
 		{
-			id: "790873BC69E90724"
-			title: "Arma final · Cajado de natureza de netherita"
-			icon: "druids:staff_netherite_nature"
-			x: 12d
-			y: -4d
+			dependencies: ["74DF4DC9E7987830"]
 			description: [
 				"Na bancada de ferraria, use Cajado de natureza, Netherite upgrade smithing template, Netherite ingot."
 				"Proteção e controle de área pela natureza. A aba Armas druídicas aprofunda o cajado quando o ramo estiver escolhido."
 				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+				"Separe uma reserva da runa do seu ramo para testar a arma final. Confira se o livro equipado corresponde à arma."
 			]
+			icon: {
+				Count: 1
+				id: "druids:staff_netherite_nature"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "790873BC69E90724"
+			rewards: [{
+				count: 5
+				id: "36C110F7A0C98D1C"
+				item: "more_rpg_classes:nature_stone"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7E2621201FA71B96"
-					type: "jornada:classe"
 					class_key: "druid"
+					id: "7E2621201FA71B96"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7AE4D0FF751CC5CD"
-					type: "item"
-					item: "druids:staff_netherite_nature"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "36C110F7A0C98D1C"
+					id: "7AE4D0FF751CC5CD"
+					item: {
+						Count: 1
+						id: "druids:staff_netherite_nature"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"74DF4DC9E7987830"
-			]
+			title: "Arma final · Cajado de natureza de netherita"
+			x: 12.0d
+			y: -4.0d
 		}
 		{
-			id: "6FB7250315036314"
-			title: "Traje inicial · Leather chestplate"
-			icon: "minecraft:leather_chestplate"
-			x: 4d
-			y: 0d
+			dependencies: ["729F347B3EE1A85C"]
 			description: [
 				"Consulte o JEI para ver as fontes e opções de uso desse item no pack."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Leather helmet · Leather chestplate · Leather leggings · Leather boots."
+				"Separe o material do prêmio para começar uma peça de Manto de druida. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "minecraft:leather_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6FB7250315036314"
+			rewards: [{
+				count: 2
+				id: "4E696DBD4EEAE883"
+				item: "minecraft:white_wool"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "3AC0F85F432680F7"
-					type: "jornada:classe"
 					class_key: "druid"
+					id: "3AC0F85F432680F7"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "78FD82CEEF5EFE79"
+					item: {
+						Count: 1
+						id: "minecraft:leather_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:leather_helmet"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "6154169B43F2BC92"
+					item: {
+						Count: 1
+						id: "minecraft:leather_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:leather_chestplate"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "36F1B22793EF44FF"
+					item: {
+						Count: 1
+						id: "minecraft:leather_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:leather_leggings"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7602AA04F79CABAE"
+					item: {
+						Count: 1
+						id: "minecraft:leather_boots"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:leather_boots"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "4E696DBD4EEAE883"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"729F347B3EE1A85C"
-			]
+			title: "Traje inicial · Leather chestplate"
+			x: 4.0d
+			y: 0.0d
 		}
 		{
-			id: "4AB4EB30F981538A"
-			title: "Traje de progressão · Manto de druida"
-			icon: "druids:druid_armor_chest"
-			x: 8d
-			y: 0d
+			dependencies: ["6FB7250315036314"]
 			description: [
 				"Na receita, separe Gold ingot, Wheat seeds. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Chapéu de druida · Manto de druida · Calças de druida · Botas de druida."
+				"Use o material para copiar seu molde e guarde todas as peças-base para Manto de druida de netherita."
 			]
+			icon: {
+				Count: 1
+				id: "druids:druid_armor_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4AB4EB30F981538A"
+			rewards: [{
+				count: 4
+				id: "74E362DE2BEEDD86"
+				item: "minecraft:netherrack"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "5A5C83942E4F8274"
-					type: "jornada:classe"
 					class_key: "druid"
+					id: "5A5C83942E4F8274"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "6885A0C59005D82D"
+					item: {
+						Count: 1
+						id: "druids:druid_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "druids:druid_armor_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "24C6EDDEC8010EF5"
+					item: {
+						Count: 1
+						id: "druids:druid_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "druids:druid_armor_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "73168D6BA658B9A4"
+					item: {
+						Count: 1
+						id: "druids:druid_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "druids:druid_armor_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7ED7337BBC07D05E"
+					item: {
+						Count: 1
+						id: "druids:druid_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "druids:druid_armor_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "74E362DE2BEEDD86"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"6FB7250315036314"
-			]
+			title: "Traje de progressão · Manto de druida"
+			x: 8.0d
+			y: 0.0d
 		}
 		{
-			id: "704749C2F149A30C"
-			title: "Traje final · Manto de druida de netherita"
-			icon: "druids:netherite_druid_armor_chest"
-			x: 12d
-			y: 0d
+			dependencies: ["4AB4EB30F981538A"]
 			description: [
 				"Na bancada de ferraria, use Manto de druida, Netherite upgrade smithing template, Netherite ingot."
 				"Confira os bônus no item. Combine encantamentos de sobrevivência com os bônus próprios da classe, usando bigorna ou mesa de encantamentos."
 				"Peças • Chapéu de druida de netherita · Manto de druida de netherita · Calças de druida de netherita · Botas de druida de netherita."
+				"Use a comida em um teste curto da proteção do conjunto. Combine a armadura com a arma final e oito nós para a última tarefa."
 			]
+			icon: {
+				Count: 1
+				id: "druids:netherite_druid_armor_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "704749C2F149A30C"
+			rewards: [{
+				count: 5
+				id: "7641C10CEA83794D"
+				item: "minecraft:baked_potato"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7A98F70913DE2653"
-					type: "jornada:classe"
 					class_key: "druid"
+					id: "7A98F70913DE2653"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "52E96227C50CAA70"
+					item: {
+						Count: 1
+						id: "druids:netherite_druid_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "druids:netherite_druid_armor_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7BD2D31AEE3C0332"
+					item: {
+						Count: 1
+						id: "druids:netherite_druid_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "druids:netherite_druid_armor_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7201031A151A7994"
+					item: {
+						Count: 1
+						id: "druids:netherite_druid_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "druids:netherite_druid_armor_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "0CA1FCA86B2EC896"
+					item: {
+						Count: 1
+						id: "druids:netherite_druid_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "druids:netherite_druid_armor_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "7641C10CEA83794D"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"4AB4EB30F981538A"
-			]
+			title: "Traje final · Manto de druida de netherita"
+			x: 12.0d
+			y: 0.0d
 		}
 		{
-			id: "789DA9908B7EB251"
-			title: "Prepare sua bolsa"
-			icon: "more_rpg_classes:nature_stone"
-			x: 4d
-			y: 4d
+			dependencies: ["729F347B3EE1A85C"]
 			description: [
 				"Separe os itens para esta especialização • Nature Rune ×6 · Bolsa de Runas ×1."
 				"Use a bolsa para guardar reagentes. Confira a runa indicada em cada magia no livro."
 				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+				"Use o XP para recuperar parte dos níveis de vinculação. Coloque na bolsa as runas que você reuniu e prepare o primeiro combate."
 			]
+			icon: "more_rpg_classes:nature_stone"
+			id: "789DA9908B7EB251"
+			rewards: [{
+				count: 2
+				id: "1578D4331E6144CA"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "77305DF02977E40D"
-					type: "jornada:classe"
 					class_key: "druid"
+					id: "77305DF02977E40D"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "41570755574A3FBF"
-					type: "item"
-					item: "more_rpg_classes:nature_stone"
+					consume_items: false
 					count: 6L
-					consume_items: false
+					id: "41570755574A3FBF"
+					item: "more_rpg_classes:nature_stone"
+					type: "item"
 				}
 				{
+					consume_items: false
 					id: "26187A3E9EE606EB"
-					type: "item"
 					item: "runes:small_rune_pouch"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "1578D4331E6144CA"
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"729F347B3EE1A85C"
-			]
+			title: "Prepare sua bolsa"
+			x: 4.0d
+			y: 4.0d
 		}
 		{
-			id: "7E350542239BDD66"
-			title: "Primeiro feitiço em campo"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"druids:item/spell_book/nature\"}}"
-			}
-			x: 8d
-			y: 4d
-			description: [
-				"Use Barkskin antes de receber o primeiro golpe. Compare o tempo de proteção com a preparação dos ataques do seu grupo."
-				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
-			]
-			tasks: [
-				{
-					id: "780EF1106FB2A156"
-					type: "jornada:classe"
-					class_key: "druid"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "6A2E934F42E7D544"
-					type: "advancement"
-					advancement: "jornada:treino/druid"
-					title: "Lance o feitiço inicial"
-				}
-			]
-			rewards: [
-				{
-					id: "7E23E86ABADC5C68"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"789DA9908B7EB251"
 				"74DF4DC9E7987830"
 			]
+			description: [
+				"Use Barkskin antes de receber o primeiro golpe. Compare o tempo de proteção com a preparação dos ataques do seu grupo."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+				"Reponha a munição gasta no treino. Depois invista nos quadrados do ramo até Aplique sua especialização registrar quatro nós."
+			]
+			id: "7E350542239BDD66"
+			rewards: [{
+				count: 4
+				id: "7E23E86ABADC5C68"
+				item: "more_rpg_classes:nature_stone"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "druid"
+					id: "780EF1106FB2A156"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
+				}
+				{
+					advancement: "jornada:treino/druid"
+					criterion: ""
+					id: "6A2E934F42E7D544"
+					title: "Lance o feitiço inicial"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro feitiço em campo"
+			x: 8.0d
+			y: 4.0d
 		}
 		{
-			id: "70BDF314BCA0FB8E"
-			title: "Arma secundária · Varinha de natureza de netherita"
-			icon: "druids:wand_netherite_nature"
-			x: 12d
-			y: -8d
+			dependencies: ["74DF4DC9E7987830"]
 			description: [
 				"Na bancada de ferraria, use Varinha de natureza, Netherite upgrade smithing template, Netherite ingot."
 				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+				"Use três runas do ramo para comparar a arma secundária com a principal usando o mesmo livro."
 			]
+			icon: {
+				Count: 1
+				id: "druids:wand_netherite_nature"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "70BDF314BCA0FB8E"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "794C119D19974D8E"
+				item: "more_rpg_classes:nature_stone"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "3688F5713AB7B4FD"
-					type: "jornada:classe"
 					class_key: "druid"
+					id: "3688F5713AB7B4FD"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "796F4D1BC0A72417"
-					type: "item"
-					item: "druids:wand_netherite_nature"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "794C119D19974D8E"
+					id: "796F4D1BC0A72417"
+					item: {
+						Count: 1
+						id: "druids:wand_netherite_nature"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"74DF4DC9E7987830"
-			]
-			optional: true
+			title: "Arma secundária · Varinha de natureza de netherita"
+			x: 12.0d
+			y: -8.0d
 		}
 		{
-			id: "77741E1A09DAB6DF"
-			title: "Joias e acessórios"
-			icon: "additional_rpg_jewelry:malachite_ring"
-			x: 8d
-			y: 8d
+			dependencies: ["789DA9908B7EB251"]
 			description: [
 				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
 				"Malachite Ring • Na receita, separe Gold ingot, Malachite. Veja as quantidades exatas no JEI."
 				"Cactus Ring • Na receita, separe Cactus. Veja as quantidades exatas no JEI."
+				"Equipe a joia no slot compatível dos Curios e compare os efeitos. A próxima etapa de variantes pede a arma final."
 			]
+			icon: "additional_rpg_jewelry:malachite_ring"
+			id: "77741E1A09DAB6DF"
+			optional: true
+			rewards: [{
+				id: "0A5014358523338E"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7983F63545E5DEAF"
-					type: "jornada:classe"
 					class_key: "druid"
+					id: "7983F63545E5DEAF"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "3F16929178FD714A"
-					type: "item"
-					item: "additional_rpg_jewelry:malachite_ring"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "0A5014358523338E"
+					id: "3F16929178FD714A"
+					item: "additional_rpg_jewelry:malachite_ring"
 					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"789DA9908B7EB251"
-			]
-			optional: true
+			title: "Joias e acessórios"
+			x: 8.0d
+			y: 8.0d
 		}
 		{
-			id: "7FA183ECA05B686B"
-			title: "Tesouros e variantes"
-			icon: "druids:staff_moon"
-			x: 16d
-			y: 8d
-			description: [
-				"Cajado Crescente da Floresta • Na receita, separe Coração da Floresta, Vine, Emerald, Cajado de natureza. Veja as quantidades exatas no JEI."
-				"Leshen's Amulet • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
-				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
-			]
-			tasks: [
-				{
-					id: "7E4AA1504910F74C"
-					type: "jornada:classe"
-					class_key: "druid"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "252772C8F801CBBB"
-					type: "item"
-					item: "druids:staff_moon"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "77A2C53F8DA85A1E"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 2
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"77741E1A09DAB6DF"
 				"790873BC69E90724"
 			]
-			optional: true
-		}
-		{
-			id: "7B1C48900184CC02"
-			title: "Pronto para a expedição"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"druids:item/spell_book/nature\"}}"
-			}
-			x: 20d
-			y: 4d
 			description: [
-				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
-				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Cajado Crescente da Floresta • Na receita, separe Coração da Floresta, Vine, Emerald, Cajado de natureza. Veja as quantidades exatas no JEI."
+				"Leshen's Amulet • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+				"Reserve o lápis para testar novos encantamentos no equipamento que combina com a variante."
 			]
+			icon: {
+				Count: 1
+				id: "druids:staff_moon"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7FA183ECA05B686B"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "77A2C53F8DA85A1E"
+				item: "minecraft:lapis_lazuli"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "512E8AEFB298CDE6"
-					type: "jornada:classe"
 					class_key: "druid"
-					nodes: 8
-					title: "Desbloqueie 8 nós do ramo"
+					id: "7E4AA1504910F74C"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "1A6BC24E604D9A3C"
-					type: "checkmark"
-					title: "Revise o equipamento e faça um teste de combate"
+					consume_items: false
+					id: "252772C8F801CBBB"
+					item: {
+						Count: 1
+						id: "druids:staff_moon"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
 				}
 			]
-			rewards: [
-				{
-					id: "4F1C3BD2DE2DF938"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "4E0845451C504013"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-			]
+			title: "Tesouros e variantes"
+			x: 16.0d
+			y: 8.0d
+		}
+		{
 			dependencies: [
 				"790873BC69E90724"
 				"704749C2F149A30C"
 				"6134357C1618197F"
 			]
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Leve a provisão para uma expedição ou arena ainda pendente e teste o conjunto completo com sua segunda configuração, se tiver uma."
+			]
+			id: "7B1C48900184CC02"
 			optional: true
+			rewards: [{
+				id: "4F1C3BD2DE2DF938"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:regeneration"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "druid"
+					id: "512E8AEFB298CDE6"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+					type: "jornada:classe"
+				}
+				{
+					id: "1A6BC24E604D9A3C"
+					title: "Revise o equipamento e faça um teste de combate"
+					type: "checkmark"
+				}
+			]
+			title: "Pronto para a expedição"
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			id: "71103642178717BC"
+			title: "Preparação · Cobertura da mata"
+			icon: "minecraft:oak_sapling"
+			description: [
+				"Use Barkskin perto de quem vai sustentar o chefão na linha de frente. Reaplique após a janela de recuo. Marque a volta antes de gastar os consumíveis da primeira saída."
+			]
+			x: 28
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"729F347B3EE1A85C"
+			]
+			tasks: [
+				{
+					id: "2B776006EF39E2B5"
+					type: "jornada:classe"
+					class_key: "druid"
+					nodes: 1
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "15EA3DDF1CAE2A23"
+					type: "item"
+					item: "minecraft:oak_sapling"
+					count: 2
+					consume_items: false
+				}
+				{
+					id: "3FA22AFB40530F29"
+					type: "item"
+					item: "minecraft:torch"
+					count: 6
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "54E4DF19F078455D"
+					type: "item"
+					item: "minecraft:cooked_chicken"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "24481127F58EC0E9"
+			title: "Patrulha · Cobertura da mata"
+			icon: "druids:staff_nature"
+			description: [
+				"Use Barkskin perto de quem vai sustentar o chefão na linha de frente. Reaplique após a janela de recuo. A patrulha registra os abates da equipe. O resgate depende dos nós do seu próprio ramo."
+			]
+			x: 28
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"7E350542239BDD66"
+				"71103642178717BC"
+			]
+			tasks: [
+				{
+					id: "3B47C69962178764"
+					type: "jornada:classe"
+					class_key: "druid"
+					nodes: 4
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "05AEDE8A1F269B1A"
+					type: "item"
+					item: "druids:staff_nature"
+					count: 1
+					consume_items: false
+				}
+				{
+					id: "0CCE6CA36D79E11D"
+					type: "kill"
+					entity: "minecraft:spider"
+					value: 6
+				}
+			]
+			rewards: [
+				{
+					id: "53D57BA72B1CBB16"
+					type: "item"
+					item: {
+						id: "minecraft:splash_potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:healing"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "191611EE5F9F403C"
+			title: "Expedição em grupo · Cobertura da mata"
+			icon: "minecraft:golden_carrot"
+			description: [
+				"Use Barkskin perto de quem vai sustentar o chefão na linha de frente. Reaplique após a janela de recuo. Prepare uma segunda expedição com outra formação de aliados. Use o prêmio para manter o arsenal, a cura ou a munição da sua função."
+			]
+			x: 28
+			y: 1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"24481127F58EC0E9"
+				"6134357C1618197F"
+				"05FF804636DF69F2"
+			]
+			tasks: [
+				{
+					id: "7FE259CDF711BA7F"
+					type: "jornada:classe"
+					class_key: "druid"
+					nodes: 8
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "4646010C5090EAF8"
+					type: "kill"
+					entity: "minecraft:spider"
+					value: 10
+				}
+				{
+					id: "34F64CC3D746FA0E"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "07073AE8C798EFE4"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "240850317830BCAC"
+					type: "item"
+					item: {
+						id: "minecraft:splash_potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:healing"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
 		}
 	]
-	default_quest_shape: "square"
+	tags: ["jornada_druid"]
+	title: "Druida"
 }

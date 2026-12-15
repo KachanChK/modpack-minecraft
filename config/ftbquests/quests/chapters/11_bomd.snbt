@@ -1,333 +1,435 @@
 {
-	id: "33937ADCF460BD4D"
-	group: "069A96D0362429FB"
-	filename: "11_bomd"
-	title: "Bosses of Mass Destruction"
-	icon: "bosses_of_mass_destruction:soul_star"
-	order_index: 10
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
+	filename: "11_bomd"
+	group: "069A96D0362429FB"
+	hide_quest_details_until_startable: false
+	icon: "bosses_of_mass_destruction:soul_star"
+	id: "33937ADCF460BD4D"
+	order_index: 4
+	progression_mode: "linear"
 	quest_links: [ ]
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "7142142ED654154C"
-			title: "Estrelas de alma"
+			dependencies: ["1D94C7CF16BEAD50"]
 			description: [
 				"Obtenha uma Soul Star e consulte seu uso para encontrar ou despertar o Night Lich."
 				"Objetivo de inventário • Soul Star. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+				"Leve a queda lenta para a subida da torre do Night Lich e ilumine a rota de retorno. Ainda é preciso reunir as estrelas de invocação."
 			]
 			icon: "bosses_of_mass_destruction:soul_star"
-			x: 0.00d
-			y: -3.45d
-			dependencies: [
-				"1D94C7CF16BEAD50"
-			]
-			tasks: [
-				{
-					id: "1D5A2FC1D6B61873"
-					type: "item"
-					item: "bosses_of_mass_destruction:soul_star"
-					count: 1L
-					consume_items: false
-				}
-			]
+			id: "7142142ED654154C"
 			rewards: [
 				{
-					id: "30D1D9ED14C8D4D8"
-					type: "xp"
-					xp: 40
+					id: "73B87BAFAB40798F"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:slow_falling"
+						}
+					}
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "73B87BAFAB40798F"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 16
+					count: 4
+					id: "30D1D9ED14C8D4D8"
+					item: "minecraft:torch"
 					team_reward: false
+					type: "item"
 				}
 			]
+			tasks: [{
+				consume_items: false
+				id: "1D5A2FC1D6B61873"
+				item: "bosses_of_mass_destruction:soul_star"
+				type: "item"
+			}]
+			title: "Estrelas de alma"
+			x: 0.0d
+			y: -3.45d
 		}
 		{
-			id: "699709978664E97C"
-			title: "Night Lich"
+			dependencies: ["7142142ED654154C"]
 			description: [
 				"Localize a torre do Night Lich, prepare ataques de longo alcance e derrote-o."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
 				"Leve estrelas de alma e observe o topo da estrutura antes de acordar Night Lich. Guardem uma posição onde a equipe possa recuperar distância."
+				"Prepare o leite para o veneno da Void Blossom e reabasteça antes de descer. Quem já fez a fortaleza também pode seguir para a Manopla."
 			]
 			icon: "minecraft:bone_block"
-			x: 5.40d
-			y: -1.15d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"7142142ED654154C"
-			]
-			tasks: [
-				{
-					id: "1B83D4C9A5B6C683"
-					type: "advancement"
-					advancement: "bosses_of_mass_destruction:adventure/night_lich_defeat"
-				}
-			]
+			id: "699709978664E97C"
 			rewards: [
+				{
+					id: "0A55A30452B6BBFB"
+					item: "minecraft:milk_bucket"
+					team_reward: false
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2186C6221FA27C42"
+					item: "minecraft:cooked_porkchop"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "6314809CFF77BF36"
 					type: "xp"
-					xp: 100
-				}
-				{
-					id: "0A55A30452B6BBFB"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "2186C6221FA27C42"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 12
-					team_reward: false
+					xp: 60
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				advancement: "bosses_of_mass_destruction:adventure/night_lich_defeat"
+				criterion: ""
+				id: "1B83D4C9A5B6C683"
+				type: "advancement"
+			}]
+			title: "Night Lich"
+			x: 5.4d
+			y: -1.15d
 		}
 		{
-			id: "4F6C017428829C8D"
-			title: "Void Blossom"
+			dependencies: ["699709978664E97C"]
 			description: [
 				"Explore as profundezas do Overworld e siga as pistas da Void Lily para encontrar a arena; derrote Void Blossom."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
 				"Marque o caminho de volta na caverna e não use todos os consumíveis na busca. Guarde distância suficiente para enxergar o centro da arena."
+				"Guarde a cura reforçada para a próxima arena e confira o espinho do vazio entre os espólios."
 			]
 			icon: "bosses_of_mass_destruction:void_lily"
-			x: 0.00d
-			y: -1.15d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"699709978664E97C"
-			]
-			tasks: [
-				{
-					id: "68A775B59AFD7F89"
-					type: "advancement"
-					advancement: "bosses_of_mass_destruction:adventure/void_blossom_defeat"
-				}
-			]
+			id: "4F6C017428829C8D"
 			rewards: [
+				{
+					id: "7B0758A9A7362884"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strong_healing"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "3EE553D15DD69EC4"
 					type: "xp"
-					xp: 100
-				}
-				{
-					id: "7B0758A9A7362884"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 7
-					team_reward: false
+					xp: 60
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				advancement: "bosses_of_mass_destruction:adventure/void_blossom_defeat"
+				criterion: ""
+				id: "68A775B59AFD7F89"
+				type: "advancement"
+			}]
+			title: "Void Blossom"
+			x: 0.0d
+			y: -1.15d
 		}
 		{
-			id: "641ED9B3281046BC"
-			title: "Anima antiga"
+			dependencies: ["699709978664E97C"]
 			description: [
 				"Obtenha Ancient Anima, recompensa de exploração e do Night Lich. Consulte o JEI para equipamentos e dispositivos."
 				"Objetivo de inventário • Ancient Anima. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+				"Consulte os usos da Anima Antiga no JEI e use a membrana em manutenção de élitro ou poção de queda lenta, se já tiver a infraestrutura."
 			]
 			icon: "bosses_of_mass_destruction:ancient_anima"
-			x: 10.80d
-			y: -1.15d
+			id: "641ED9B3281046BC"
 			optional: true
-			dependencies: [
-				"699709978664E97C"
-			]
-			tasks: [
-				{
-					id: "0B0160FEE7B6193E"
-					type: "item"
-					item: "bosses_of_mass_destruction:ancient_anima"
-					count: 1L
-					consume_items: false
-				}
-			]
 			rewards: [
+				{
+					id: "73178CDCB680B36C"
+					item: "minecraft:phantom_membrane"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "0E80FEB0EA7B77E8"
 					type: "xp"
-					xp: 40
-				}
-				{
-					id: "73178CDCB680B36C"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 3
-					team_reward: false
+					xp: 24
 				}
 			]
+			tasks: [{
+				consume_items: false
+				id: "0B0160FEE7B6193E"
+				item: "bosses_of_mass_destruction:ancient_anima"
+				type: "item"
+			}]
+			title: "Anima antiga"
+			x: 10.8d
+			y: -1.15d
 		}
 		{
-			id: "7EA597A5EDA68F0E"
-			title: "Espinho do vazio"
+			dependencies: ["4F6C017428829C8D"]
 			description: [
 				"Obtenha Void Thorn, recurso do Void Blossom usado em criações do mod."
 				"Objetivo de inventário • Void Thorn. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+				"Use a farinha de osso no canteiro da base enquanto prepara a próxima expedição dos titãs."
 			]
 			icon: "bosses_of_mass_destruction:void_thorn"
-			x: 5.40d
-			y: 1.15d
+			id: "7EA597A5EDA68F0E"
 			optional: true
-			dependencies: [
-				"4F6C017428829C8D"
-			]
-			tasks: [
-				{
-					id: "3734BBB69F071F42"
-					type: "item"
-					item: "bosses_of_mass_destruction:void_thorn"
-					count: 1L
-					consume_items: false
-				}
-			]
 			rewards: [
+				{
+					count: 4
+					id: "07375BBDCA505ED1"
+					item: "minecraft:bone_meal"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "6C407797DA4C252F"
 					type: "xp"
-					xp: 40
-				}
-				{
-					id: "07375BBDCA505ED1"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 16
-					team_reward: false
+					xp: 24
 				}
 			]
+			tasks: [{
+				consume_items: false
+				id: "3734BBB69F071F42"
+				item: "bosses_of_mass_destruction:void_thorn"
+				type: "item"
+			}]
+			title: "Espinho do vazio"
+			x: 5.4d
+			y: 1.15d
 		}
 		{
-			id: "5E0AAC4C64523A1E"
-			title: "O olho flamejante"
+			dependencies: ["3C809896067FA19B"]
 			description: [
 				"Obtenha Blazing Eye após o Gauntlet. Consulte os usos no JEI."
 				"Objetivo de inventário • Blazing Eye. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+				"Use o creme para produzir resistência ao fogo para a próxima arena do Nether. Guarde o olho para as receitas indicadas no JEI."
 			]
 			icon: "bosses_of_mass_destruction:blazing_eye"
-			x: 0.00d
-			y: 1.15d
+			id: "5E0AAC4C64523A1E"
 			optional: true
-			dependencies: [
-				"3C809896067FA19B"
-			]
-			tasks: [
-				{
-					id: "70753C6773233918"
-					type: "item"
-					item: "bosses_of_mass_destruction:blazing_eye"
-					count: 1L
-					consume_items: false
-				}
-			]
 			rewards: [
+				{
+					id: "532D82C07D295235"
+					item: "minecraft:magma_cream"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "0F5009651779A34D"
 					type: "xp"
-					xp: 40
-				}
-				{
-					id: "532D82C07D295235"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
+					xp: 24
 				}
 			]
+			tasks: [{
+				consume_items: false
+				id: "70753C6773233918"
+				item: "bosses_of_mass_destruction:blazing_eye"
+				type: "item"
+			}]
+			title: "O olho flamejante"
+			x: 0.0d
+			y: 1.15d
 		}
 		{
-			id: "3E95C5721FFF4F1D"
-			title: "Obsidilith"
+			dependencies: ["620A2A00F78C219D"]
 			description: [
 				"Depois de derrotar o dragão, procure a arena do Obsidilith nas ilhas externas do End."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+				"Reserve as pérolas para reposicionar nas ilhas e a queda lenta para o retorno da arena."
 			]
 			icon: "bosses_of_mass_destruction:obsidilith_rune"
-			x: 0.00d
-			y: 3.45d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"620A2A00F78C219D"
-			]
-			tasks: [
-				{
-					id: "67F1F248BE27E246"
-					type: "advancement"
-					advancement: "bosses_of_mass_destruction:end/obsidilith_defeat"
-				}
-			]
+			id: "3E95C5721FFF4F1D"
 			rewards: [
 				{
-					id: "308B74162BBB7A14"
-					type: "xp"
-					xp: 140
+					count: 2
+					id: "3CAC796D87EA3D83"
+					item: "minecraft:ender_pearl"
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "3CAC796D87EA3D83"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 7
+					id: "308B74162BBB7A14"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:slow_falling"
+						}
+					}
 					team_reward: false
+					type: "item"
 				}
 			]
-		}
-		{
-			id: "536B30A2F45FDC21"
-			title: "Os quatro titãs abatidos"
-			description: [
-				"Night Lich, Void Blossom, Nether Gauntlet e Obsidilith foram derrotados. Confirme o marco final de Bosses of Mass Destruction."
-				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
-				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
-			]
-			icon: "bosses_of_mass_destruction:obsidian_heart"
-			x: 10.80d
-			y: 1.15d
 			shape: "gear"
 			size: 1.4d
+			tasks: [{
+				advancement: "bosses_of_mass_destruction:end/obsidilith_defeat"
+				criterion: ""
+				id: "67F1F248BE27E246"
+				type: "advancement"
+			}]
+			title: "Obsidilith"
+			x: 0.0d
+			y: 3.45d
+		}
+		{
 			dependencies: [
 				"699709978664E97C"
 				"4F6C017428829C8D"
 				"3C809896067FA19B"
 				"3E95C5721FFF4F1D"
 			]
+			description: [
+				"Night Lich, Void Blossom, Nether Gauntlet e Obsidilith foram derrotados. Confirme o marco final de Bosses of Mass Destruction."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+				"Reponha níveis e saturação antes de voltar aos Colossos. Os quatro abates são um dos requisitos de A guilda dos campeões."
+			]
+			icon: "bosses_of_mass_destruction:obsidian_heart"
+			id: "536B30A2F45FDC21"
+			rewards: [
+				{
+					count: 4
+					id: "74F306861FD09671"
+					item: "minecraft:experience_bottle"
+					team_reward: false
+					type: "item"
+				}
+				{
+					count: 4
+					id: "00695656CD6B4FDE"
+					item: "minecraft:golden_carrot"
+					team_reward: false
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				id: "367D1AF99294F64F"
+				type: "checkmark"
+			}]
+			title: "Os quatro titãs abatidos"
+			x: 10.8d
+			y: 1.15d
+		}
+		{
+			id: "1961F95FA4590474"
+			title: "Uma arena à prova de recuos"
+			icon: "minecraft:ladder"
+			description: [
+				"Passe o plano de retirada antes de enfrentar a Manopla ou a Void Blossom. Guarde a queda lenta para a rota aérea."
+			]
+			x: 20
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"699709978664E97C"
+			]
 			tasks: [
 				{
-					id: "367D1AF99294F64F"
-					type: "checkmark"
+					id: "7CE35C81863450FF"
+					type: "item"
+					item: "minecraft:ladder"
+					count: 16
+					consume_items: false
+				}
+				{
+					id: "6076818E4D42B2B7"
+					type: "item"
+					item: "minecraft:milk_bucket"
+					count: 1
+					consume_items: false
+				}
+				{
+					id: "421404825C166BF5"
+					type: "item"
+					item: "minecraft:twisting_vines"
+					count: 8
+					consume_items: false
 				}
 			]
 			rewards: [
 				{
-					id: "00695656CD6B4FDE"
-					type: "xp"
-					xp: 130
+					id: "19912261D154FFF0"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:slow_falling"
+						}
+					}
+					count: 1
+					team_reward: false
 				}
 				{
-					id: "74F306861FD09671"
+					id: "5F1F6432F950F4F0"
 					type: "item"
-					item: "minecraft:emerald"
+					item: "minecraft:spectral_arrow"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "2B1039827532C3A7"
+			title: "Os titãs em sequência"
+			icon: "minecraft:compass"
+			description: [
+				"Concluam dois novos combates com as tarefas abertas. Use a segunda rodada para testar outra composição de classes. Os prêmios marcados como recompensa de equipe são compartilhados."
+			]
+			x: 20
+			y: -1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"536B30A2F45FDC21"
+			]
+			tasks: [
+				{
+					id: "3C4EEBF55064E21F"
+					type: "kill"
+					entity: "bosses_of_mass_destruction:lich"
+					value: 1
+				}
+				{
+					id: "649EA6C36CBCF740"
+					type: "kill"
+					entity: "bosses_of_mass_destruction:void_blossom"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "00B808DAB172D130"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 1
+					team_reward: true
+				}
+				{
+					id: "11D4938BFD6D960A"
+					type: "item"
+					item: "minecraft:experience_bottle"
 					count: 3
 					team_reward: false
 				}
 			]
 		}
 	]
-	hide_quest_details_until_startable: true
-	progression_mode: "linear"
+	title: "Bosses of Mass Destruction"
 }

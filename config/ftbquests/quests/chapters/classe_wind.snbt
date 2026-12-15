@@ -1,812 +1,1042 @@
 {
-	id: "74912F9F65BD2879"
-	group: "7CF3FC8480127E2A"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
 	filename: "classe_wind"
-	title: "Mago do vento"
-	tags: [
-		"jornada_wind"
-	]
-	icon: {
-		id: "spell_engine:spell_book"
-		tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/wind\"}}"
-	}
+	group: "7CF3FC8480127E2A"
+	id: "74912F9F65BD2879"
 	order_index: 14
+	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "7FD333C3132D6F03"
-			title: "Primeiro ponto"
 			description: [
 				"Mobilidade e pressão de longe. Procure saídas em terreno aberto enquanto manipula a distância do combate."
 				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
 				"Rota de armas • Feather Wand → Wind Wand → Wind Staff → Netherite Wind Staff."
 				"Guarde o livro de Mago do vento nos Curios. O primeiro feitiço do livro é wind aeroblast."
+				"Equipe o livro nos Curios e use os insumos na primeira arma ou na bolsa. Siga primeiro por Arma inicial."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/wind\"}}"
-			}
-			x: 0d
-			y: 0d
-			tasks: [
-				{
-					id: "31BDF071CA4A276A"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "wind"
-					nodes: 1
-				}
-			]
-			rewards: [
-				{
-					id: "7FEC63FC9E57F6EE"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 8
-					team_reward: false
-				}
-			]
+			id: "7FD333C3132D6F03"
+			rewards: [{
+				count: 2
+				id: "7FEC63FC9E57F6EE"
+				item: "minecraft:feather"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "wind"
+				id: "31BDF071CA4A276A"
+				nodes: 1
+				title: "Invista no quadrado inicial"
+				type: "jornada:classe"
+			}]
+			title: "Primeiro ponto"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "5CFBC5D21AD1F3F7"
-			title: "Arma intermediária · Wind Wand"
+			dependencies: ["70DED82A33D03D42"]
 			description: [
 				"Na receita, separe Phantom membrane, Gold ingot. Veja as quantidades exatas no JEI."
 				"Mobilidade e pressão de longe. Procure saídas em terreno aberto enquanto manipula a distância do combate."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Wind Staff. O JEI mostra os outros ingredientes e as opções da receita."
 			]
-			icon: "elemental_wizards_rpg:wand_wind"
-			x: 8d
-			y: -4d
-			tasks: [
-				{
-					id: "74D6969DD17135A1"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "wind"
-					nodes: 1
+			icon: {
+				Count: 1
+				id: "elemental_wizards_rpg:wand_wind"
+				tag: {
+					Damage: 0
 				}
-				{
-					id: "48F71F0924CB0B66"
-					type: "item"
-					item: "elemental_wizards_rpg:wand_wind"
-					count: 1L
-					consume_items: false
-				}
-			]
+			}
+			id: "5CFBC5D21AD1F3F7"
 			rewards: [
+				{
+					id: "163BA48F19534F54"
+					item: "minecraft:phantom_membrane"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "02E5D3C7FA80BDB3"
 					type: "xp"
-					xp: 25
-				}
-				{
-					id: "163BA48F19534F54"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-				{
-					id: "73ADEF9186CD78CB"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
+					xp: 15
 				}
 			]
-			dependencies: [
-				"70DED82A33D03D42"
+			tasks: [
+				{
+					class_key: "wind"
+					id: "74D6969DD17135A1"
+					nodes: 1
+					title: "Invista no quadrado inicial"
+					type: "jornada:classe"
+				}
+				{
+					consume_items: false
+					id: "48F71F0924CB0B66"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wand_wind"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
 			]
+			title: "Arma intermediária · Wind Wand"
+			x: 8.0d
+			y: -4.0d
 		}
 		{
-			id: "282D50C232DEAF8A"
-			title: "Aplique sua especialização"
+			dependencies: ["1E6565B01EE6F170"]
 			description: [
 				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
 				"Teste Aeroblast primeiro num corredor largo. Depois experimente a rajada de outra altura, observando o alcance."
 				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+				"Teste a nova habilidade com a poção à mão e acumule oito nós para Domínio do ramo."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/wind\"}}"
-			}
-			x: 12d
-			y: 4d
-			tasks: [
-				{
-					id: "7F2320DB7485AF8A"
-					type: "jornada:classe"
-					title: "Invista em 4 nós deste ramo"
-					class_key: "wind"
-					nodes: 4
+			id: "282D50C232DEAF8A"
+			rewards: [{
+				id: "62ACF1C12E567747"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:slow_falling"
+					}
 				}
-			]
-			rewards: [
-				{
-					id: "62ACF1C12E567747"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-				{
-					id: "6FA1014C1F2D8B06"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"1E6565B01EE6F170"
-			]
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "wind"
+				id: "7F2320DB7485AF8A"
+				nodes: 4
+				title: "Invista em 4 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Aplique sua especialização"
+			x: 12.0d
+			y: 4.0d
 		}
 		{
-			id: "7C103114F5E1B19A"
-			title: "Domínio do ramo"
+			dependencies: ["282D50C232DEAF8A"]
 			description: [
 				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
 				"Mobilidade e pressão de longe. Procure saídas em terreno aberto enquanto manipula a distância do combate."
 				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+				"Reserve as runas para o primeiro teste em arena. Complete as linhas de arma e traje para fechar Pronto para a expedição."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/wind\"}}"
-			}
-			x: 16d
-			y: 4d
-			tasks: [
-				{
-					id: "70A1532DE63E855C"
-					type: "jornada:classe"
-					title: "Invista em 8 nós deste ramo"
-					class_key: "wind"
-					nodes: 8
-				}
-			]
-			rewards: [
-				{
-					id: "7E451F2838107DAF"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "7F04DB82C383A36D"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 6
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"282D50C232DEAF8A"
-			]
+			id: "7C103114F5E1B19A"
+			rewards: [{
+				count: 6
+				id: "7E451F2838107DAF"
+				item: "more_rpg_classes:storm_stone"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "wind"
+				id: "70A1532DE63E855C"
+				nodes: 8
+				title: "Invista em 8 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Domínio do ramo"
+			x: 16.0d
+			y: 4.0d
 		}
 		{
-			id: "70DED82A33D03D42"
-			title: "Arma inicial · Feather Wand"
-			icon: "elemental_wizards_rpg:wand_feather"
-			x: 4d
-			y: -4d
+			dependencies: ["7FD333C3132D6F03"]
 			description: [
 				"Na receita, separe Feather, Stick. Veja as quantidades exatas no JEI."
 				"Mobilidade e pressão de longe. Procure saídas em terreno aberto enquanto manipula a distância do combate."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Wind Wand. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "elemental_wizards_rpg:wand_feather"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "70DED82A33D03D42"
+			rewards: [{
+				id: "766EB0D5BBF2179A"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "74F1D65523DEBFBF"
-					type: "jornada:classe"
 					class_key: "wind"
+					id: "74F1D65523DEBFBF"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7A3DC5F6E8776CDE"
-					type: "item"
-					item: "elemental_wizards_rpg:wand_feather"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "766EB0D5BBF2179A"
+					id: "7A3DC5F6E8776CDE"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wand_feather"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"7FD333C3132D6F03"
-			]
+			title: "Arma inicial · Feather Wand"
+			x: 4.0d
+			y: -4.0d
 		}
 		{
-			id: "01B795E5E4C451B6"
-			title: "Arma intermediária · Wind Staff"
-			icon: "elemental_wizards_rpg:staff_wind"
-			x: 12d
-			y: -4d
+			dependencies: ["5CFBC5D21AD1F3F7"]
 			description: [
 				"Na receita, separe Phantom membrane, Gold ingot, Feather. Veja as quantidades exatas no JEI."
 				"Mobilidade e pressão de longe. Procure saídas em terreno aberto enquanto manipula a distância do combate."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Reserve o ouro para a liga de netherita. Guarde a arma-base e reúna os detritos e o molde para Netherite Wind Staff."
 			]
+			icon: {
+				Count: 1
+				id: "elemental_wizards_rpg:staff_wind"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "01B795E5E4C451B6"
+			rewards: [{
+				count: 2
+				id: "2925524A126D9DE2"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7461E8237B269FA1"
-					type: "jornada:classe"
 					class_key: "wind"
+					id: "7461E8237B269FA1"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "73A28DC2F23C4725"
-					type: "item"
-					item: "elemental_wizards_rpg:staff_wind"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "2925524A126D9DE2"
+					id: "73A28DC2F23C4725"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:staff_wind"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"5CFBC5D21AD1F3F7"
-			]
+			title: "Arma intermediária · Wind Staff"
+			x: 12.0d
+			y: -4.0d
 		}
 		{
-			id: "4FDE73D60749C01F"
-			title: "Arma final · Netherite Wind Staff"
-			icon: "elemental_wizards_rpg:staff_netherite_wind"
-			x: 16d
-			y: -4d
+			dependencies: ["01B795E5E4C451B6"]
 			description: [
 				"Na bancada de ferraria, use Wind Staff, Netherite upgrade smithing template, Netherite ingot."
 				"Mobilidade e pressão de longe. Procure saídas em terreno aberto enquanto manipula a distância do combate."
 				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+				"Separe uma reserva da runa do seu ramo para testar a arma final. Confira se o livro equipado corresponde à arma."
 			]
+			icon: {
+				Count: 1
+				id: "elemental_wizards_rpg:staff_netherite_wind"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4FDE73D60749C01F"
+			rewards: [{
+				count: 5
+				id: "5ED478426A5518F6"
+				item: "more_rpg_classes:storm_stone"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "078A41C9C587C61E"
-					type: "jornada:classe"
 					class_key: "wind"
+					id: "078A41C9C587C61E"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "72BF93824E3C8B3A"
-					type: "item"
-					item: "elemental_wizards_rpg:staff_netherite_wind"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "5ED478426A5518F6"
+					id: "72BF93824E3C8B3A"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:staff_netherite_wind"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"01B795E5E4C451B6"
-			]
+			title: "Arma final · Netherite Wind Staff"
+			x: 16.0d
+			y: -4.0d
 		}
 		{
-			id: "71B4666618BDA726"
-			title: "Traje inicial · Elemental Apprentice Robe Top"
-			icon: "elemental_wizards_rpg:elemental_chest"
-			x: 4d
-			y: 0d
+			dependencies: ["7FD333C3132D6F03"]
 			description: [
 				"Na receita, separe Elemental Essence. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Elemental Apprentice Hat · Elemental Apprentice Robe Top · Elemental Apprentice Robe Bottom · Elemental Apprentice Boots."
+				"Separe o material do prêmio para começar uma peça de Wind Robe Top. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "elemental_wizards_rpg:elemental_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "71B4666618BDA726"
+			rewards: [{
+				id: "15ADEFF91D3D3779"
+				item: "minecraft:white_wool"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "26F94C1613C3095D"
-					type: "jornada:classe"
 					class_key: "wind"
+					id: "26F94C1613C3095D"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "731A76219CF5E5D8"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:elemental_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:elemental_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "0840BB8848F1C9DC"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:elemental_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:elemental_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "75B2752CC3D7EE83"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:elemental_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:elemental_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "254F62AE8F2FACD6"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:elemental_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:elemental_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "15ADEFF91D3D3779"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7FD333C3132D6F03"
-			]
+			title: "Traje inicial · Elemental Apprentice Robe Top"
+			x: 4.0d
+			y: 0.0d
 		}
 		{
-			id: "5774D387EEA9297D"
-			title: "Traje de progressão · Wind Robe Top"
-			icon: "elemental_wizards_rpg:wind_chest"
-			x: 8d
-			y: 0d
+			dependencies: ["71B4666618BDA726"]
 			description: [
 				"Na receita, separe Gold ingot, Feather. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Wind Hat · Wind Robe Top · Wind Robe Bottom · Wind Boots."
+				"Use o material para copiar seu molde e guarde todas as peças-base para Netherite Wind Robe Top."
 			]
+			icon: {
+				Count: 1
+				id: "elemental_wizards_rpg:wind_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5774D387EEA9297D"
+			rewards: [{
+				count: 4
+				id: "56E543ACF3632D10"
+				item: "minecraft:netherrack"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "5C12D85AF42987DA"
-					type: "jornada:classe"
 					class_key: "wind"
+					id: "5C12D85AF42987DA"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "763F3FA286089062"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wind_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:wind_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "718C8DFD026E20C3"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wind_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:wind_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "6932A7B998837989"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wind_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:wind_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "12719AFFC2616E63"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wind_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:wind_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "56E543ACF3632D10"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"71B4666618BDA726"
-			]
+			title: "Traje de progressão · Wind Robe Top"
+			x: 8.0d
+			y: 0.0d
 		}
 		{
-			id: "259A017BE526874A"
-			title: "Traje de progressão · Netherite Wind Robe Top"
-			icon: "elemental_wizards_rpg:netherite_wind_chest"
-			x: 12d
-			y: 0d
+			dependencies: ["5774D387EEA9297D"]
 			description: [
 				"Na bancada de ferraria, use Wind Robe Top, Netherite upgrade smithing template, Netherite ingot."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Netherite Wind Hat · Netherite Wind Robe Top · Netherite Wind Robe Bottom · Netherite Wind Boots."
+				"Prepare as peças que já tem antes de montar Hurricane Robe Top. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "elemental_wizards_rpg:netherite_wind_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "259A017BE526874A"
+			rewards: [{
+				count: 3
+				id: "76E5335031ABD590"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "6415696FBCA0F94C"
-					type: "jornada:classe"
 					class_key: "wind"
+					id: "6415696FBCA0F94C"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "78E406AB8DD357AA"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_wind_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:netherite_wind_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "1B1721FA00444F6E"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_wind_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:netherite_wind_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "72A23C5A74BEF03F"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_wind_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:netherite_wind_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "544A7DE5478FBEBC"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_wind_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:netherite_wind_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "76E5335031ABD590"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"5774D387EEA9297D"
-			]
+			title: "Traje de progressão · Netherite Wind Robe Top"
+			x: 12.0d
+			y: 0.0d
 		}
 		{
-			id: "3F5D99402F204670"
-			title: "Traje final · Hurricane Robe Top"
-			icon: "elemental_wizards_rpg:hurricane_robe_chest"
-			x: 16d
-			y: 0d
+			dependencies: ["259A017BE526874A"]
 			description: [
 				"Na bancada de ferraria, use Netherite Wind Robe Top, Modelo de Ferraria, Warden's Lost Crystal."
 				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
 				"Peças • Hurricane Hat · Hurricane Robe Top · Hurricane Robe Bottom · Hurricane Boots."
+				"Use a comida em um teste curto da proteção do conjunto. Combine a armadura com a arma final e oito nós para a última tarefa."
 			]
+			icon: {
+				Count: 1
+				id: "elemental_wizards_rpg:hurricane_robe_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3F5D99402F204670"
+			rewards: [{
+				count: 5
+				id: "74A6B823BED0F823"
+				item: "minecraft:baked_potato"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7CE4DD98BEEA89DB"
-					type: "jornada:classe"
 					class_key: "wind"
+					id: "7CE4DD98BEEA89DB"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "34C3C8E116DD306B"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:hurricane_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:hurricane_robe_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7DAE1DB1F7DEE746"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:hurricane_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:hurricane_robe_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "20B7ABC1D908CC05"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:hurricane_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:hurricane_robe_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "788928FD0A0FE5B7"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:hurricane_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "elemental_wizards_rpg:hurricane_robe_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "74A6B823BED0F823"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"259A017BE526874A"
-			]
+			title: "Traje final · Hurricane Robe Top"
+			x: 16.0d
+			y: 0.0d
 		}
 		{
-			id: "1388B22E9769F589"
-			title: "Prepare sua bolsa"
-			icon: "more_rpg_classes:storm_stone"
-			x: 4d
-			y: 4d
+			dependencies: ["7FD333C3132D6F03"]
 			description: [
 				"Separe os itens para esta especialização • Air Rune ×6 · Bolsa de Runas ×1."
 				"Use a bolsa para guardar reagentes. Confira a runa indicada em cada magia no livro."
 				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+				"Use o XP para recuperar parte dos níveis de vinculação. Coloque na bolsa as runas que você reuniu e prepare o primeiro combate."
 			]
+			icon: "more_rpg_classes:storm_stone"
+			id: "1388B22E9769F589"
+			rewards: [{
+				count: 2
+				id: "7BD8F4E5C431C3DB"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7A7DDAD389AAF33B"
-					type: "jornada:classe"
 					class_key: "wind"
+					id: "7A7DDAD389AAF33B"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "6F3D926477DCCE70"
-					type: "item"
-					item: "more_rpg_classes:storm_stone"
+					consume_items: false
 					count: 6L
-					consume_items: false
+					id: "6F3D926477DCCE70"
+					item: "more_rpg_classes:storm_stone"
+					type: "item"
 				}
 				{
+					consume_items: false
 					id: "22F58A1DF4EB96DA"
-					type: "item"
 					item: "runes:small_rune_pouch"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7BD8F4E5C431C3DB"
 					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"7FD333C3132D6F03"
-			]
+			title: "Prepare sua bolsa"
+			x: 4.0d
+			y: 4.0d
 		}
 		{
-			id: "1E6565B01EE6F170"
-			title: "Primeiro feitiço em campo"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/wind\"}}"
-			}
-			x: 8d
-			y: 4d
-			description: [
-				"Teste Aeroblast primeiro num corredor largo. Depois experimente a rajada de outra altura, observando o alcance."
-				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
-			]
-			tasks: [
-				{
-					id: "6A1CED63E550CA76"
-					type: "jornada:classe"
-					class_key: "wind"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "3E78104E5962D317"
-					type: "advancement"
-					advancement: "jornada:treino/wind"
-					title: "Lance o feitiço inicial"
-				}
-			]
-			rewards: [
-				{
-					id: "7008D903DF8EC73C"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"1388B22E9769F589"
 				"5CFBC5D21AD1F3F7"
 			]
+			description: [
+				"Teste Aeroblast primeiro num corredor largo. Depois experimente a rajada de outra altura, observando o alcance."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+				"Reponha a munição gasta no treino. Depois invista nos quadrados do ramo até Aplique sua especialização registrar quatro nós."
+			]
+			id: "1E6565B01EE6F170"
+			rewards: [{
+				count: 4
+				id: "7008D903DF8EC73C"
+				item: "more_rpg_classes:storm_stone"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "wind"
+					id: "6A1CED63E550CA76"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
+				}
+				{
+					advancement: "jornada:treino/wind"
+					criterion: ""
+					id: "3E78104E5962D317"
+					title: "Lance o feitiço inicial"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro feitiço em campo"
+			x: 8.0d
+			y: 4.0d
 		}
 		{
-			id: "724EA465CFA8F2B7"
-			title: "Arma secundária · Netherite Wind Wand"
-			icon: "elemental_wizards_rpg:wand_netherite_wind"
-			x: 12d
-			y: -8d
+			dependencies: ["5CFBC5D21AD1F3F7"]
 			description: [
 				"Na bancada de ferraria, use Wind Wand, Netherite upgrade smithing template, Netherite ingot."
 				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+				"Use três runas do ramo para comparar a arma secundária com a principal usando o mesmo livro."
 			]
+			icon: {
+				Count: 1
+				id: "elemental_wizards_rpg:wand_netherite_wind"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "724EA465CFA8F2B7"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "7A15F57124242DE7"
+				item: "more_rpg_classes:storm_stone"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7215A6474B457DB4"
-					type: "jornada:classe"
 					class_key: "wind"
+					id: "7215A6474B457DB4"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7835295B52B832B9"
-					type: "item"
-					item: "elemental_wizards_rpg:wand_netherite_wind"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7A15F57124242DE7"
+					id: "7835295B52B832B9"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wand_netherite_wind"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"5CFBC5D21AD1F3F7"
-			]
-			optional: true
+			title: "Arma secundária · Netherite Wind Wand"
+			x: 12.0d
+			y: -8.0d
 		}
 		{
-			id: "5D6DFE3D865523DB"
-			title: "Joias e acessórios"
-			icon: "additional_rpg_jewelry:cactea_ring"
-			x: 8d
-			y: 8d
+			dependencies: ["1388B22E9769F589"]
 			description: [
 				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
 				"Cactus Ring • Na receita, separe Cactus. Veja as quantidades exatas no JEI."
 				"Colar de tanzanita • Na receita, separe Tanzanita, Gold ingot, String. Veja as quantidades exatas no JEI."
+				"Equipe a joia no slot compatível dos Curios e compare os efeitos. A próxima etapa de variantes pede a arma final."
 			]
+			icon: "additional_rpg_jewelry:cactea_ring"
+			id: "5D6DFE3D865523DB"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "3D5BD0837205DD24"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "4B9C64FA6DD696FE"
-					type: "jornada:classe"
 					class_key: "wind"
+					id: "4B9C64FA6DD696FE"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "74DC6137C7A7D01B"
-					type: "item"
-					item: "additional_rpg_jewelry:cactea_ring"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "3D5BD0837205DD24"
+					id: "74DC6137C7A7D01B"
+					item: "additional_rpg_jewelry:cactea_ring"
 					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"1388B22E9769F589"
-			]
-			optional: true
+			title: "Joias e acessórios"
+			x: 8.0d
+			y: 8.0d
 		}
 		{
-			id: "024054FDDD5E823C"
-			title: "Tesouros e variantes"
-			icon: "minecraft:amethyst_shard"
-			x: 16d
-			y: 8d
-			description: [
-				"Zanite Aether Ring • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
-				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
-			]
-			tasks: [
-				{
-					id: "7ADEC69036D3DC03"
-					type: "jornada:classe"
-					class_key: "wind"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "7805DCD27A075B7F"
-					type: "checkmark"
-					title: "Escolha uma alternativa depois de consultar o JEI"
-				}
-			]
-			rewards: [
-				{
-					id: "7C4D36DF20BDDA06"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 2
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"5D6DFE3D865523DB"
 				"4FDE73D60749C01F"
 			]
-			optional: true
-		}
-		{
-			id: "1CD55648F41266BD"
-			title: "Pronto para a expedição"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/wind\"}}"
-			}
-			x: 20d
-			y: 4d
 			description: [
-				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
-				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Zanite Aether Ring • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+				"Reserve o lápis para testar novos encantamentos no equipamento que combina com a variante."
 			]
+			icon: "minecraft:amethyst_shard"
+			id: "024054FDDD5E823C"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "7C4D36DF20BDDA06"
+				item: "minecraft:lapis_lazuli"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "29B4DA84F783F8B6"
-					type: "jornada:classe"
 					class_key: "wind"
-					nodes: 8
-					title: "Desbloqueie 8 nós do ramo"
+					id: "7ADEC69036D3DC03"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "610EFE0086876208"
+					id: "7805DCD27A075B7F"
+					title: "Escolha uma alternativa depois de consultar o JEI"
 					type: "checkmark"
-					title: "Revise o equipamento e faça um teste de combate"
 				}
 			]
-			rewards: [
-				{
-					id: "615D6AFCE84035E2"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "027004ACB5DC1B76"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-			]
+			title: "Tesouros e variantes"
+			x: 16.0d
+			y: 8.0d
+		}
+		{
 			dependencies: [
 				"4FDE73D60749C01F"
 				"3F5D99402F204670"
 				"7C103114F5E1B19A"
 			]
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Leve a provisão para uma expedição ou arena ainda pendente e teste o conjunto completo com sua segunda configuração, se tiver uma."
+			]
+			id: "1CD55648F41266BD"
 			optional: true
+			rewards: [{
+				id: "615D6AFCE84035E2"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_swiftness"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "wind"
+					id: "29B4DA84F783F8B6"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+					type: "jornada:classe"
+				}
+				{
+					id: "610EFE0086876208"
+					title: "Revise o equipamento e faça um teste de combate"
+					type: "checkmark"
+				}
+			]
+			title: "Pronto para a expedição"
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			id: "4CC2A81F1A4D0E9A"
+			title: "Preparação · Passagem pelos ares"
+			icon: "minecraft:feather"
+			description: [
+				"Procure linha de visão para deslocamento e mantenha uma saída que os aliados possam alcançar a pé. Marque a volta antes de gastar os consumíveis da primeira saída."
+			]
+			x: 28
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"7FD333C3132D6F03"
+			]
+			tasks: [
+				{
+					id: "3D604B7F617788C8"
+					type: "jornada:classe"
+					class_key: "wind"
+					nodes: 1
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "521779CF3E9BDEC0"
+					type: "item"
+					item: "minecraft:feather"
+					count: 2
+					consume_items: false
+				}
+				{
+					id: "54890BD3D26AE7FC"
+					type: "item"
+					item: "minecraft:torch"
+					count: 6
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6CE1CF9C89EFC53C"
+					type: "item"
+					item: "minecraft:cooked_chicken"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "321AED6A440222FF"
+			title: "Patrulha · Passagem pelos ares"
+			icon: "elemental_wizards_rpg:wand_wind"
+			description: [
+				"Procure linha de visão para deslocamento e mantenha uma saída que os aliados possam alcançar a pé. A patrulha registra os abates da equipe. O resgate depende dos nós do seu próprio ramo."
+			]
+			x: 28
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"1E6565B01EE6F170"
+				"4CC2A81F1A4D0E9A"
+			]
+			tasks: [
+				{
+					id: "4D8471ACDA476FD0"
+					type: "jornada:classe"
+					class_key: "wind"
+					nodes: 4
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "1B057C5C99802A7D"
+					type: "item"
+					item: "elemental_wizards_rpg:wand_wind"
+					count: 1
+					consume_items: false
+				}
+				{
+					id: "071A7EC79E3D91CA"
+					type: "kill"
+					entity: "minecraft:phantom"
+					value: 6
+				}
+			]
+			rewards: [
+				{
+					id: "07BBEA3DA5037ADF"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:slow_falling"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "2222872E8BFF4F39"
+			title: "Expedição em grupo · Passagem pelos ares"
+			icon: "minecraft:golden_carrot"
+			description: [
+				"Procure linha de visão para deslocamento e mantenha uma saída que os aliados possam alcançar a pé. Prepare uma segunda expedição com outra formação de aliados. Use o prêmio para manter o arsenal, a cura ou a munição da sua função."
+			]
+			x: 28
+			y: 1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"321AED6A440222FF"
+				"7C103114F5E1B19A"
+				"0C7E8FF26FA322AB"
+			]
+			tasks: [
+				{
+					id: "33A0B7343B12CAC3"
+					type: "jornada:classe"
+					class_key: "wind"
+					nodes: 8
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "5386B89B9421964E"
+					type: "kill"
+					entity: "minecraft:phantom"
+					value: 10
+				}
+				{
+					id: "030EE0562D48C2CA"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "09019084DA0B3CF3"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "7D7DBBBF27A95E67"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:slow_falling"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
 		}
 	]
-	default_quest_shape: "square"
+	tags: ["jornada_wind"]
+	title: "Mago do vento"
 }

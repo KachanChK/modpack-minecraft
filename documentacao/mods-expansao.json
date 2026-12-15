@@ -1,0 +1,50 @@
+[
+  {
+    "nome": "Medieval Buildings",
+    "versao": "1.1.3",
+    "arquivo": "medieval_buildings-1.20.1-1.1.3-forge.jar",
+    "pagina": "https://modrinth.com/mod/medieval-buildings/version/lZ65XLzB",
+    "url": "https://cdn.modrinth.com/data/sc9lpPiU/versions/lZ65XLzB/medieval_buildings-1.20.1-1.1.3-forge.jar",
+    "sha512": "cc5d26063c3c3cc2392bb84af29c78679f606cf9e9d5068a3c1304aaf1f9067f1c576bc3b4a24f1f35924f7386c747766c1360003f9efbdd53cf68de10eed5ab"
+  },
+  {
+    "nome": "Medieval Buildings End Edition",
+    "versao": "1.0.1",
+    "arquivo": "forge-medievalend-1.0.1.jar",
+    "pagina": "https://modrinth.com/mod/medieval-buildings-end-edition/version/GtiP8x44",
+    "url": "https://cdn.modrinth.com/data/bq6nqeOx/versions/GtiP8x44/forge-medievalend-1.0.1.jar",
+    "sha512": "54a775af0b3b68b2d44227cddf06b062412e5bff6622507fd8cc600a234aca27afbfd17a5e5a94dee44a380a2f518a42cf67a850a27d2c09fddee940aa1b5b5e"
+  },
+  {
+    "nome": "Medieval Buildings Nether Edition",
+    "versao": "1.0.2",
+    "arquivo": "medieval_buildings_nether_edition-1.20.1-1.0.2-forge.jar",
+    "pagina": "https://modrinth.com/mod/medieval-buildings-nether-edition/version/ZucveU10",
+    "url": "https://cdn.modrinth.com/data/9zKI9xOD/versions/ZucveU10/medieval_buildings_nether_edition-1.20.1-1.0.2-forge.jar",
+    "sha512": "936600ae997102f5f1f2a207da6fb2aa393075066031cfaa1dd9373c26f0a10af263cc11e03aee1934dfbc6af75fcd30aeddc4f9f2aa6671b92fc01857ba14ad"
+  },
+  {
+    "nome": "YUNG’s API",
+    "versao": "4.0.6",
+    "arquivo": "YungsApi-1.20-Forge-4.0.6.jar",
+    "pagina": "https://modrinth.com/mod/yungs-api/version/PJOYAmAs",
+    "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar",
+    "sha512": "7d83d94a90e55a712f6508485c044ff202916e9b9b9166b75177cb8f2eb919543bbbe1547d11c41cfd4763820f934235f47c0b26dd9e89bc1030954afa9fb889"
+  },
+  {
+    "nome": "YUNG’s Better Dungeons",
+    "versao": "4.0.4",
+    "arquivo": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+    "pagina": "https://modrinth.com/mod/yungs-better-dungeons/version/kPiQ6v4q",
+    "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/kPiQ6v4q/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+    "sha512": "56bd11a7aca3bacb908381a668af8f5b574c5557c21370ace783d637c949802187110a4f5dc26afae4d9af74cdf64cee81d59fac3513a9bec3f921193fc938b8"
+  },
+  {
+    "nome": "YUNG’s Better Nether Fortresses",
+    "versao": "2.0.6",
+    "arquivo": "YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+    "pagina": "https://modrinth.com/mod/yungs-better-nether-fortresses/version/2nUEz0zq",
+    "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/2nUEz0zq/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+    "sha512": "bceefeaf84dffd7386a61118d6b1c6c2107e17e7a8f4340eff2c1f0234dba0e6d8f43903521d5a70334362ab6e4069788e5b29cf42d8ee9cd4f2a98feb64112b"
+  }
+]

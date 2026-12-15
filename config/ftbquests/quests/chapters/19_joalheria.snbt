@@ -1,250 +1,353 @@
 {
-	id: "5F792C219281BF8A"
-	group: "34642A07A0346BD1"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
 	filename: "19_joalheria"
-	title: "Joalheria, relíquias e Arsenal"
+	group: "34642A07A0346BD1"
 	icon: "jewelry:jewelers_kit"
-	order_index: 23
+	id: "5F792C219281BF8A"
+	order_index: 7
+	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "11B43CD57A3F8B63"
-			title: "Uma coleção de gemas"
-			icon: "jewelry:jewelers_kit"
-			x: 0d
-			y: 0d
+			dependencies: ["1D94C7CF16BEAD50"]
 			description: [
 				"Abra o kit de joalheiro e consulte os veios de gemas. Separe dois tipos de gema e compare os atributos dos anéis antes de escolher qual fabricar."
+				"Use as barras como parte das primeiras joias. Separe jade e topázio em vez de gastar todas as gemas em uma peça."
 			]
+			icon: "jewelry:jewelers_kit"
+			id: "11B43CD57A3F8B63"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "3F269397A97B90C3"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
+					consume_items: false
 					id: "77A658B35A1C9E10"
-					type: "item"
 					item: "jewelry:jewelers_kit"
-					count: 1L
-					consume_items: false
+					type: "item"
 				}
 				{
+					consume_items: false
 					id: "48D14B81C9BFFE57"
-					type: "item"
 					item: "jewelry:jade"
-					count: 1L
-					consume_items: false
+					type: "item"
 				}
 				{
+					consume_items: false
 					id: "70D30B4B014A39F2"
-					type: "item"
 					item: "jewelry:topaz"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "3F269397A97B90C3"
 					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"1D94C7CF16BEAD50"
-			]
-			optional: true
+			title: "Uma coleção de gemas"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "6E304836B8FF7629"
-			title: "Joias nos slots corretos"
-			icon: "jewelry:topaz_ring"
-			x: 5d
-			y: 0d
+			dependencies: ["11B43CD57A3F8B63"]
 			description: [
 				"Faça um anel e um colar e veja as categorias de bônus. Passe o mouse no Curios para distinguir os slots e teste trocar os acessórios com as duas armas que usa."
+				"Separe mais uma barra para as ligas seguintes e compare nos Curios o efeito de cada joia equipada."
 			]
+			icon: "jewelry:topaz_ring"
+			id: "6E304836B8FF7629"
+			optional: true
+			rewards: [{
+				id: "7334C6C8AA38F1A0"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
+					consume_items: false
 					id: "4354C68AF5661679"
-					type: "item"
 					item: "jewelry:topaz_ring"
-					count: 1L
-					consume_items: false
+					type: "item"
 				}
 				{
+					consume_items: false
 					id: "11E2DB16D14FA0E5"
-					type: "item"
 					item: "jewelry:jade_necklace"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7334C6C8AA38F1A0"
 					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"11B43CD57A3F8B63"
-			]
-			optional: true
+			title: "Joias nos slots corretos"
+			x: 5.0d
+			y: 0.0d
 		}
 		{
-			id: "7D48E79238A983BE"
-			title: "Outras ligas e afinidades"
-			icon: "additional_rpg_jewelry:aquamarine_ring"
-			x: 10d
-			y: 0d
+			dependencies: ["6E304836B8FF7629"]
 			description: [
 				"Teste as receitas de aquamarina e malaquita no kit de joalheria. Use o tooltip para decidir qual bônus combina com sua classe; o objetivo é montar duas opções de troca."
+				"Use os níveis na manutenção do arsenal e registre quais afinidades funcionaram melhor nos testes."
 			]
+			icon: "additional_rpg_jewelry:aquamarine_ring"
+			id: "7D48E79238A983BE"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "77BF2EFA732CB487"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
+					consume_items: false
 					id: "0582F76B7188DDA5"
-					type: "item"
 					item: "additional_rpg_jewelry:aquamarine_ring"
-					count: 1L
-					consume_items: false
+					type: "item"
 				}
 				{
+					consume_items: false
 					id: "78986647BE279E6A"
-					type: "item"
 					item: "additional_rpg_jewelry:malachite_ring"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "77BF2EFA732CB487"
 					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 3
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"6E304836B8FF7629"
-			]
-			optional: true
+			title: "Outras ligas e afinidades"
+			x: 10.0d
+			y: 0.0d
 		}
 		{
-			id: "71762CA0B50527E3"
-			title: "Pesquise um artefato"
-			icon: "relics:researching_table"
-			x: 5d
-			y: 5d
+			dependencies: ["11B43CD57A3F8B63"]
 			description: [
 				"Encontre um artefato em exploração e consulte a mesa de pesquisa de Relics. Teste o efeito com ele equipado e acompanhe as ações que dão experiência à relíquia."
+				"Use couro para reservar um compartimento só para relíquias e leve uma amostra de arma única apenas depois do Labirinto."
 			]
+			icon: "relics:researching_table"
+			id: "71762CA0B50527E3"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "74DEC087A46ECE26"
+				item: "minecraft:leather"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "77B6486D5F7C8E34"
-					type: "item"
-					item: "relics:researching_table"
-					count: 1L
 					consume_items: false
+					id: "77B6486D5F7C8E34"
+					item: "relics:researching_table"
+					type: "item"
 				}
 				{
 					id: "7A42C56FBC009EB4"
-					type: "checkmark"
 					title: "Equipe e teste uma relíquia"
+					type: "checkmark"
 				}
 			]
-			rewards: [
-				{
-					id: "74DEC087A46ECE26"
-					type: "item"
-					item: "minecraft:amethyst_shard"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"11B43CD57A3F8B63"
-			]
-			optional: true
+			title: "Pesquise um artefato"
+			x: 5.0d
+			y: 5.0d
 		}
 		{
-			id: "26AF2CF526FA86DC"
-			title: "Armas únicas em expedição"
-			icon: "arsenal:unique_longbow_1"
-			x: 10d
-			y: 5d
-			description: [
-				"Procure equipamentos do Arsenal nas tabelas de saque RPG de nível alto. Veja o efeito e o tipo da arma no JEI e compare com a sua rota fabricável."
-				"Aceita uma expedição concluída e uma comparação feita pela equipe, para que a missão funcione com qualquer arma encontrada."
-			]
-			tasks: [
-				{
-					id: "7DED6833887D91F9"
-					type: "advancement"
-					advancement: "lootr:1chest"
-					title: "Abra um baú da expedição"
-				}
-				{
-					id: "7077B7B48E0DB58F"
-					type: "checkmark"
-					title: "Compare uma arma única com a arma de referência"
-				}
-			]
-			rewards: [
-				{
-					id: "7218F9BFF47F83A5"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"71762CA0B50527E3"
 				"513E63E5558F0E81"
 			]
+			description: [
+				"Procure equipamentos do Arsenal nas tabelas de saque RPG de nível alto. Veja o efeito e o tipo da arma no JEI e compare com a sua rota fabricável."
+				"Aceita uma expedição concluída e uma comparação feita pela equipe, para que a missão funcione com qualquer arma encontrada."
+				"Leve cura para voltar a uma ruína com baús por jogador e procure variantes ainda faltantes."
+			]
+			icon: {
+				Count: 1
+				id: "arsenal:unique_longbow_1"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "26AF2CF526FA86DC"
 			optional: true
+			rewards: [{
+				id: "7218F9BFF47F83A5"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:strong_healing"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					advancement: "lootr:1chest"
+					criterion: ""
+					id: "7DED6833887D91F9"
+					title: "Abra um baú da expedição"
+					type: "advancement"
+				}
+				{
+					id: "7077B7B48E0DB58F"
+					title: "Compare uma arma única com a arma de referência"
+					type: "checkmark"
+				}
+			]
+			title: "Armas únicas em expedição"
+			x: 10.0d
+			y: 5.0d
 		}
 		{
-			id: "71BD661BC849F811"
-			title: "Como usar o molde épico"
-			icon: "armory_rpgs:epic_armor_upgrade"
-			x: 15d
-			y: 0d
+			dependencies: [
+				"6E304836B8FF7629"
+				"513E63E5558F0E81"
+			]
 			description: [
 				"Ache um molde de Armory. Confira a duplicação no JEI e guarde o original enquanto separa o cristal adequado à armadura da classe."
 				"Rings of Ascension e relíquias fornecem acessórios de exploração; a árvore de classe continua usando o próprio equipamento e pontos."
+				"Use os níveis para preparar a peça-base na bigorna. O molde e o catalisador do conjunto continuam necessários na ferraria."
+			]
+			icon: "armory_rpgs:epic_armor_upgrade"
+			id: "71BD661BC849F811"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "1683CF3CE4DED5F2"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "77C33E127D1F4432"
+					item: "armory_rpgs:epic_armor_upgrade"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "762B7F7433009572"
+					item: "minecraft:smithing_table"
+					type: "item"
+				}
+			]
+			title: "Como usar o molde épico"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			id: "53948F85AC5FFE16"
+			title: "Uma joia para cada papel"
+			icon: "jewelry:jewelers_kit"
+			description: [
+				"Separe espaço no inventário para acessórios de suporte, alcance e proteção. Teste o slot no Curios antes de sair. Os prêmios marcados como recompensa de equipe são compartilhados."
+			]
+			x: 24
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"6E304836B8FF7629"
+				"7D48E79238A983BE"
 			]
 			tasks: [
 				{
-					id: "77C33E127D1F4432"
+					id: "2BF7E19E469C4039"
 					type: "item"
-					item: "armory_rpgs:epic_armor_upgrade"
-					count: 1L
+					item: "jewelry:jewelers_kit"
+					count: 1
 					consume_items: false
 				}
 				{
-					id: "762B7F7433009572"
+					id: "208B08597BCD76D5"
 					type: "item"
-					item: "minecraft:smithing_table"
-					count: 1L
+					item: "minecraft:gold_ingot"
+					count: 8
+					consume_items: false
+				}
+				{
+					id: "262B8F4A0081BC93"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 6
 					consume_items: false
 				}
 			]
 			rewards: [
 				{
-					id: "1683CF3CE4DED5F2"
+					id: "4FEBD292CDFE70F1"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+					team_reward: true
+				}
+				{
+					id: "30271FF45C3C3BC2"
 					type: "item"
 					item: "minecraft:experience_bottle"
 					count: 3
 					team_reward: false
 				}
 			]
-			dependencies: [
-				"6E304836B8FF7629"
-				"513E63E5558F0E81"
+		}
+		{
+			id: "1878A25C3EBF535C"
+			title: "Arsenal da segunda expedição"
+			icon: "minecraft:obsidian"
+			description: [
+				"Reserve a peça-base, o catalisador e o molde separadamente. O prêmio ajuda na manutenção e na próxima liga, e a versão final continua exigindo seus componentes de origem. Os prêmios marcados como recompensa de equipe são compartilhados."
 			]
+			x: 24
+			y: -1.7
 			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"71BD661BC849F811"
+				"26AF2CF526FA86DC"
+			]
+			tasks: [
+				{
+					id: "0C148282A78A36F5"
+					type: "item"
+					item: "minecraft:obsidian"
+					count: 8
+					consume_items: false
+				}
+				{
+					id: "51108AAC99DA336D"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 12
+					consume_items: false
+				}
+				{
+					id: "5C023AD3F18F182A"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 1
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1CB93A0F344E818F"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 1
+					team_reward: true
+				}
+				{
+					id: "47EEFFF28841A943"
+					type: "item"
+					item: "minecraft:netherite_scrap"
+					count: 1
+					team_reward: true
+				}
+			]
 		}
 	]
+	title: "Joalheria, relíquias e Arsenal"
 }

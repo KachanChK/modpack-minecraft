@@ -1,141 +1,289 @@
 {
-	id: "1D5223AFBBD975C4"
-	group: "21860DA5E29697B5"
-	filename: "16_final"
-	title: "O fim da campanha"
-	icon: "minecraft:nether_star"
-	order_index: 15
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
+	filename: "16_final"
+	group: "21860DA5E29697B5"
+	hide_quest_details_until_startable: false
+	icon: "minecraft:nether_star"
+	id: "1D5223AFBBD975C4"
+	order_index: 1
+	progression_mode: "linear"
 	quest_links: [ ]
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "7D4BF9B3BA88879D"
-			title: "A guilda dos campeões"
-			description: [
-				"Derrote os colossos do Cataclysm, os quatro titãs de Bosses of Mass Destruction e o dragão do End. Conclua também o Templo da Dualidade."
-				"As conquistas de Twilight Forest, Mowzie, Alex’s Caves e Saint’s Dragons continuam disponíveis como desafios da equipe."
-				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
-				"Saint’s Dragons fica entre as expedições principais e se desenvolve numa linha paralela, com domesticação e forja próprias."
-			]
-			icon: "minecraft:nether_star"
-			x: 0.00d
-			y: -1.15d
-			shape: "gear"
-			size: 1.4d
 			dependencies: [
 				"455B5770E8B1BFE4"
 				"620A2A00F78C219D"
 				"536B30A2F45FDC21"
 				"2A9F44C6E4557423"
 			]
-			tasks: [
-				{
-					id: "3B878F8A307589BE"
-					type: "checkmark"
-				}
+			description: [
+				"Derrote os colossos do Cataclysm, os quatro titãs de Bosses of Mass Destruction e o dragão do End. Conclua também o Templo da Dualidade."
+				"As conquistas de Twilight Forest, Mowzie, Alex’s Caves e Saint’s Dragons continuam disponíveis como desafios da equipe."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Saint’s Dragons fica entre as expedições principais e se desenvolve numa linha paralela, com domesticação e forja próprias."
+				"Prepare a próxima saída para Prova do escultor ou termine Lendas e colecionadores se a prova já estiver concluída."
 			]
+			icon: "minecraft:nether_star"
+			id: "7D4BF9B3BA88879D"
 			rewards: [
 				{
-					id: "3D3F1BB7A00BB6F2"
-					type: "xp"
-					xp: 500
-				}
-				{
-					id: "78A94C6E50FD1E5B"
-					type: "item"
-					item: "minecraft:dragon_breath"
-					count: 8
-				}
-				{
+					count: 6
 					id: "41BED25A0982EBC9"
-					type: "item"
 					item: "minecraft:experience_bottle"
-					count: 16
 					team_reward: false
+					type: "item"
+				}
+				{
+					count: 5
+					id: "78A94C6E50FD1E5B"
+					item: "minecraft:golden_carrot"
+					team_reward: false
+					type: "item"
 				}
 			]
-		}
-		{
-			id: "5E5B8CCF4C57BB3F"
-			title: "O mestre fabricante"
-			description: [
-				"Conclua as rotas de fundição, cultivo e armazenamento digital. Um especialista pode completar os objetivos para sua equipe; não é necessário que cada aventureiro faça tudo."
-				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
-				"Use a lista de pré-requisitos no livro para localizar o próximo objetivo aberto. Cada encerramento registra os feitos da equipe."
-			]
-			icon: "minecraft:anvil"
-			x: 0.00d
-			y: 1.15d
 			shape: "gear"
 			size: 1.4d
-			optional: true
+			tasks: [{
+				id: "3B878F8A307589BE"
+				type: "checkmark"
+			}]
+			title: "A guilda dos campeões"
+			x: 0.0d
+			y: -1.15d
+		}
+		{
 			dependencies: [
 				"4A80B3C6C38DAD87"
 				"54AC69F1A36D42E4"
 				"0DFA1B5A955F62DD"
 			]
+			description: [
+				"Conclua as rotas de fundição, cultivo e armazenamento digital. Um especialista pode completar os objetivos para sua equipe; não é necessário que cada aventureiro faça tudo."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Use a lista de pré-requisitos no livro para localizar o próximo objetivo aberto. Cada encerramento registra os feitos da equipe."
+				"Leve a produção da fazenda e da forja à rede ME. Use os componentes para ampliar a conexão com a oficina."
+			]
+			icon: "minecraft:anvil"
+			id: "5E5B8CCF4C57BB3F"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "7135AB1F0893CF98"
+					item: "minecraft:redstone"
+					team_reward: false
+					type: "item"
+				}
+				{
+					count: 3
+					id: "520EF88D7389199F"
+					item: "minecraft:iron_ingot"
+					team_reward: false
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				id: "007A96C5F5096C85"
+				type: "checkmark"
+			}]
+			title: "O mestre fabricante"
+			x: 0.0d
+			y: 1.15d
+		}
+		{
+			dependencies: [
+				"7D4BF9B3BA88879D"
+				"6D87D314081246B4"
+			]
+			description: [
+				"Complete a campanha, a prova do Sculptor e o desafio Draconian Swarm. Este é um desafio adicional para o grupo que desejar jogar além da história."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Use a lista de pré-requisitos no livro para localizar o próximo objetivo aberto. Cada encerramento registra os feitos da equipe."
+				"Use os níveis e a velocidade para preparar uma caçada que ainda falta nas trilhas paralelas."
+			]
+			icon: "minecraft:dragon_egg"
+			id: "4C7B7BFA6A7346FF"
+			optional: true
+			rewards: [
+				{
+					count: 5
+					id: "7939711A43BA1F87"
+					item: "minecraft:experience_bottle"
+					team_reward: false
+					type: "item"
+				}
+				{
+					id: "083A434B8CD658A7"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_swiftness"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				id: "2C0272991894E345"
+				type: "checkmark"
+			}]
+			title: "Lendas e colecionadores"
+			x: 5.4d
+			y: 0.0d
+		}
+		{
+			id: "2AA6FD96908AA5A7"
+			title: "O mapa das muitas jornadas"
+			icon: "minecraft:compass"
+			description: [
+				"Reúnam cristais e retornem à ilha central para outra luta. Ao fim, escolham juntos quem levará a arma única da equipe. Os prêmios marcados como recompensa de equipe são compartilhados."
+			]
+			x: 16
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"7D4BF9B3BA88879D"
+				"2CB471A4B2B14A74"
+				"2361999CA1DF0188"
+				"5E5F8764FD614FBC"
+			]
 			tasks: [
 				{
-					id: "007A96C5F5096C85"
-					type: "checkmark"
+					id: "3AD022E8549A6786"
+					type: "advancement"
+					advancement: "minecraft:end/respawn_dragon"
+				}
+				{
+					id: "6674D8E29CD1CC72"
+					type: "kill"
+					entity: "minecraft:ender_dragon"
+					value: 1
 				}
 			]
 			rewards: [
 				{
-					id: "520EF88D7389199F"
-					type: "xp"
-					xp: 200
+					id: "1A43F9C247A7DBD4"
+					type: "item"
+					item: "simplyswords:twisted_blade"
+					count: 1
+					team_reward: true
 				}
 				{
-					id: "7135AB1F0893CF98"
+					id: "3DA0EA77783FAC4D"
 					type: "item"
-					item: "minecraft:emerald"
+					item: "minecraft:enchanted_golden_apple"
+					count: 1
+					team_reward: true
+				}
+			]
+		}
+		{
+			id: "6EA831335FE243BA"
+			title: "Oficinas em plena marcha"
+			icon: "tconstruct:manyullyn_ingot"
+			description: [
+				"Dimensione o estoque das oficinas para manter uma segunda formação equipada. Deixem peças de reposição na base. Os prêmios marcados como recompensa de equipe são compartilhados."
+			]
+			x: 16
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"5E5B8CCF4C57BB3F"
+				"4E8240F09B6AE62E"
+				"2F2B38415746C0F6"
+			]
+			tasks: [
+				{
+					id: "0117AC2F0BF94490"
+					type: "item"
+					item: "tconstruct:manyullyn_ingot"
+					count: 4
+					consume_items: false
+				}
+				{
+					id: "24CE7101CEE566FA"
+					type: "item"
+					item: "ae2:fluix_glass_cable"
+					count: 16
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4525F6BAB2953339"
+					type: "item"
+					item: "ae2:logic_processor"
+					count: 1
+					team_reward: true
+				}
+				{
+					id: "7F8A3F6F91435348"
+					type: "item"
+					item: "minecraft:redstone"
 					count: 8
 					team_reward: false
 				}
 			]
 		}
 		{
-			id: "4C7B7BFA6A7346FF"
-			title: "Lendas e colecionadores"
+			id: "15FBF06ACD9F4872"
+			title: "Expedição em quatro bandeiras"
+			icon: "minecraft:compass"
 			description: [
-				"Complete a campanha, a prova do Sculptor e o desafio Draconian Swarm. Este é um desafio adicional para o grupo que desejar jogar além da história."
-				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
-				"Use a lista de pré-requisitos no livro para localizar o próximo objetivo aberto. Cada encerramento registra os feitos da equipe."
+				"Reúna os relatos das rotas de exploração e deixe uma caixa comunitária de manutenção para as próximas jornadas. Os prêmios marcados como recompensa de equipe são compartilhados."
 			]
-			icon: "minecraft:dragon_egg"
-			x: 5.40d
-			y: 0.00d
-			shape: "gear"
-			size: 1.4d
+			x: 16
+			y: 1.7
 			optional: true
+			shape: "hexagon"
 			dependencies: [
-				"7D4BF9B3BA88879D"
-				"6D87D314081246B4"
+				"4C7B7BFA6A7346FF"
+				"02926A6A61385F7A"
+				"7D5FCEE5C623C120"
+				"22749C8BB25155C4"
 			]
 			tasks: [
 				{
-					id: "2C0272991894E345"
-					type: "checkmark"
+					id: "2E0B62CFBF2E5700"
+					type: "advancement"
+					advancement: "jornada_coop:visita/medievalend/castle"
+					title: "Visite castelo das ilhas externas"
+				}
+				{
+					id: "1C36EDD3CD8FD5E6"
+					type: "advancement"
+					advancement: "jornada_coop:visita/medieval_nether/castle"
+					title: "Visite castelo do Nether"
 				}
 			]
 			rewards: [
 				{
-					id: "083A434B8CD658A7"
-					type: "xp"
-					xp: 300
+					id: "5419A06EF7AFC7F9"
+					type: "item"
+					item: "minecraft:diamond_block"
+					count: 1
+					team_reward: true
 				}
 				{
-					id: "7939711A43BA1F87"
+					id: "77E1FAB051695C06"
 					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 10
-					team_reward: false
+					item: "minecraft:golden_apple"
+					count: 1
+					team_reward: true
 				}
 			]
 		}
 	]
-	hide_quest_details_until_startable: true
-	progression_mode: "linear"
+	title: "O fim da campanha"
 }

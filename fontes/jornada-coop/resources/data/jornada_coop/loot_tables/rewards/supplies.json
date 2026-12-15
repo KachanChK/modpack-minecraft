@@ -1,0 +1,389 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:torch",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cooked_beef",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_ingot",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:arrow",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:glass_bottle",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:coal",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ae2:quartz_fiber",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "alexscaves:polymer_plate",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "amendments:dye_bottle",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "archers:flint_spear",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bards_rpg:iron_rapier",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "berserker_rpg:stone_berserker_axe",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "betternether:ink_bush_seed",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "biomeswevegone:aspen_sapling",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "born_in_chaos_v1:caramel_pepper",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "druids:copper_nugget",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dungeonnowloading:item_scraps",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "elemental_wizards_rpg:elemental_essence",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "farmersdelight:cabbage_seeds",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "farmersdelight:straw",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forcemaster_rpg:wooden_knuckle",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "handcrafted:hammer",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:copper_ring",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mowziesmobs:dart",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "more_rpg_classes:hardened_leather",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:inferium_essence",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "paladins:acolyte_wand",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rogues:flint_dagger",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "runes:arcane_stone",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "runes:fire_stone",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "runes:frost_stone",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "runes:healing_stone",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "more_rpg_classes:nature_stone",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "more_rpg_classes:aqua_stone",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "more_rpg_classes:terra_stone",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "more_rpg_classes:storm_stone",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saintsdragons:dragon_brush",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "savage_and_ravage:runed_gloomy_tiles",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:iron_twinblade",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sophisticatedbackpacks:upgrade_base",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "supplementaries:rope",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tconstruct:seared_brick",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "toms_storage:ts.inventory_cable",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "twilightforest:borer_essence",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "waystones:warp_scroll",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "witcher_rpg:steel_ingot",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "wizards:wand_novice",
+          "weight": 4
+        }
+      ]
+    }
+  ]
+}

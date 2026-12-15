@@ -1,414 +1,511 @@
 {
-	id: "7AEC835C9670D237"
-	group: "069A96D0362429FB"
-	filename: "08_dnl"
-	title: "Dungeon Now Loading"
-	icon: "dungeonnowloading:chaotic_hexahedron"
-	order_index: 7
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
+	filename: "08_dnl"
+	group: "069A96D0362429FB"
+	hide_quest_details_until_startable: false
+	icon: "dungeonnowloading:chaotic_hexahedron"
+	id: "7AEC835C9670D237"
+	order_index: 1
+	progression_mode: "linear"
 	quest_links: [ ]
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "3BAD8033C1A6AE22"
-			title: "Labirinto esquecido"
+			dependencies: ["1D94C7CF16BEAD50"]
 			description: [
 				"Encontre o Labyrinth. Leve suprimentos, água, mochila e marque a entrada com uma Waystone ou coordenadas."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Abra a próxima missão antes de gastar uma chave. Registre as salas e deixe um ponto de retorno fora da arena."
+				"Marque as bifurcações do Labirinto e procure o Crânio do Caos nos trechos ainda não explorados."
 			]
 			icon: "dungeonnowloading:labyrinth_trophy"
-			x: 0.00d
-			y: -1.15d
-			dependencies: [
-				"1D94C7CF16BEAD50"
-			]
-			tasks: [
-				{
-					id: "525709B27E971C4C"
-					type: "advancement"
-					advancement: "dungeonnowloading:story/labyrinth/find_labyrinth"
-				}
-			]
+			id: "3BAD8033C1A6AE22"
 			rewards: [
+				{
+					count: 12
+					id: "29FD2D2AFE992276"
+					item: "minecraft:torch"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "70413D959F5B9191"
 					type: "xp"
-					xp: 45
-				}
-				{
-					id: "29FD2D2AFE992276"
-					type: "item"
-					item: "minecraft:torch"
-					count: 12
-					team_reward: false
+					xp: 27
 				}
 			]
+			tasks: [{
+				advancement: "dungeonnowloading:story/labyrinth/find_labyrinth"
+				criterion: ""
+				id: "525709B27E971C4C"
+				type: "advancement"
+			}]
+			title: "Labirinto esquecido"
+			x: 0.0d
+			y: -1.15d
 		}
 		{
-			id: "6CEBF88E84361408"
-			title: "Chave do caos"
+			dependencies: ["3BAD8033C1A6AE22"]
 			description: [
 				"Obtenha Skull of Chaos. Consulte o JEI e o loot de dungeons para o ritual de ativação."
 				"Objetivo de inventário • Skull of Chaos. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Abra a próxima missão antes de gastar uma chave. Registre as salas e deixe um ponto de retorno fora da arena."
+				"Com a chave em mãos, coma e deixe a saída iluminada antes de ativar o gerador."
 			]
 			icon: "dungeonnowloading:skull_of_chaos"
-			x: 5.40d
-			y: 0.00d
-			dependencies: [
-				"3BAD8033C1A6AE22"
-			]
-			tasks: [
-				{
-					id: "2814E8E980238372"
-					type: "item"
-					item: "dungeonnowloading:skull_of_chaos"
-					count: 1L
-					consume_items: false
-				}
-			]
+			id: "6CEBF88E84361408"
 			rewards: [
+				{
+					count: 4
+					id: "74BAB4C1E8E235FD"
+					item: "minecraft:cooked_porkchop"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "0730A650038F227A"
 					type: "xp"
-					xp: 40
-				}
-				{
-					id: "74BAB4C1E8E235FD"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 12
-					team_reward: false
+					xp: 24
 				}
 			]
+			tasks: [{
+				consume_items: false
+				id: "2814E8E980238372"
+				item: "dungeonnowloading:skull_of_chaos"
+				type: "item"
+			}]
+			title: "Chave do caos"
+			x: 5.4d
+			y: 0.0d
 		}
 		{
-			id: "644F295EF8DBB601"
-			title: "Desperte o caos"
+			dependencies: ["6CEBF88E84361408"]
 			description: [
 				"Use Skull of Chaos no local adequado do Labyrinth para despertar o Chaos Spawner. Reúna a equipe antes de ativar."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Abra a próxima missão antes de gastar uma chave. Registre as salas e deixe um ponto de retorno fora da arena."
+				"Deixe a cura pronta e reserve ferro para substituir o escudo antes da luta pelo Hexaedro Caótico."
 			]
 			icon: "dungeonnowloading:skull_of_chaos"
-			x: 10.80d
-			y: 0.00d
-			dependencies: [
-				"6CEBF88E84361408"
-			]
-			tasks: [
-				{
-					id: "414F07565669C637"
-					type: "advancement"
-					advancement: "dungeonnowloading:story/labyrinth/awaken_chaos_spawner"
-				}
-			]
+			id: "644F295EF8DBB601"
 			rewards: [
 				{
 					id: "48B637FF19C7BC7C"
-					type: "xp"
-					xp: 45
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:healing"
+						}
+					}
+					team_reward: false
+					type: "item"
 				}
 				{
 					id: "7DFC6274F91428CA"
-					type: "item"
 					item: "minecraft:iron_ingot"
-					count: 4
 					team_reward: false
+					type: "item"
 				}
 			]
+			tasks: [{
+				advancement: "dungeonnowloading:story/labyrinth/awaken_chaos_spawner"
+				criterion: ""
+				id: "414F07565669C637"
+				type: "advancement"
+			}]
+			title: "Desperte o caos"
+			x: 10.8d
+			y: 0.0d
 		}
 		{
-			id: "513E63E5558F0E81"
-			title: "O Labirinto conquistado"
+			dependencies: ["644F295EF8DBB601"]
 			description: [
 				"Derrote o Chaos Spawner e obtenha o Chaotic Hexahedron. O avanço do próprio mod confirma a recompensa e evita depender de um item já usado."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Abra a próxima missão antes de gastar uma chave. Registre as salas e deixe um ponto de retorno fora da arena."
 				"O Hexaedro registra a conclusão do Labirinto. Recolha-o e confira o avanço antes de reutilizar o espólio."
 				"Resgate um ponto de classe por a vitória no Labirinto. A campanha oferece três pontos individuais ao todo."
+				"Separe provisões para o Templo da dualidade e escadas para reconhecer e marcar os acessos. O ponto de classe continua individual."
 			]
 			icon: "dungeonnowloading:chaotic_hexahedron"
-			x: 16.20d
-			y: 0.00d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"644F295EF8DBB601"
-			]
-			tasks: [
-				{
-					id: "196523CEBF17FFCC"
-					type: "advancement"
-					advancement: "dungeonnowloading:story/labyrinth/obtain_chaotic_hexahedron"
-				}
-			]
+			id: "513E63E5558F0E81"
 			rewards: [
+				{
+					count: 4
+					id: "728885B059FCD710"
+					item: "minecraft:golden_carrot"
+					team_reward: false
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7FDD9DF59ADAB738"
+					item: "minecraft:ladder"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "07064C842828CE01"
 					type: "xp"
-					xp: 100
-				}
-				{
-					id: "728885B059FCD710"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 6
-					team_reward: false
-				}
-				{
-					id: "7FDD9DF59ADAB738"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 12
-					team_reward: false
+					xp: 60
 				}
 				{
 					id: "75BC2CB574742008"
-					type: "jornada:ponto_de_classe"
 					team_reward: false
+					type: "jornada:ponto_de_classe"
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				advancement: "dungeonnowloading:story/labyrinth/obtain_chaotic_hexahedron"
+				criterion: ""
+				id: "196523CEBF17FFCC"
+				type: "advancement"
+			}]
+			title: "O Labirinto conquistado"
+			x: 16.2d
+			y: 0.0d
 		}
 		{
-			id: "22161D551B73F7B8"
-			title: "Pirâmide na selva"
+			dependencies: ["1D94C7CF16BEAD50"]
 			description: [
 				"Encontre uma pirâmide na selva, investigue seus arredores e guarde materiais obtidos para os próximos rituais."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Abra a próxima missão antes de gastar uma chave. Registre as salas e deixe um ponto de retorno fora da arena."
+				"Abasteça-se para reconhecer a pirâmide. A linha do Templo da dualidade continua após concluir O Labirinto conquistado."
 			]
 			icon: "minecraft:mossy_cobblestone"
-			x: 0.00d
-			y: 1.15d
+			id: "22161D551B73F7B8"
 			optional: true
-			dependencies: [
-				"1D94C7CF16BEAD50"
-			]
-			tasks: [
-				{
-					id: "09D0E38FB874D414"
-					type: "advancement"
-					advancement: "dungeonnowloading:story/temple_of_duality/find_jungle_pyramid"
-				}
-			]
 			rewards: [
+				{
+					count: 3
+					id: "7552F59B4CF1226E"
+					item: "minecraft:cooked_chicken"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "280844CFC5AC5544"
 					type: "xp"
-					xp: 35
-				}
-				{
-					id: "7552F59B4CF1226E"
-					type: "item"
-					item: "minecraft:torch"
-					count: 12
-					team_reward: false
+					xp: 21
 				}
 			]
+			tasks: [{
+				advancement: "dungeonnowloading:story/temple_of_duality/find_jungle_pyramid"
+				criterion: ""
+				id: "09D0E38FB874D414"
+				type: "advancement"
+			}]
+			title: "Pirâmide na selva"
+			x: 0.0d
+			y: 1.15d
 		}
 		{
-			id: "5D6AB5309ACF9530"
-			title: "Templo da dualidade"
+			dependencies: ["513E63E5558F0E81"]
 			description: [
 				"Localize o Temple of Duality e explore com sua equipe."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Abra a próxima missão antes de gastar uma chave. Registre as salas e deixe um ponto de retorno fora da arena."
+				"Marque a saída do Templo da dualidade antes de buscar o Ídolo de redstone."
 			]
 			icon: "dungeonnowloading:temple_of_duality_trophy"
-			x: 21.60d
-			y: 0.00d
-			dependencies: [
-				"513E63E5558F0E81"
-			]
-			tasks: [
-				{
-					id: "6886E4A504E75E1A"
-					type: "advancement"
-					advancement: "dungeonnowloading:story/temple_of_duality/find_temple_of_duality"
-				}
-			]
+			id: "5D6AB5309ACF9530"
 			rewards: [
+				{
+					count: 8
+					id: "55AA5980A7473CD8"
+					item: "minecraft:torch"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "58CD3113C8F34D25"
 					type: "xp"
-					xp: 50
-				}
-				{
-					id: "55AA5980A7473CD8"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 12
-					team_reward: false
+					xp: 30
 				}
 			]
+			tasks: [{
+				advancement: "dungeonnowloading:story/temple_of_duality/find_temple_of_duality"
+				criterion: ""
+				id: "6886E4A504E75E1A"
+				type: "advancement"
+			}]
+			title: "Templo da dualidade"
+			x: 21.6d
+			y: 0.0d
 		}
 		{
-			id: "244C3BE0ABB32068"
-			title: "Ídolo de redstone"
+			dependencies: ["5D6AB5309ACF9530"]
 			description: [
 				"Obtenha o Redstone Idol. Consulte JEI e o loot de exploração para descobrir como preparar o encontro."
 				"Objetivo de inventário • Redstone Idol. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Abra a próxima missão antes de gastar uma chave. Registre as salas e deixe um ponto de retorno fora da arena."
+				"Beba a poção antes de despertar os Fairkeepers se precisar trocar de posição com rapidez."
 			]
 			icon: "dungeonnowloading:redstone_idol"
-			x: 27.00d
-			y: 0.00d
-			dependencies: [
-				"5D6AB5309ACF9530"
-			]
-			tasks: [
-				{
-					id: "580BB786F3CC9120"
-					type: "item"
-					item: "dungeonnowloading:redstone_idol"
-					count: 1L
-					consume_items: false
-				}
-			]
+			id: "244C3BE0ABB32068"
 			rewards: [
+				{
+					id: "74C07DCF055291A1"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:swiftness"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "5DC61DFE31FDD593"
 					type: "xp"
-					xp: 45
-				}
-				{
-					id: "74C07DCF055291A1"
-					type: "item"
-					item: "minecraft:iron_ingot"
-					count: 4
-					team_reward: false
+					xp: 27
 				}
 			]
+			tasks: [{
+				consume_items: false
+				id: "580BB786F3CC9120"
+				item: "dungeonnowloading:redstone_idol"
+				type: "item"
+			}]
+			title: "Ídolo de redstone"
+			x: 27.0d
+			y: 0.0d
 		}
 		{
-			id: "5CF88167CF3F97D4"
-			title: "Desperte os Fairkeepers"
+			dependencies: ["244C3BE0ABB32068"]
 			description: [
 				"Use o Redstone Idol para ativar os Fairkeepers. Planeje quem ficará na linha de frente e quem controlará dano e cura."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Abra a próxima missão antes de gastar uma chave. Registre as salas e deixe um ponto de retorno fora da arena."
+				"Deixe a cura na barra rápida e abasteça a equipe antes de recolher a célula e a redstone catalisada."
 			]
 			icon: "dungeonnowloading:redstone_idol"
-			x: 32.40d
-			y: 0.00d
-			dependencies: [
-				"244C3BE0ABB32068"
-			]
-			tasks: [
-				{
-					id: "59C659FE51ED15DE"
-					type: "advancement"
-					advancement: "dungeonnowloading:story/temple_of_duality/awaken_fairkeepers"
-				}
-			]
+			id: "5CF88167CF3F97D4"
 			rewards: [
 				{
 					id: "3377415C84348104"
-					type: "xp"
-					xp: 50
+					item: {
+						Count: 1
+						id: "minecraft:splash_potion"
+						tag: {
+							Potion: "minecraft:healing"
+						}
+					}
+					team_reward: false
+					type: "item"
 				}
 				{
+					count: 3
 					id: "7B27D911DB8C8810"
-					type: "item"
 					item: "minecraft:cooked_beef"
-					count: 6
 					team_reward: false
+					type: "item"
 				}
 			]
+			tasks: [{
+				advancement: "dungeonnowloading:story/temple_of_duality/awaken_fairkeepers"
+				criterion: ""
+				id: "59C659FE51ED15DE"
+				type: "advancement"
+			}]
+			title: "Desperte os Fairkeepers"
+			x: 32.4d
+			y: 0.0d
 		}
 		{
-			id: "2A9F44C6E4557423"
-			title: "Dualidade conquistada"
+			dependencies: ["5CF88167CF3F97D4"]
 			description: [
 				"Obtenha as recompensas Combustion Cell e Catalyzed Redstone. Os avanços registram a coleta mesmo que os materiais sejam usados em seguida."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Abra a próxima missão antes de gastar uma chave. Registre as salas e deixe um ponto de retorno fora da arena."
 				"Após a luta, procure tanto a Célula de Combustão quanto a Redstone Catalisada. O capítulo registra os dois itens através dos avanços do mod."
+				"Use a redstone para a oficina ou para iniciar AE2. Guarde os dois espólios da Dualidade para testar suas utilidades."
 			]
 			icon: "dungeonnowloading:combustion_cell"
-			x: 37.80d
-			y: 0.00d
+			id: "2A9F44C6E4557423"
+			rewards: [
+				{
+					count: 6
+					id: "7A0E335F791F764E"
+					item: "minecraft:redstone"
+					team_reward: false
+					type: "item"
+				}
+				{
+					count: 2
+					id: "36816417C90316D8"
+					item: "minecraft:iron_ingot"
+					team_reward: false
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.4d
+			tasks: [
+				{
+					advancement: "dungeonnowloading:story/temple_of_duality/obtain_combustion_cell"
+					criterion: ""
+					id: "0628D802D5988D44"
+					type: "advancement"
+				}
+				{
+					advancement: "dungeonnowloading:story/temple_of_duality/obtain_catalyzed_redstone"
+					criterion: ""
+					id: "55A3E76827390A25"
+					type: "advancement"
+				}
+			]
+			title: "Dualidade conquistada"
+			x: 37.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3BAD8033C1A6AE22"]
+			description: [
+				"Monte um kit antes de voltar às salas do Labirinto. Leve meios de iluminar, marcar bifurcações e reencontrar o grupo após um recuo."
+				"O carvão vegetal repõe tochas usadas nas galerias e também serve para cozinhar a próxima leva de comida."
+			]
+			icon: "minecraft:recovery_compass"
+			id: "67972D64F8E7119E"
+			optional: true
+			rewards: [{
+				count: 6
+				id: "7D91E98DE622DFD2"
+				item: "minecraft:charcoal"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					count: 24L
+					id: "4A5942DE23179B80"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "74418E2198322D21"
+					item: {
+						Count: 1
+						id: "minecraft:shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 6L
+					id: "756A1AD33C90F0AC"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			title: "Inventário do expedicionário"
+			x: 10.0d
+			y: -7.0d
+		}
+		{
+			id: "448702A477A48D8C"
+			title: "Resgate nas galerias"
+			icon: "minecraft:ladder"
+			description: [
+				"Divida o grupo em avanço e cobertura. Mantenha escadas para reabrir uma subida e preserve tochas para marcar bifurcações."
+			]
+			x: 48
+			y: -5.1
+			optional: true
+			shape: "square"
 			dependencies: [
-				"5CF88167CF3F97D4"
+				"6CEBF88E84361408"
 			]
 			tasks: [
 				{
-					id: "0628D802D5988D44"
+					id: "230BD3E283704CD1"
 					type: "advancement"
-					advancement: "dungeonnowloading:story/temple_of_duality/obtain_combustion_cell"
+					advancement: "dungeonnowloading:story/labyrinth/find_labyrinth"
 				}
 				{
-					id: "55A3E76827390A25"
-					type: "advancement"
-					advancement: "dungeonnowloading:story/temple_of_duality/obtain_catalyzed_redstone"
+					id: "5B46EDE7BECE99C2"
+					type: "item"
+					item: "minecraft:ladder"
+					count: 16
+					consume_items: false
+				}
+				{
+					id: "7D8F23A214C5D254"
+					type: "item"
+					item: "minecraft:torch"
+					count: 24
+					consume_items: false
 				}
 			]
 			rewards: [
 				{
-					id: "36816417C90316D8"
-					type: "xp"
-					xp: 120
-				}
-				{
-					id: "7A0E335F791F764E"
+					id: "4B4F0BBC4B7507CB"
 					type: "item"
-					item: "minecraft:torch"
-					count: 12
+					item: "minecraft:cooked_mutton"
+					count: 6
 					team_reward: false
 				}
 			]
 		}
 		{
-			id: "67972D64F8E7119E"
-			title: "Inventário do expedicionário"
-			icon: "minecraft:recovery_compass"
-			x: 10d
-			y: -7d
+			id: "077D374BB9BC3FBA"
+			title: "Preservo da Dualidade"
+			icon: "dungeonnowloading:combustion_cell"
 			description: [
-				"Monte um kit antes de voltar às salas do Labirinto. Leve meios de iluminar, marcar bifurcações e reencontrar o grupo após um recuo."
+				"Tragam a célula e a redstone catalisada intactas à base. Usem o diamante como parte de uma melhoria coletiva e guardem os espólios para seus usos próprios. Os prêmios marcados como recompensa de equipe são compartilhados."
+			]
+			x: 48
+			y: -1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"2A9F44C6E4557423"
 			]
 			tasks: [
 				{
-					id: "4A5942DE23179B80"
+					id: "769E5C936C919B0B"
 					type: "item"
-					item: "minecraft:torch"
-					count: 24L
+					item: "dungeonnowloading:combustion_cell"
+					count: 1
 					consume_items: false
 				}
 				{
-					id: "74418E2198322D21"
+					id: "446A7250A0393692"
 					type: "item"
-					item: "minecraft:shield"
-					count: 1L
-					consume_items: false
-				}
-				{
-					id: "756A1AD33C90F0AC"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 6L
+					item: "dungeonnowloading:catalyzed_redstone"
+					count: 1
 					consume_items: false
 				}
 			]
 			rewards: [
 				{
-					id: "7D91E98DE622DFD2"
+					id: "5722431839484798"
 					type: "item"
-					item: "minecraft:torch"
-					count: 12
+					item: "minecraft:diamond"
+					count: 1
+					team_reward: true
+				}
+				{
+					id: "339256CC3C35B02E"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 4
 					team_reward: false
 				}
 			]
-			dependencies: [
-				"3BAD8033C1A6AE22"
-			]
-			optional: true
 		}
 	]
-	hide_quest_details_until_startable: true
-	progression_mode: "linear"
+	title: "Dungeon Now Loading"
 }

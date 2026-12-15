@@ -1,208 +1,356 @@
 {
-	id: "72B2D56E7373D2CA"
-	group: "34642A07A0346BD1"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
 	filename: "18_exploracao"
-	title: "Cartografia, tavernas e torres"
+	group: "34642A07A0346BD1"
 	icon: "minecraft:filled_map"
-	order_index: 22
+	id: "72B2D56E7373D2CA"
+	order_index: 6
+	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "7E304914A816BFCB"
-			title: "Cartógrafo da guilda"
-			icon: "explorerscompass:explorerscompass"
-			x: 0d
-			y: 0d
+			dependencies: ["1D94C7CF16BEAD50"]
 			description: [
 				"Faça a bússola de estruturas e abra sua lista. Escolha um alvo que tenha espaço livre no inventário. Marque a base num mapa e leve um método de retorno."
+				"Leve tochas para marcar uma aldeia e um posto. Só depois parta para a rota de baús Lootr."
 			]
+			icon: "explorerscompass:explorerscompass"
+			id: "7E304914A816BFCB"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "64C3C603D1D0312E"
+				item: "minecraft:torch"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
+					consume_items: false
 					id: "7BF1078E5CDB5C32"
-					type: "item"
 					item: "explorerscompass:explorerscompass"
-					count: 1L
-					consume_items: false
+					type: "item"
 				}
 				{
+					consume_items: false
 					id: "32CD85C57CFACAD7"
-					type: "item"
 					item: "minecraft:compass"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "64C3C603D1D0312E"
 					type: "item"
-					item: "minecraft:torch"
-					count: 12
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"1D94C7CF16BEAD50"
-			]
-			optional: true
+			title: "Cartógrafo da guilda"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "7A3F30F81C6FCE72"
-			title: "Uma noite na estrada"
-			icon: "minecraft:campfire"
-			x: 5d
-			y: 0d
+			dependencies: ["7E304914A816BFCB"]
 			description: [
 				"Planeje uma rota entre uma vila e outra estrutura. Dungeons and Taverns, Towns and Towers, Structory e Structory Towers acrescentam encontros para explorar."
 				"Registre uma vila de planície e um posto de saqueadores no mapa e mantenha as coordenadas da base à mão."
+				"Leve comida e escadas para reconhecer a próxima estrutura e achar a saída do templo."
+			]
+			icon: "minecraft:campfire"
+			id: "7A3F30F81C6FCE72"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "4B089E56B1E9A05D"
+					item: "minecraft:cooked_mutton"
+					team_reward: false
+					type: "item"
+				}
+				{
+					count: 5
+					id: "51043A83547DD26F"
+					item: "minecraft:ladder"
+					team_reward: false
+					type: "item"
+				}
 			]
 			tasks: [
 				{
-					id: "744EA2DC304651BE"
-					type: "advancement"
 					advancement: "jornada:expedicao/aldeia"
+					criterion: ""
+					id: "744EA2DC304651BE"
 					title: "Visite uma vila de planície"
+					type: "advancement"
 				}
 				{
-					id: "77A84450BCE3FB01"
-					type: "advancement"
 					advancement: "jornada:expedicao/posto"
+					criterion: ""
+					id: "77A84450BCE3FB01"
 					title: "Reconheça um posto de saqueadores"
+					type: "advancement"
+				}
+			]
+			title: "Uma noite na estrada"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E304914A816BFCB"]
+			description: [
+				"Traga mudas de Oh The Biomes We’ve Gone. A biblioteca de árvores do pack altera a geração dessas espécies. Plante ambas perto da base para ter madeira renovável."
+				"Use a farinha de osso nas mudas já coletadas e reserve madeira para a base."
+			]
+			icon: "biomeswevegone:aspen_sapling"
+			id: "7964EB1615765DF4"
+			optional: true
+			rewards: [{
+				count: 6
+				id: "1AA404350943413F"
+				item: "minecraft:bone_meal"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "751FDBFBDA535B79"
+					item: "biomeswevegone:aspen_sapling"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "758B6FDCAE499492"
+					item: "biomeswevegone:blue_enchanted_sapling"
+					type: "item"
+				}
+			]
+			title: "Viveiro de madeiras viajadas"
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7A3F30F81C6FCE72"]
+			description: [
+				"Abra pessoalmente um baú de Lootr. Marque a estrutura encontrada sem desmontar o baú, para que cada amigo da expedição possa coletar sua porção."
+				"Separe couro para organizar o saque em mochilas. Cada jogador pode abrir o seu próprio inventário Lootr."
+			]
+			icon: "minecraft:chest"
+			id: "58376F5F7F21A3DF"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "309775B8A5CED364"
+				item: "minecraft:leather"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					advancement: "lootr:1chest"
+					criterion: ""
+					id: "7117E80738E4A663"
+					title: "Abra o seu primeiro baú Lootr"
+					type: "advancement"
+				}
+				{
+					advancement: "jornada:expedicao/templo"
+					criterion: ""
+					id: "6A6F37E053A56C9D"
+					title: "Encontre uma pirâmide do deserto"
+					type: "advancement"
+				}
+			]
+			title: "Saque justo na expedição"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7964EB1615765DF4"]
+			description: [
+				"Transforme dacito em tijolos e use uma muda encontrada no viveiro. Use uma das madeiras para construir uma área de retorno ou posto de expedição."
+				"Use o vidro para completar janelas e iluminar a sala construída com a dacita da viagem."
+			]
+			icon: "biomeswevegone:dacite_bricks"
+			id: "7F6EED6539E58993"
+			optional: true
+			rewards: [{
+				count: 6
+				id: "7012A2A73B39892E"
+				item: "minecraft:glass"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					count: 12L
+					id: "73791AA3C7E6BA39"
+					item: "biomeswevegone:dacite_bricks"
+					type: "item"
+				}
+				{
+					advancement: "jornada:colocar/biomeswevegone/aspen_sapling"
+					criterion: ""
+					id: "0CBD2FFABFD82A08"
+					title: "Plante uma muda de álamo"
+					type: "advancement"
+				}
+			]
+			title: "A base com materiais da viagem"
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			id: "00A4236A4BC0FC12"
+			title: "Forte e torre da estrada"
+			icon: "minecraft:compass"
+			description: [
+				"Marque os acessos do forte e da torre antes de entrar. Deixe as provisões de reserva no último posto."
+			]
+			x: 20
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"7A3F30F81C6FCE72"
+			]
+			tasks: [
+				{
+					id: "214468BE172A5B59"
+					type: "advancement"
+					advancement: "jornada_coop:visita/medieval_buildings/fort"
+					title: "Visite forte medieval"
+				}
+				{
+					id: "6AF9C70D0771FA29"
+					type: "advancement"
+					advancement: "jornada_coop:visita/medieval_buildings/tower"
+					title: "Visite torre medieval"
 				}
 			]
 			rewards: [
 				{
-					id: "4B089E56B1E9A05D"
+					id: "5FAB921A0562E168"
 					type: "item"
-					item: "minecraft:paper"
+					item: "minecraft:torch"
 					count: 8
 					team_reward: false
 				}
 				{
-					id: "51043A83547DD26F"
+					id: "783CA5BA26D04917"
 					type: "item"
 					item: "minecraft:cooked_beef"
 					count: 4
 					team_reward: false
 				}
 			]
-			dependencies: [
-				"7E304914A816BFCB"
-			]
-			optional: true
 		}
 		{
-			id: "7964EB1615765DF4"
-			title: "Viveiro de madeiras viajadas"
-			icon: "biomeswevegone:aspen_sapling"
-			x: 5d
-			y: 4d
+			id: "12572120C04B92F7"
+			title: "O subterrâneo tem rotas"
+			icon: "minecraft:compass"
 			description: [
-				"Traga mudas de Oh The Biomes We’ve Gone. A biblioteca de árvores do pack altera a geração dessas espécies. Plante ambas perto da base para ter madeira renovável."
+				"Cubra os recuos e marque o nível em que encontrou cada masmorra. Guarde escadas para cruzar os desníveis."
+			]
+			x: 20
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"00A4236A4BC0FC12"
 			]
 			tasks: [
 				{
-					id: "751FDBFBDA535B79"
-					type: "item"
-					item: "biomeswevegone:aspen_sapling"
-					count: 1L
-					consume_items: false
+					id: "4FDFC089EDD1417D"
+					type: "advancement"
+					advancement: "jornada_coop:visita/betterdungeons/skeleton_dungeon"
+					title: "Visite masmorra de esqueletos"
 				}
 				{
-					id: "758B6FDCAE499492"
-					type: "item"
-					item: "biomeswevegone:blue_enchanted_sapling"
-					count: 1L
-					consume_items: false
+					id: "2BE96756DD1DF5E5"
+					type: "advancement"
+					advancement: "jornada_coop:visita/betterdungeons/spider_dungeon"
+					title: "Visite masmorra de aranhas"
 				}
 			]
 			rewards: [
 				{
-					id: "1AA404350943413F"
+					id: "315BAA8BEAA015E9"
 					type: "item"
-					item: "minecraft:bone_meal"
-					count: 9
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:night_vision"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+				{
+					id: "6932B2F247A1EBB3"
+					type: "item"
+					item: "minecraft:ladder"
+					count: 8
 					team_reward: false
 				}
 			]
-			dependencies: [
-				"7E304914A816BFCB"
-			]
-			optional: true
 		}
 		{
-			id: "58376F5F7F21A3DF"
-			title: "Saque justo na expedição"
-			icon: "minecraft:chest"
-			x: 10d
-			y: 0d
+			id: "22749C8BB25155C4"
+			title: "Mapa de quatro regiões"
+			icon: "minecraft:compass"
 			description: [
-				"Abra pessoalmente um baú de Lootr. Marque a estrutura encontrada sem desmontar o baú, para que cada amigo da expedição possa coletar sua porção."
+				"Compare rotas de costa, subterrâneo, Nether e End. Use um baú por tipo de expedição para organizar os achados. Os prêmios marcados como recompensa de equipe são compartilhados."
+			]
+			x: 20
+			y: 1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"12572120C04B92F7"
+				"58376F5F7F21A3DF"
 			]
 			tasks: [
 				{
-					id: "7117E80738E4A663"
+					id: "4596F1712BD66F28"
 					type: "advancement"
-					advancement: "lootr:1chest"
-					title: "Abra o seu primeiro baú Lootr"
+					advancement: "jornada_coop:visita/medieval_buildings/ship"
+					title: "Visite navio da superfície"
 				}
 				{
-					id: "6A6F37E053A56C9D"
+					id: "6B11C61A323EFF3C"
 					type: "advancement"
-					advancement: "jornada:expedicao/templo"
-					title: "Encontre uma pirâmide do deserto"
+					advancement: "jornada_coop:visita/betterdungeons/zombie_dungeon"
+					title: "Visite masmorra de zumbis"
+				}
+				{
+					id: "787AC4F706E6EFE5"
+					type: "advancement"
+					advancement: "jornada_coop:visita/medieval_nether/house"
+					title: "Visite casa do Nether"
+				}
+				{
+					id: "6883C897D00B30F4"
+					type: "advancement"
+					advancement: "jornada_coop:visita/medievalend/house"
+					title: "Visite casa das ilhas externas"
 				}
 			]
 			rewards: [
 				{
-					id: "309775B8A5CED364"
+					id: "7381E3EE5662A1A3"
 					type: "item"
-					item: "minecraft:emerald"
-					count: 3
+					item: "minecraft:diamond"
+					count: 1
+					team_reward: true
+				}
+				{
+					id: "1A6911C42B105C64"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 2
 					team_reward: false
 				}
 			]
-			dependencies: [
-				"7A3F30F81C6FCE72"
-			]
-			optional: true
-		}
-		{
-			id: "7F6EED6539E58993"
-			title: "A base com materiais da viagem"
-			icon: "biomeswevegone:dacite_bricks"
-			x: 10d
-			y: 4d
-			description: [
-				"Transforme dacito em tijolos e use uma muda encontrada no viveiro. Use uma das madeiras para construir uma área de retorno ou posto de expedição."
-			]
-			tasks: [
-				{
-					id: "73791AA3C7E6BA39"
-					type: "item"
-					item: "biomeswevegone:dacite_bricks"
-					count: 12L
-					consume_items: false
-				}
-				{
-					id: "0CBD2FFABFD82A08"
-					type: "advancement"
-					advancement: "jornada:colocar/biomeswevegone/aspen_sapling"
-					title: "Plante uma muda de álamo"
-				}
-			]
-			rewards: [
-				{
-					id: "7012A2A73B39892E"
-					type: "item"
-					item: "minecraft:iron_ingot"
-					count: 3
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7964EB1615765DF4"
-			]
-			optional: true
 		}
 	]
+	title: "Cartografia, tavernas e torres"
 }

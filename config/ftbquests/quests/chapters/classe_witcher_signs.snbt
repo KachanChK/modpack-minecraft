@@ -1,937 +1,1207 @@
 {
-	id: "066EC5AF6D165319"
-	group: "7CF3FC8480127E2A"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
 	filename: "classe_witcher_signs"
-	title: "Witcher · Sinais"
-	tags: [
-		"jornada_witcher_signs"
-	]
-	icon: {
-		id: "spell_engine:spell_book"
-		tag: "{spell_engine:{item_model:\"witcher_rpg:item/spell_book/signs\"}}"
-	}
+	group: "7CF3FC8480127E2A"
+	id: "066EC5AF6D165319"
 	order_index: 18
+	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "740585B335B224E8"
-			title: "Primeiro ponto"
 			description: [
 				"Sinais de controle com espada Witcher. Escolha um sinal para a situação e guarde a opção defensiva quando estiver cercado."
 				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
 				"Rota de armas • Iron Witcher Sword → Silver Witcher Sword → Diamond Witcher Sword → Netherite Witcher Sword."
 				"Guarde o livro de Witcher · Sinais nos Curios. O primeiro feitiço do livro é aard."
+				"Equipe o livro nos Curios e use os insumos na primeira arma ou na bolsa. Siga primeiro por Arma inicial."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"witcher_rpg:item/spell_book/signs\"}}"
-			}
-			x: 0d
-			y: 0d
-			tasks: [
-				{
-					id: "3A2EAC68A976851C"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "witcher_signs"
-					nodes: 1
-				}
-			]
-			rewards: [
-				{
-					id: "70A8C3260D76273B"
-					type: "item"
-					item: "minecraft:redstone"
-					count: 8
-					team_reward: false
-				}
-			]
+			id: "740585B335B224E8"
+			rewards: [{
+				id: "70A8C3260D76273B"
+				item: "more_rpg_classes:hardened_leather"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "witcher_signs"
+				id: "3A2EAC68A976851C"
+				nodes: 1
+				title: "Invista no quadrado inicial"
+				type: "jornada:classe"
+			}]
+			title: "Primeiro ponto"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "537DCF57CA94760A"
-			title: "Arma inicial · Iron Witcher Sword"
+			dependencies: ["740585B335B224E8"]
 			description: [
 				"Na receita, separe Hardened Leather, Iron ingot. Veja as quantidades exatas no JEI."
 				"Sinais de controle com espada Witcher. Escolha um sinal para a situação e guarde a opção defensiva quando estiver cercado."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Silver Witcher Sword. O JEI mostra os outros ingredientes e as opções da receita."
 			]
-			icon: "witcher_rpg:iron_witcher_sword"
-			x: 4d
-			y: -4d
-			tasks: [
-				{
-					id: "7021C02568785ED8"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "witcher_signs"
-					nodes: 1
+			icon: {
+				Count: 1
+				id: "witcher_rpg:iron_witcher_sword"
+				tag: {
+					Damage: 0
 				}
-				{
-					id: "50A6F873EAD20BC9"
-					type: "item"
-					item: "witcher_rpg:iron_witcher_sword"
-					count: 1L
-					consume_items: false
-				}
-			]
+			}
+			id: "537DCF57CA94760A"
 			rewards: [
+				{
+					id: "7F912FC0A66BA1EF"
+					item: "more_rpg_classes:hardened_leather"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "0FB5ED2CEB18B73A"
 					type: "xp"
-					xp: 25
-				}
-				{
-					id: "7F912FC0A66BA1EF"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-				{
-					id: "742CFF8D7DE2E373"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
+					xp: 15
 				}
 			]
-			dependencies: [
-				"740585B335B224E8"
+			tasks: [
+				{
+					class_key: "witcher_signs"
+					id: "7021C02568785ED8"
+					nodes: 1
+					title: "Invista no quadrado inicial"
+					type: "jornada:classe"
+				}
+				{
+					consume_items: false
+					id: "50A6F873EAD20BC9"
+					item: {
+						Count: 1
+						id: "witcher_rpg:iron_witcher_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
 			]
+			title: "Arma inicial · Iron Witcher Sword"
+			x: 4.0d
+			y: -4.0d
 		}
 		{
-			id: "74FBB6E3C870B60C"
-			title: "Aplique sua especialização"
+			dependencies: ["5CEBCCED30B578DE"]
 			description: [
 				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
 				"Use Aard numa área com espaço. Leve o glifo correspondente para comparar o equipamento da escola com uma espada comum."
 				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+				"Teste a nova habilidade com a poção à mão e acumule oito nós para Domínio do ramo."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"witcher_rpg:item/spell_book/signs\"}}"
-			}
-			x: 12d
-			y: 4d
-			tasks: [
-				{
-					id: "2D883C098CBA2362"
-					type: "jornada:classe"
-					title: "Invista em 4 nós deste ramo"
-					class_key: "witcher_signs"
-					nodes: 4
+			id: "74FBB6E3C870B60C"
+			rewards: [{
+				id: "7554918B5D833ACB"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:swiftness"
+					}
 				}
-			]
-			rewards: [
-				{
-					id: "7554918B5D833ACB"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-				{
-					id: "7905622026E8F878"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"5CEBCCED30B578DE"
-			]
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "witcher_signs"
+				id: "2D883C098CBA2362"
+				nodes: 4
+				title: "Invista em 4 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Aplique sua especialização"
+			x: 12.0d
+			y: 4.0d
 		}
 		{
-			id: "723F06AA3C783705"
-			title: "Domínio do ramo"
+			dependencies: ["74FBB6E3C870B60C"]
 			description: [
 				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
 				"Sinais de controle com espada Witcher. Escolha um sinal para a situação e guarde a opção defensiva quando estiver cercado."
 				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+				"Use os níveis para reparar ou encantar na bigorna. Complete as linhas de arma e traje antes de Pronto para a expedição."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"witcher_rpg:item/spell_book/signs\"}}"
-			}
-			x: 16d
-			y: 4d
-			tasks: [
-				{
-					id: "7718F0A16061A323"
-					type: "jornada:classe"
-					title: "Invista em 8 nós deste ramo"
-					class_key: "witcher_signs"
-					nodes: 8
-				}
-			]
-			rewards: [
-				{
-					id: "056B2D59EF8D0B27"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "7012706928B5F124"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 6
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"74FBB6E3C870B60C"
-			]
+			id: "723F06AA3C783705"
+			rewards: [{
+				count: 4
+				id: "056B2D59EF8D0B27"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "witcher_signs"
+				id: "7718F0A16061A323"
+				nodes: 8
+				title: "Invista em 8 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Domínio do ramo"
+			x: 16.0d
+			y: 4.0d
 		}
 		{
-			id: "7B14EE415FF84FE4"
-			title: "Arma intermediária · Silver Witcher Sword"
-			icon: "witcher_rpg:silver_witcher_sword"
-			x: 8d
-			y: -4d
+			dependencies: ["537DCF57CA94760A"]
 			description: [
 				"Na receita, separe Hardened Leather. Veja as quantidades exatas no JEI."
 				"Sinais de controle com espada Witcher. Escolha um sinal para a situação e guarde a opção defensiva quando estiver cercado."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Reserve os níveis para a próxima arma, Diamond Witcher Sword, e confira o que reaproveitar da atual no JEI."
 			]
+			icon: {
+				Count: 1
+				id: "witcher_rpg:silver_witcher_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7B14EE415FF84FE4"
+			rewards: [{
+				count: 2
+				id: "7DA615E2D0EF881A"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7104DBB9EB72F8A7"
-					type: "jornada:classe"
 					class_key: "witcher_signs"
+					id: "7104DBB9EB72F8A7"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "795DE3DD28996FD8"
-					type: "item"
-					item: "witcher_rpg:silver_witcher_sword"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7DA615E2D0EF881A"
+					id: "795DE3DD28996FD8"
+					item: {
+						Count: 1
+						id: "witcher_rpg:silver_witcher_sword"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"537DCF57CA94760A"
-			]
+			title: "Arma intermediária · Silver Witcher Sword"
+			x: 8.0d
+			y: -4.0d
 		}
 		{
-			id: "73D282DD5FCA2010"
-			title: "Arma intermediária · Diamond Witcher Sword"
-			icon: "witcher_rpg:diamond_witcher_sword"
-			x: 12d
-			y: -4d
+			dependencies: ["7B14EE415FF84FE4"]
 			description: [
 				"Na receita, separe Hardened Leather, Diamond. Veja as quantidades exatas no JEI."
 				"Sinais de controle com espada Witcher. Escolha um sinal para a situação e guarde a opção defensiva quando estiver cercado."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Reserve o ouro para a liga de netherita. Guarde a arma-base e reúna os detritos e o molde para Netherite Witcher Sword."
 			]
+			icon: {
+				Count: 1
+				id: "witcher_rpg:diamond_witcher_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "73D282DD5FCA2010"
+			rewards: [{
+				count: 2
+				id: "77CB90C3B67D37E3"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7467ED692E88AB0E"
-					type: "jornada:classe"
 					class_key: "witcher_signs"
+					id: "7467ED692E88AB0E"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "3E6964F6C2D97048"
-					type: "item"
-					item: "witcher_rpg:diamond_witcher_sword"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "77CB90C3B67D37E3"
+					id: "3E6964F6C2D97048"
+					item: {
+						Count: 1
+						id: "witcher_rpg:diamond_witcher_sword"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:bread"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"7B14EE415FF84FE4"
-			]
+			title: "Arma intermediária · Diamond Witcher Sword"
+			x: 12.0d
+			y: -4.0d
 		}
 		{
-			id: "07A2F41F3C17AECF"
-			title: "Arma final · Netherite Witcher Sword"
-			icon: "witcher_rpg:netherite_witcher_sword"
-			x: 16d
-			y: -4d
+			dependencies: ["73D282DD5FCA2010"]
 			description: [
 				"Na bancada de ferraria, use Diamond Witcher Sword, Netherite upgrade smithing template, Netherite ingot."
 				"Sinais de controle com espada Witcher. Escolha um sinal para a situação e guarde a opção defensiva quando estiver cercado."
 				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+				"Guarde os níveis para manutenção da arma final e compare-a com a alternativa antes de sair para uma arena."
 			]
+			icon: {
+				Count: 1
+				id: "witcher_rpg:netherite_witcher_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "07A2F41F3C17AECF"
+			rewards: [{
+				count: 3
+				id: "7E8D7725EB0BE59B"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "2F6EB57FD85081C7"
-					type: "jornada:classe"
 					class_key: "witcher_signs"
+					id: "2F6EB57FD85081C7"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "74BAA0051FA5E3D1"
-					type: "item"
-					item: "witcher_rpg:netherite_witcher_sword"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7E8D7725EB0BE59B"
+					id: "74BAA0051FA5E3D1"
+					item: {
+						Count: 1
+						id: "witcher_rpg:netherite_witcher_sword"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:bread"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"73D282DD5FCA2010"
-			]
+			title: "Arma final · Netherite Witcher Sword"
+			x: 16.0d
+			y: -4.0d
 		}
 		{
-			id: "4ACD2874F78121BF"
-			title: "Traje inicial · Kaer Morhen Suit"
-			icon: "witcher_rpg:witcher_chest"
-			x: 4d
-			y: 0d
+			dependencies: ["740585B335B224E8"]
 			description: [
 				"Na receita, separe Leather, Hardened Leather. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Kaer Morhen Band · Kaer Morhen Suit · Kaer Morhen Pants · Kaer Morhen Boots."
+				"Separe o material do prêmio para começar uma peça de Griffin Suit. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "witcher_rpg:witcher_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4ACD2874F78121BF"
+			rewards: [{
+				id: "79E05E80986FCDD7"
+				item: "minecraft:string"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "3120443B4114C596"
-					type: "jornada:classe"
 					class_key: "witcher_signs"
+					id: "3120443B4114C596"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "4ED911D87EBEFEEB"
+					item: {
+						Count: 1
+						id: "witcher_rpg:witcher_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:witcher_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "13F48FD8F6C6A7EE"
+					item: {
+						Count: 1
+						id: "witcher_rpg:witcher_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:witcher_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "18ED396A36291B27"
+					item: {
+						Count: 1
+						id: "witcher_rpg:witcher_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:witcher_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "70595E082546F2F5"
+					item: {
+						Count: 1
+						id: "witcher_rpg:witcher_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:witcher_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "79E05E80986FCDD7"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"740585B335B224E8"
-			]
+			title: "Traje inicial · Kaer Morhen Suit"
+			x: 4.0d
+			y: 0.0d
 		}
 		{
-			id: "1799638398A439FA"
-			title: "Traje de progressão · Griffin Suit"
-			icon: "witcher_rpg:griffin_chest"
-			x: 8d
-			y: 0d
+			dependencies: ["4ACD2874F78121BF"]
 			description: [
 				"Na receita, separe Silver Ingot, Leather. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Griffin Band · Griffin Suit · Griffin Pants · Griffin Boots."
+				"Use o lingote em uma das quatro peças de Enhanced Griffin Suit. As outras barras e os diagramas ainda precisam ser reunidos."
 			]
+			icon: {
+				Count: 1
+				id: "witcher_rpg:griffin_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1799638398A439FA"
+			rewards: [{
+				id: "71C4F4EFA7C62579"
+				item: "witcher_rpg:silver_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "726E127D767CB0FE"
-					type: "jornada:classe"
 					class_key: "witcher_signs"
+					id: "726E127D767CB0FE"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "7447AAC9015EAB44"
+					item: {
+						Count: 1
+						id: "witcher_rpg:griffin_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:griffin_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7675BBB4800F2CAA"
+					item: {
+						Count: 1
+						id: "witcher_rpg:griffin_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:griffin_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "78D056725888343D"
+					item: {
+						Count: 1
+						id: "witcher_rpg:griffin_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:griffin_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "0E7548ABB54A35E4"
+					item: {
+						Count: 1
+						id: "witcher_rpg:griffin_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:griffin_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "71C4F4EFA7C62579"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"4ACD2874F78121BF"
-			]
+			title: "Traje de progressão · Griffin Suit"
+			x: 8.0d
+			y: 0.0d
 		}
 		{
-			id: "7411D6D9B20F0952"
-			title: "Traje de progressão · Enhanced Griffin Suit"
-			icon: "witcher_rpg:enhanced_griffin_chest"
-			x: 12d
-			y: 0d
+			dependencies: ["1799638398A439FA"]
 			description: [
 				"Na bancada de ferraria, use Griffin Suit, Smithing Template, Silver Ingot."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Enhanced Griffin Band · Enhanced Griffin Suit · Enhanced Griffin Pants · Enhanced Griffin Boots."
+				"Use o lingote em uma das quatro peças de Superior Griffin Suit. As outras barras e os diagramas ainda precisam ser reunidos."
 			]
+			icon: {
+				Count: 1
+				id: "witcher_rpg:enhanced_griffin_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7411D6D9B20F0952"
+			rewards: [{
+				id: "75EA83019FF778D3"
+				item: "witcher_rpg:meteorite_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "0B73E8B1A38D4B0E"
-					type: "jornada:classe"
 					class_key: "witcher_signs"
+					id: "0B73E8B1A38D4B0E"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "04E0A512FCE432C4"
+					item: {
+						Count: 1
+						id: "witcher_rpg:enhanced_griffin_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:enhanced_griffin_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "348B24AFBDF5C70A"
+					item: {
+						Count: 1
+						id: "witcher_rpg:enhanced_griffin_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:enhanced_griffin_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7914E7472DA2639F"
+					item: {
+						Count: 1
+						id: "witcher_rpg:enhanced_griffin_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:enhanced_griffin_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "73EC8B725DBA6A41"
+					item: {
+						Count: 1
+						id: "witcher_rpg:enhanced_griffin_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:enhanced_griffin_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "75EA83019FF778D3"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"1799638398A439FA"
-			]
+			title: "Traje de progressão · Enhanced Griffin Suit"
+			x: 12.0d
+			y: 0.0d
 		}
 		{
-			id: "4CE7415FFAFF67EA"
-			title: "Traje de progressão · Superior Griffin Suit"
-			icon: "witcher_rpg:superior_griffin_chest"
-			x: 16d
-			y: 0d
+			dependencies: ["7411D6D9B20F0952"]
 			description: [
 				"Na bancada de ferraria, use Enhanced Griffin Suit, Smithing Template, Meteorite Ingot."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Superior Griffin Band · Superior Griffin Suit · Superior Griffin Pants · Superior Griffin Boots."
+				"Reserve o lingote como parte da liga de Mastercrafted Griffin Suit. Fabrique a liga e obtenha os diagramas para completar o conjunto."
 			]
+			icon: {
+				Count: 1
+				id: "witcher_rpg:superior_griffin_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4CE7415FFAFF67EA"
+			rewards: [{
+				id: "4EB1418CCAB05FF0"
+				item: "witcher_rpg:meteorite_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "4897887BE5A6CEA7"
-					type: "jornada:classe"
 					class_key: "witcher_signs"
+					id: "4897887BE5A6CEA7"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "6BD79A6C5A9E41B0"
+					item: {
+						Count: 1
+						id: "witcher_rpg:superior_griffin_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:superior_griffin_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "2ACA787A89A24391"
+					item: {
+						Count: 1
+						id: "witcher_rpg:superior_griffin_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:superior_griffin_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "2212E7CE6A06BD7F"
+					item: {
+						Count: 1
+						id: "witcher_rpg:superior_griffin_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:superior_griffin_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "72F74395DE7F1856"
+					item: {
+						Count: 1
+						id: "witcher_rpg:superior_griffin_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:superior_griffin_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "4EB1418CCAB05FF0"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7411D6D9B20F0952"
-			]
+			title: "Traje de progressão · Superior Griffin Suit"
+			x: 16.0d
+			y: 0.0d
 		}
 		{
-			id: "7F55A6EB6A13EE77"
-			title: "Traje de progressão · Mastercrafted Griffin Suit"
-			icon: "witcher_rpg:mastercrafted_griffin_chest"
-			x: 20d
-			y: 0d
+			dependencies: ["4CE7415FFAFF67EA"]
 			description: [
 				"Na bancada de ferraria, use Superior Griffin Suit, Smithing Template, Meteorite Silver Ingot."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Mastercrafted Griffin Band · Mastercrafted Griffin Suit · Mastercrafted Griffin Pants · Mastercrafted Griffin Boots."
+				"Prepare as peças que já tem antes de montar Grandmaster Griffin Suit. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "witcher_rpg:mastercrafted_griffin_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7F55A6EB6A13EE77"
+			rewards: [{
+				count: 3
+				id: "7319813D8710690F"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "726C2325EE09A960"
-					type: "jornada:classe"
 					class_key: "witcher_signs"
+					id: "726C2325EE09A960"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "7111392812455A29"
+					item: {
+						Count: 1
+						id: "witcher_rpg:mastercrafted_griffin_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:mastercrafted_griffin_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7D207F837967EC61"
+					item: {
+						Count: 1
+						id: "witcher_rpg:mastercrafted_griffin_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:mastercrafted_griffin_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "773509C12BDBDF32"
+					item: {
+						Count: 1
+						id: "witcher_rpg:mastercrafted_griffin_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:mastercrafted_griffin_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7A369AE2D4A2DA6D"
+					item: {
+						Count: 1
+						id: "witcher_rpg:mastercrafted_griffin_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:mastercrafted_griffin_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "7319813D8710690F"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"4CE7415FFAFF67EA"
-			]
+			title: "Traje de progressão · Mastercrafted Griffin Suit"
+			x: 20.0d
+			y: 0.0d
 		}
 		{
-			id: "708BB510F3019D90"
-			title: "Traje final · Grandmaster Griffin Suit"
-			icon: "witcher_rpg:grandmaster_griffin_chest"
-			x: 24d
-			y: 0d
+			dependencies: ["7F55A6EB6A13EE77"]
 			description: [
 				"Na bancada de ferraria, use Mastercrafted Griffin Suit, Smithing Template, Dimeritium Ingot."
 				"Confira os bônus no item. Combine encantamentos de sobrevivência com os bônus próprios da classe, usando bigorna ou mesa de encantamentos."
 				"Peças • Grandmaster Griffin Band · Grandmaster Griffin Suit · Grandmaster Griffin Pants · Grandmaster Griffin Boots."
+				"Use a comida em um teste curto da proteção do conjunto. Combine a armadura com a arma final e oito nós para a última tarefa."
 			]
+			icon: {
+				Count: 1
+				id: "witcher_rpg:grandmaster_griffin_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "708BB510F3019D90"
+			rewards: [{
+				count: 3
+				id: "019DB7C62DCA6FFD"
+				item: "minecraft:golden_carrot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "708C3A4BD3FCAFF7"
-					type: "jornada:classe"
 					class_key: "witcher_signs"
+					id: "708C3A4BD3FCAFF7"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "2A9CB00D721EBDB2"
+					item: {
+						Count: 1
+						id: "witcher_rpg:grandmaster_griffin_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:grandmaster_griffin_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "72E0715E9F4C55BC"
+					item: {
+						Count: 1
+						id: "witcher_rpg:grandmaster_griffin_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:grandmaster_griffin_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7EEC615FB78612D4"
+					item: {
+						Count: 1
+						id: "witcher_rpg:grandmaster_griffin_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:grandmaster_griffin_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "104F7FFFDD6B2C55"
+					item: {
+						Count: 1
+						id: "witcher_rpg:grandmaster_griffin_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "witcher_rpg:grandmaster_griffin_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "019DB7C62DCA6FFD"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7F55A6EB6A13EE77"
-			]
+			title: "Traje final · Grandmaster Griffin Suit"
+			x: 24.0d
+			y: 0.0d
 		}
 		{
-			id: "7FC688B8C283D2ED"
-			title: "Prepare sua bolsa"
-			icon: "witcher_rpg:griffin_school_medallion"
-			x: 4d
-			y: 4d
+			dependencies: ["740585B335B224E8"]
 			description: [
 				"Separe os itens para esta especialização • Griffin School Medallion ×1 · Aard Glyph ×1."
 				"Leve o consumível ou equipamento indicado e organize um espaço livre para trocar de arma durante a luta."
 				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+				"Reserve o couro endurecido para uma espada da escola ou uma peça inicial. Leve o medalhão e a espada para o treino."
 			]
+			icon: "witcher_rpg:griffin_school_medallion"
+			id: "7FC688B8C283D2ED"
+			rewards: [{
+				id: "6F17B60B3E40D76C"
+				item: "more_rpg_classes:hardened_leather"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7278EE7380CEA57A"
-					type: "jornada:classe"
 					class_key: "witcher_signs"
+					id: "7278EE7380CEA57A"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "4323A8D0C5708733"
-					type: "item"
 					item: "witcher_rpg:griffin_school_medallion"
-					count: 1L
-					consume_items: false
+					type: "item"
 				}
 				{
+					consume_items: false
 					id: "0C6DECC2A40A10AB"
-					type: "item"
 					item: "witcher_rpg:aard_glyph"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "6F17B60B3E40D76C"
 					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"740585B335B224E8"
-			]
+			title: "Prepare sua bolsa"
+			x: 4.0d
+			y: 4.0d
 		}
 		{
-			id: "5CEBCCED30B578DE"
-			title: "Primeiro feitiço em campo"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"witcher_rpg:item/spell_book/signs\"}}"
-			}
-			x: 8d
-			y: 4d
-			description: [
-				"Use Aard numa área com espaço. Leve o glifo correspondente para comparar o equipamento da escola com uma espada comum."
-				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
-			]
-			tasks: [
-				{
-					id: "7557DCBE04BB5B5B"
-					type: "jornada:classe"
-					class_key: "witcher_signs"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "5173C5B70D9FD692"
-					type: "advancement"
-					advancement: "jornada:treino/witcher_signs"
-					title: "Lance o feitiço inicial"
-				}
-			]
-			rewards: [
-				{
-					id: "275A5A4ABD84868F"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"7FC688B8C283D2ED"
 				"537DCF57CA94760A"
 			]
+			description: [
+				"Use Aard numa área com espaço. Leve o glifo correspondente para comparar o equipamento da escola com uma espada comum."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+				"Faça um intervalo para recuperar a fome e leve a comida aos próximos treinos. A próxima missão da prática pede quatro nós."
+			]
+			id: "5CEBCCED30B578DE"
+			rewards: [{
+				count: 4
+				id: "275A5A4ABD84868F"
+				item: "minecraft:cooked_porkchop"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "witcher_signs"
+					id: "7557DCBE04BB5B5B"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
+				}
+				{
+					advancement: "jornada:treino/witcher_signs"
+					criterion: ""
+					id: "5173C5B70D9FD692"
+					title: "Lance o feitiço inicial"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro feitiço em campo"
+			x: 8.0d
+			y: 4.0d
 		}
 		{
-			id: "769070A7E26AFB12"
-			title: "Arma secundária · Meteorite Silver Witcher Sword"
-			icon: "witcher_rpg:meteorite_silver_witcher_sword"
-			x: 12d
-			y: -8d
+			dependencies: ["537DCF57CA94760A"]
 			description: [
 				"Na receita, separe Hardened Leather, Meteorite Silver Ingot. Veja as quantidades exatas no JEI."
 				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+				"Leve comida para comparar a alternativa com a arma principal em duas lutas curtas."
 			]
+			icon: {
+				Count: 1
+				id: "witcher_rpg:meteorite_silver_witcher_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "769070A7E26AFB12"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "01580555D227FC59"
+				item: "minecraft:cooked_mutton"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7E8C8689965C97D2"
-					type: "jornada:classe"
 					class_key: "witcher_signs"
+					id: "7E8C8689965C97D2"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "4D5C19399A116A88"
-					type: "item"
-					item: "witcher_rpg:meteorite_silver_witcher_sword"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "01580555D227FC59"
+					id: "4D5C19399A116A88"
+					item: {
+						Count: 1
+						id: "witcher_rpg:meteorite_silver_witcher_sword"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"537DCF57CA94760A"
-			]
-			optional: true
+			title: "Arma secundária · Meteorite Silver Witcher Sword"
+			x: 12.0d
+			y: -8.0d
 		}
 		{
-			id: "7126E1E8B3867F96"
-			title: "Joias e acessórios"
-			icon: "additional_rpg_jewelry:silver_sapphire_ring"
-			x: 8d
-			y: 8d
+			dependencies: ["7FC688B8C283D2ED"]
 			description: [
 				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
 				"Silver Sapphire Ring • Na receita, separe Silver Ingot, Safira. Veja as quantidades exatas no JEI."
 				"Silver Sapphire Necklace • Na receita, separe String, Silver Ingot, Safira. Veja as quantidades exatas no JEI."
+				"Equipe a joia no slot compatível dos Curios e compare os efeitos. A próxima etapa de variantes pede a arma final."
 			]
+			icon: "additional_rpg_jewelry:silver_sapphire_ring"
+			id: "7126E1E8B3867F96"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "4DCFFFE4D359D20E"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7C6C4D031FBCBF3D"
-					type: "jornada:classe"
 					class_key: "witcher_signs"
+					id: "7C6C4D031FBCBF3D"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7ED9640909AD3E47"
-					type: "item"
-					item: "additional_rpg_jewelry:silver_sapphire_ring"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "4DCFFFE4D359D20E"
+					id: "7ED9640909AD3E47"
+					item: "additional_rpg_jewelry:silver_sapphire_ring"
 					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"7FC688B8C283D2ED"
-			]
-			optional: true
+			title: "Joias e acessórios"
+			x: 8.0d
+			y: 8.0d
 		}
 		{
-			id: "3410314B70C74F44"
-			title: "Tesouros e variantes"
-			icon: "witcher_rpg:master_spell_book"
-			x: 16d
-			y: 8d
-			description: [
-				"Master Witcher Book • Na receita, separe Lapis lazuli, Book, Meteorite Silver Ingot, Dark Steel Ingot. Veja as quantidades exatas no JEI."
-				"Meteorite Witcher Sword • Na receita, separe Hardened Leather, Meteorite Ingot. Veja as quantidades exatas no JEI."
-				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
-			]
-			tasks: [
-				{
-					id: "7044BB7D8C53AAE1"
-					type: "jornada:classe"
-					class_key: "witcher_signs"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "49A7F0FC98359862"
-					type: "item"
-					item: "witcher_rpg:master_spell_book"
-					count: 1L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "12A8B1CA514248D9"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 2
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"7126E1E8B3867F96"
 				"07A2F41F3C17AECF"
 			]
-			optional: true
-		}
-		{
-			id: "7604EBD3B63733E4"
-			title: "Pronto para a expedição"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"witcher_rpg:item/spell_book/signs\"}}"
-			}
-			x: 28d
-			y: 4d
 			description: [
-				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
-				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Master Witcher Book • Na receita, separe Lapis lazuli, Book, Meteorite Silver Ingot, Dark Steel Ingot. Veja as quantidades exatas no JEI."
+				"Meteorite Witcher Sword • Na receita, separe Hardened Leather, Meteorite Ingot. Veja as quantidades exatas no JEI."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+				"Use os frascos para preparar consumíveis da sua próxima caçada. Compare as espadas contra alvos diferentes."
 			]
+			icon: "witcher_rpg:master_spell_book"
+			id: "3410314B70C74F44"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "12A8B1CA514248D9"
+				item: "minecraft:glass_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "793216A0EF48D1D8"
-					type: "jornada:classe"
 					class_key: "witcher_signs"
-					nodes: 8
-					title: "Desbloqueie 8 nós do ramo"
+					id: "7044BB7D8C53AAE1"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "79E99611E172DBDF"
-					type: "checkmark"
-					title: "Revise o equipamento e faça um teste de combate"
+					consume_items: false
+					id: "49A7F0FC98359862"
+					item: "witcher_rpg:master_spell_book"
+					type: "item"
 				}
 			]
-			rewards: [
-				{
-					id: "7A5E798D50098666"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "70C9B39F4A1F78FC"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-			]
+			title: "Tesouros e variantes"
+			x: 16.0d
+			y: 8.0d
+		}
+		{
 			dependencies: [
 				"07A2F41F3C17AECF"
 				"708BB510F3019D90"
 				"723F06AA3C783705"
 			]
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Leve a provisão para uma expedição ou arena ainda pendente e teste o conjunto completo com sua segunda configuração, se tiver uma."
+			]
+			id: "7604EBD3B63733E4"
 			optional: true
+			rewards: [{
+				id: "7A5E798D50098666"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:regeneration"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "witcher_signs"
+					id: "793216A0EF48D1D8"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+					type: "jornada:classe"
+				}
+				{
+					id: "79E99611E172DBDF"
+					title: "Revise o equipamento e faça um teste de combate"
+					type: "checkmark"
+				}
+			]
+			title: "Pronto para a expedição"
+			x: 28.0d
+			y: 4.0d
+		}
+		{
+			id: "7DDCA237BBDB1413"
+			title: "Preparação · Sinais de contenção"
+			icon: "minecraft:iron_ingot"
+			description: [
+				"Use controle para quebrar a formação inimiga e reserve um sinal defensivo para o recuo. Marque a volta antes de gastar os consumíveis da primeira saída."
+			]
+			x: 36
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"740585B335B224E8"
+			]
+			tasks: [
+				{
+					id: "52DB01AC99E881CF"
+					type: "jornada:classe"
+					class_key: "witcher_signs"
+					nodes: 1
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "0885E9D9DDB17C28"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 2
+					consume_items: false
+				}
+				{
+					id: "4070F2A15182C55A"
+					type: "item"
+					item: "minecraft:torch"
+					count: 6
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0354C970C0DCB07D"
+					type: "item"
+					item: "minecraft:cooked_chicken"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "77A8AF9D54A8E646"
+			title: "Patrulha · Sinais de contenção"
+			icon: "witcher_rpg:iron_witcher_sword"
+			description: [
+				"Use controle para quebrar a formação inimiga e reserve um sinal defensivo para o recuo. A patrulha registra os abates da equipe. O resgate depende dos nós do seu próprio ramo."
+			]
+			x: 36
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"5CEBCCED30B578DE"
+				"7DDCA237BBDB1413"
+			]
+			tasks: [
+				{
+					id: "76025EC9430F5045"
+					type: "jornada:classe"
+					class_key: "witcher_signs"
+					nodes: 4
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "382402526B1BCF4E"
+					type: "item"
+					item: "witcher_rpg:iron_witcher_sword"
+					count: 1
+					consume_items: false
+				}
+				{
+					id: "222C4FE314D6969E"
+					type: "kill"
+					entity: "minecraft:witch"
+					value: 6
+				}
+			]
+			rewards: [
+				{
+					id: "683B66B70F762B41"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:regeneration"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "520ACE90C6753254"
+			title: "Expedição em grupo · Sinais de contenção"
+			icon: "minecraft:golden_carrot"
+			description: [
+				"Use controle para quebrar a formação inimiga e reserve um sinal defensivo para o recuo. Prepare uma segunda expedição com outra formação de aliados. Use o prêmio para manter o arsenal, a cura ou a munição da sua função."
+			]
+			x: 36
+			y: 1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"77A8AF9D54A8E646"
+				"723F06AA3C783705"
+				"4F6C017428829C8D"
+			]
+			tasks: [
+				{
+					id: "35C1128520D20708"
+					type: "jornada:classe"
+					class_key: "witcher_signs"
+					nodes: 8
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "5D09CA343C62C21D"
+					type: "kill"
+					entity: "minecraft:witch"
+					value: 10
+				}
+				{
+					id: "077086048AA4AEC3"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0A737B5672C07A6F"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "1F63772A6EF9AE10"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:regeneration"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
 		}
 	]
-	default_quest_shape: "square"
+	tags: ["jornada_witcher_signs"]
+	title: "Witcher · Sinais"
 }

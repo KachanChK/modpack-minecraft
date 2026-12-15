@@ -1,812 +1,1043 @@
 {
-	id: "7C8D345099890CF2"
-	group: "7CF3FC8480127E2A"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
 	filename: "classe_forcemaster"
-	title: "Mestre da força"
-	tags: [
-		"jornada_forcemaster"
-	]
-	icon: {
-		id: "spell_engine:spell_book"
-		tag: "{spell_engine:{item_model:\"forcemaster_rpg:item/spell_book/forcemaster\"}}"
-	}
+	group: "7CF3FC8480127E2A"
+	id: "7C8D345099890CF2"
 	order_index: 15
+	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "7E76ADE0DEC3157C"
-			title: "Primeiro ponto"
 			description: [
 				"Manoplas e esquiva curta. Use a mobilidade para alcançar o flanco sem disputar o alcance de inimigos maiores."
 				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
 				"Rota de armas • Wooden Knuckle → Iron Knuckle → Diamond Knuckle → Netherite Knuckle."
 				"Guarde o livro de Mestre da força nos Curios. O primeiro feitiço do livro é stonehand."
+				"Equipe o livro nos Curios e use os insumos na primeira arma ou na bolsa. Siga primeiro por Arma inicial."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"forcemaster_rpg:item/spell_book/forcemaster\"}}"
-			}
-			x: 0d
-			y: 0d
-			tasks: [
-				{
-					id: "5E73383C80E05F92"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "forcemaster"
-					nodes: 1
-				}
-			]
-			rewards: [
-				{
-					id: "64DAAB050BF3C674"
-					type: "item"
-					item: "minecraft:iron_ingot"
-					count: 3
-					team_reward: false
-				}
-			]
+			id: "7E76ADE0DEC3157C"
+			rewards: [{
+				count: 3
+				id: "64DAAB050BF3C674"
+				item: "minecraft:oak_planks"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "forcemaster"
+				id: "5E73383C80E05F92"
+				nodes: 1
+				title: "Invista no quadrado inicial"
+				type: "jornada:classe"
+			}]
+			title: "Primeiro ponto"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "315690D646481EC6"
-			title: "Arma intermediária · Iron Knuckle"
+			dependencies: ["0EA86AC3BFF04689"]
 			description: [
 				"Na receita, separe Gold ingot, Iron ingot. Veja as quantidades exatas no JEI."
 				"Manoplas e esquiva curta. Use a mobilidade para alcançar o flanco sem disputar o alcance de inimigos maiores."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Diamond Knuckle. O JEI mostra os outros ingredientes e as opções da receita."
 			]
-			icon: "forcemaster_rpg:iron_knuckle"
-			x: 8d
-			y: -4d
-			tasks: [
-				{
-					id: "7122D2E2EAE817D7"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "forcemaster"
-					nodes: 1
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:iron_knuckle"
+				tag: {
+					Damage: 0
 				}
-				{
-					id: "05E34DBF399776C0"
-					type: "item"
-					item: "forcemaster_rpg:iron_knuckle"
-					count: 1L
-					consume_items: false
-				}
-			]
+			}
+			id: "315690D646481EC6"
 			rewards: [
+				{
+					id: "48FBF97AB7F1D558"
+					item: "minecraft:amethyst_shard"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "6B3DD4B1B36AB0E2"
 					type: "xp"
-					xp: 25
-				}
-				{
-					id: "48FBF97AB7F1D558"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-				{
-					id: "78C12B6C422362EC"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
+					xp: 15
 				}
 			]
-			dependencies: [
-				"0EA86AC3BFF04689"
+			tasks: [
+				{
+					class_key: "forcemaster"
+					id: "7122D2E2EAE817D7"
+					nodes: 1
+					title: "Invista no quadrado inicial"
+					type: "jornada:classe"
+				}
+				{
+					consume_items: false
+					id: "05E34DBF399776C0"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:iron_knuckle"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
 			]
+			title: "Arma intermediária · Iron Knuckle"
+			x: 8.0d
+			y: -4.0d
 		}
 		{
-			id: "7C06537AC0985933"
-			title: "Aplique sua especialização"
+			dependencies: ["58989EF4D3B7C19F"]
 			description: [
 				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
 				"Use Stonehand num inimigo já ao alcance das manoplas. Tire a pressão com uma esquiva lateral antes de repetir."
 				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+				"Teste a nova habilidade com a poção à mão e acumule oito nós para Domínio do ramo."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"forcemaster_rpg:item/spell_book/forcemaster\"}}"
-			}
-			x: 12d
-			y: 4d
-			tasks: [
-				{
-					id: "7E39A05C55BFBB89"
-					type: "jornada:classe"
-					title: "Invista em 4 nós deste ramo"
-					class_key: "forcemaster"
-					nodes: 4
+			id: "7C06537AC0985933"
+			rewards: [{
+				id: "2AE5A5C7987AC6D2"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:swiftness"
+					}
 				}
-			]
-			rewards: [
-				{
-					id: "2AE5A5C7987AC6D2"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-				{
-					id: "0244F148E03F68EE"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"58989EF4D3B7C19F"
-			]
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "forcemaster"
+				id: "7E39A05C55BFBB89"
+				nodes: 4
+				title: "Invista em 4 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Aplique sua especialização"
+			x: 12.0d
+			y: 4.0d
 		}
 		{
-			id: "2D8D57F8934D82DA"
-			title: "Domínio do ramo"
+			dependencies: ["7C06537AC0985933"]
 			description: [
 				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
 				"Manoplas e esquiva curta. Use a mobilidade para alcançar o flanco sem disputar o alcance de inimigos maiores."
 				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+				"Use os níveis para reparar ou encantar na bigorna. Complete as linhas de arma e traje antes de Pronto para a expedição."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"forcemaster_rpg:item/spell_book/forcemaster\"}}"
-			}
-			x: 16d
-			y: 4d
-			tasks: [
-				{
-					id: "0E34158224A0789E"
-					type: "jornada:classe"
-					title: "Invista em 8 nós deste ramo"
-					class_key: "forcemaster"
-					nodes: 8
-				}
-			]
-			rewards: [
-				{
-					id: "7C874E2754914658"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "7D63E20016131B86"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 6
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7C06537AC0985933"
-			]
+			id: "2D8D57F8934D82DA"
+			rewards: [{
+				count: 4
+				id: "7C874E2754914658"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "forcemaster"
+				id: "0E34158224A0789E"
+				nodes: 8
+				title: "Invista em 8 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Domínio do ramo"
+			x: 16.0d
+			y: 4.0d
 		}
 		{
-			id: "0EA86AC3BFF04689"
-			title: "Arma inicial · Wooden Knuckle"
-			icon: "forcemaster_rpg:wooden_knuckle"
-			x: 4d
-			y: -4d
+			dependencies: ["7E76ADE0DEC3157C"]
 			description: [
 				"Veja no JEI a bancada e os reagentes exigidos para esta versão do equipamento."
 				"Manoplas e esquiva curta. Use a mobilidade para alcançar o flanco sem disputar o alcance de inimigos maiores."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Iron Knuckle. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:wooden_knuckle"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0EA86AC3BFF04689"
+			rewards: [{
+				id: "7FE1C3D85F31880F"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "00D530E7F30D277E"
-					type: "jornada:classe"
 					class_key: "forcemaster"
+					id: "00D530E7F30D277E"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "4EEFA785A9501320"
-					type: "item"
-					item: "forcemaster_rpg:wooden_knuckle"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7FE1C3D85F31880F"
+					id: "4EEFA785A9501320"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:wooden_knuckle"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:bread"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"7E76ADE0DEC3157C"
-			]
+			title: "Arma inicial · Wooden Knuckle"
+			x: 4.0d
+			y: -4.0d
 		}
 		{
-			id: "74EFAABCFA64F54E"
-			title: "Arma intermediária · Diamond Knuckle"
-			icon: "forcemaster_rpg:diamond_knuckle"
-			x: 12d
-			y: -4d
+			dependencies: ["315690D646481EC6"]
 			description: [
 				"Na receita, separe Diamond, Gold ingot, Amethyst shard. Veja as quantidades exatas no JEI."
 				"Manoplas e esquiva curta. Use a mobilidade para alcançar o flanco sem disputar o alcance de inimigos maiores."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Reserve o ouro para a liga de netherita. Guarde a arma-base e reúna os detritos e o molde para Netherite Knuckle."
 			]
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:diamond_knuckle"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "74EFAABCFA64F54E"
+			rewards: [{
+				count: 2
+				id: "7E5C2B6AA6F81F1E"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7FFF11A2590947FE"
-					type: "jornada:classe"
 					class_key: "forcemaster"
+					id: "7FFF11A2590947FE"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "412727BF821149E3"
-					type: "item"
-					item: "forcemaster_rpg:diamond_knuckle"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7E5C2B6AA6F81F1E"
+					id: "412727BF821149E3"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:diamond_knuckle"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:bread"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"315690D646481EC6"
-			]
+			title: "Arma intermediária · Diamond Knuckle"
+			x: 12.0d
+			y: -4.0d
 		}
 		{
-			id: "06E5F1F23637EC39"
-			title: "Arma final · Netherite Knuckle"
-			icon: "forcemaster_rpg:netherite_knuckle"
-			x: 16d
-			y: -4d
+			dependencies: ["74EFAABCFA64F54E"]
 			description: [
 				"Na bancada de ferraria, use Diamond Knuckle, Netherite upgrade smithing template, Netherite ingot."
 				"Manoplas e esquiva curta. Use a mobilidade para alcançar o flanco sem disputar o alcance de inimigos maiores."
 				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+				"Guarde os níveis para manutenção da arma final e compare-a com a alternativa antes de sair para uma arena."
 			]
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:netherite_knuckle"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "06E5F1F23637EC39"
+			rewards: [{
+				count: 3
+				id: "3B8DDC582703E689"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7A0432ABC740F585"
-					type: "jornada:classe"
 					class_key: "forcemaster"
+					id: "7A0432ABC740F585"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "798874F29DB7CF96"
-					type: "item"
-					item: "forcemaster_rpg:netherite_knuckle"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "3B8DDC582703E689"
+					id: "798874F29DB7CF96"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:netherite_knuckle"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:bread"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"74EFAABCFA64F54E"
-			]
+			title: "Arma final · Netherite Knuckle"
+			x: 16.0d
+			y: -4.0d
 		}
 		{
-			id: "672C95C9809B9556"
-			title: "Traje inicial · Oriene Suit"
-			icon: "forcemaster_rpg:oriene_chest"
-			x: 4d
-			y: 0d
+			dependencies: ["7E76ADE0DEC3157C"]
 			description: [
 				"Na receita, separe Cobblestone, Leather. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Oriene Band · Oriene Suit · Oriene Pants · Oriene Boots."
+				"Separe o material do prêmio para começar uma peça de Phasleb Suit. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:oriene_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "672C95C9809B9556"
+			rewards: [{
+				count: 2
+				id: "71D45F8BD336BD76"
+				item: "minecraft:leather"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "079E212B8694C084"
-					type: "jornada:classe"
 					class_key: "forcemaster"
+					id: "079E212B8694C084"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "48E055D6F2289A63"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:oriene_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:oriene_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7B90B1E9B3E8685D"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:oriene_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:oriene_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "73EF48DEF98B148C"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:oriene_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:oriene_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "375EDB600CFCA4F8"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:oriene_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:oriene_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "71D45F8BD336BD76"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7E76ADE0DEC3157C"
-			]
+			title: "Traje inicial · Oriene Suit"
+			x: 4.0d
+			y: 0.0d
 		}
 		{
-			id: "779C5CAAD0B0FE1B"
-			title: "Traje de progressão · Phasleb Suit"
-			icon: "forcemaster_rpg:phasleb_chest"
-			x: 8d
-			y: 0d
+			dependencies: ["672C95C9809B9556"]
 			description: [
 				"Na receita, separe Leather, Amethyst shard, Gold ingot. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Phasleb Headdress · Phasleb Suit · Phasleb Pants · Phasleb Boots."
+				"Prepare as peças que já tem antes de montar Aken Suit. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:phasleb_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "779C5CAAD0B0FE1B"
+			rewards: [{
+				count: 3
+				id: "72D498D982088251"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7AC734C7B21033D7"
-					type: "jornada:classe"
 					class_key: "forcemaster"
+					id: "7AC734C7B21033D7"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "1F5200632CC2829A"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:phasleb_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:phasleb_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "71EBC06FB3B88787"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:phasleb_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:phasleb_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "44F60372BA4DC706"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:phasleb_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:phasleb_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "785948FEF924308D"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:phasleb_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:phasleb_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "72D498D982088251"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"672C95C9809B9556"
-			]
+			title: "Traje de progressão · Phasleb Suit"
+			x: 8.0d
+			y: 0.0d
 		}
 		{
-			id: "71FDE4AF53A89D55"
-			title: "Traje de progressão · Aken Suit"
-			icon: "forcemaster_rpg:aken_chest"
-			x: 12d
-			y: 0d
+			dependencies: ["779C5CAAD0B0FE1B"]
 			description: [
 				"Na bancada de ferraria, use Phasleb Suit, Netherite upgrade smithing template, Netherite ingot."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Aken Headdress · Aken Suit · Aken Pants · Aken Boots."
+				"Prepare as peças que já tem antes de montar Billporon Suit. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:aken_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "71FDE4AF53A89D55"
+			rewards: [{
+				count: 3
+				id: "7F0E3FE1607A3ECB"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7D39C46CD05455B2"
-					type: "jornada:classe"
 					class_key: "forcemaster"
+					id: "7D39C46CD05455B2"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "3196B1122AF268D4"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:aken_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:aken_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "4B28600289C7CD4A"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:aken_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:aken_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "76F6F21E0BEE9E54"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:aken_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:aken_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7FDE6513A90E421A"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:aken_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:aken_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "7F0E3FE1607A3ECB"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"779C5CAAD0B0FE1B"
-			]
+			title: "Traje de progressão · Aken Suit"
+			x: 12.0d
+			y: 0.0d
 		}
 		{
-			id: "5AD1AB4F836135C6"
-			title: "Traje final · Billporon Suit"
-			icon: "forcemaster_rpg:billporon_chest"
-			x: 16d
-			y: 0d
+			dependencies: ["71FDE4AF53A89D55"]
 			description: [
 				"Na bancada de ferraria, use Phasleb Suit, Modelo de Ferraria, Ascetic's Lost Crystal."
 				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
 				"Peças • Billporon Headdress · Billporon Suit · Billporon Pants · Billporon Boots."
+				"Use a comida em um teste curto da proteção do conjunto. Combine a armadura com a arma final e oito nós para a última tarefa."
 			]
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:billporon_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5AD1AB4F836135C6"
+			rewards: [{
+				count: 3
+				id: "7B4959264E2E5166"
+				item: "minecraft:golden_carrot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "71963F79B894A724"
-					type: "jornada:classe"
 					class_key: "forcemaster"
+					id: "71963F79B894A724"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "302288A954308AC1"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:billporon_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:billporon_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "707645E190620E62"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:billporon_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:billporon_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "709262728A9438AA"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:billporon_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:billporon_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7512BF153473D298"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:billporon_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "forcemaster_rpg:billporon_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "7B4959264E2E5166"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"71FDE4AF53A89D55"
-			]
+			title: "Traje final · Billporon Suit"
+			x: 16.0d
+			y: 0.0d
 		}
 		{
-			id: "7646B6C3257B2D96"
-			title: "Prepare sua bolsa"
-			icon: "minecraft:cooked_beef"
-			x: 4d
-			y: 4d
+			dependencies: ["7E76ADE0DEC3157C"]
 			description: [
 				"Separe os itens para esta especialização • Cooked beef ×4 · Leather ×4."
 				"Leve o consumível ou equipamento indicado e organize um espaço livre para trocar de arma durante a luta."
 				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+				"Marque um local com recuo para o primeiro combate. Leve a arma intermediária e os suprimentos da bolsa."
 			]
+			icon: "minecraft:cooked_beef"
+			id: "7646B6C3257B2D96"
+			rewards: [{
+				count: 6
+				id: "7FAC9F0D2BCE8A72"
+				item: "minecraft:torch"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "37026769893BD09E"
-					type: "jornada:classe"
 					class_key: "forcemaster"
+					id: "37026769893BD09E"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
+					count: 4L
 					id: "79E0AE91CF606D73"
-					type: "item"
 					item: "minecraft:cooked_beef"
-					count: 4L
-					consume_items: false
+					type: "item"
 				}
 				{
+					consume_items: false
+					count: 4L
 					id: "4BD04C909CE4AAFF"
-					type: "item"
 					item: "minecraft:leather"
-					count: 4L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7FAC9F0D2BCE8A72"
 					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"7E76ADE0DEC3157C"
-			]
+			title: "Prepare sua bolsa"
+			x: 4.0d
+			y: 4.0d
 		}
 		{
-			id: "58989EF4D3B7C19F"
-			title: "Primeiro feitiço em campo"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"forcemaster_rpg:item/spell_book/forcemaster\"}}"
-			}
-			x: 8d
-			y: 4d
-			description: [
-				"Use Stonehand num inimigo já ao alcance das manoplas. Tire a pressão com uma esquiva lateral antes de repetir."
-				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
-			]
-			tasks: [
-				{
-					id: "73B21D9CF3B6825A"
-					type: "jornada:classe"
-					class_key: "forcemaster"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "78FAA87892FCC5BD"
-					type: "advancement"
-					advancement: "jornada:treino/forcemaster"
-					title: "Lance o feitiço inicial"
-				}
-			]
-			rewards: [
-				{
-					id: "7FEE90ABA227FAA9"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"7646B6C3257B2D96"
 				"315690D646481EC6"
 			]
+			description: [
+				"Use Stonehand num inimigo já ao alcance das manoplas. Tire a pressão com uma esquiva lateral antes de repetir."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+				"Faça um intervalo para recuperar a fome e leve a comida aos próximos treinos. A próxima missão da prática pede quatro nós."
+			]
+			id: "58989EF4D3B7C19F"
+			rewards: [{
+				count: 4
+				id: "7FEE90ABA227FAA9"
+				item: "minecraft:cooked_porkchop"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "forcemaster"
+					id: "73B21D9CF3B6825A"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
+				}
+				{
+					advancement: "jornada:treino/forcemaster"
+					criterion: ""
+					id: "78FAA87892FCC5BD"
+					title: "Lance o feitiço inicial"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro feitiço em campo"
+			x: 8.0d
+			y: 4.0d
 		}
 		{
-			id: "7FC13F4B22BC3893"
-			title: "Arma secundária · Gold Knuckle"
-			icon: "forcemaster_rpg:golden_knuckle"
-			x: 12d
-			y: -8d
+			dependencies: ["315690D646481EC6"]
 			description: [
 				"Na receita, separe Gold ingot. Veja as quantidades exatas no JEI."
 				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+				"Leve comida para comparar a alternativa com a arma principal em duas lutas curtas."
 			]
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:golden_knuckle"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7FC13F4B22BC3893"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "736F2AE77643C799"
+				item: "minecraft:cooked_mutton"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "389034684C3CEFB7"
-					type: "jornada:classe"
 					class_key: "forcemaster"
+					id: "389034684C3CEFB7"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7BF6C901252D87B5"
-					type: "item"
-					item: "forcemaster_rpg:golden_knuckle"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "736F2AE77643C799"
+					id: "7BF6C901252D87B5"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:golden_knuckle"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"315690D646481EC6"
-			]
-			optional: true
+			title: "Arma secundária · Gold Knuckle"
+			x: 12.0d
+			y: -8.0d
 		}
 		{
-			id: "795750F282DF631A"
-			title: "Joias e acessórios"
-			icon: "jewelry:ruby_ring"
-			x: 8d
-			y: 8d
+			dependencies: ["7646B6C3257B2D96"]
 			description: [
 				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
 				"Anel de rubi • Na receita, separe Rubi, Gold ingot. Veja as quantidades exatas no JEI."
 				"Colar de citrino • Na receita, separe Citrino, Gold ingot, String. Veja as quantidades exatas no JEI."
+				"Equipe a joia no slot compatível dos Curios e compare os efeitos. A próxima etapa de variantes pede a arma final."
 			]
+			icon: "jewelry:ruby_ring"
+			id: "795750F282DF631A"
+			optional: true
+			rewards: [{
+				id: "3DCB0D56271458B9"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7122AB467747C7A5"
-					type: "jornada:classe"
 					class_key: "forcemaster"
+					id: "7122AB467747C7A5"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "755447C691407F6E"
-					type: "item"
-					item: "jewelry:ruby_ring"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "3DCB0D56271458B9"
+					id: "755447C691407F6E"
+					item: "jewelry:ruby_ring"
 					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"7646B6C3257B2D96"
-			]
-			optional: true
+			title: "Joias e acessórios"
+			x: 8.0d
+			y: 8.0d
 		}
 		{
-			id: "707F5A52857E41D9"
-			title: "Tesouros e variantes"
-			icon: "minecraft:amethyst_shard"
-			x: 16d
-			y: 8d
-			description: [
-				"ᛈᛦᛋ • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
-				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
-			]
-			tasks: [
-				{
-					id: "72CBA94472B6166C"
-					type: "jornada:classe"
-					class_key: "forcemaster"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "197AE9CF52902698"
-					type: "checkmark"
-					title: "Escolha uma alternativa depois de consultar o JEI"
-				}
-			]
-			rewards: [
-				{
-					id: "2938B9E996309F2F"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 2
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"795750F282DF631A"
 				"06E5F1F23637EC39"
 			]
-			optional: true
-		}
-		{
-			id: "714B27AE1F5824EE"
-			title: "Pronto para a expedição"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"forcemaster_rpg:item/spell_book/forcemaster\"}}"
-			}
-			x: 20d
-			y: 4d
 			description: [
-				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
-				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"ᛈᛦᛋ • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+				"Reserve o ferro para refazer o escudo ou manter o equipamento de apoio ao testar a variante."
 			]
+			icon: "minecraft:amethyst_shard"
+			id: "707F5A52857E41D9"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "2938B9E996309F2F"
+				item: "minecraft:iron_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "769EA2A581E3D5BD"
-					type: "jornada:classe"
 					class_key: "forcemaster"
-					nodes: 8
-					title: "Desbloqueie 8 nós do ramo"
+					id: "72CBA94472B6166C"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "17998E9E4CA4F1FD"
+					id: "197AE9CF52902698"
+					title: "Escolha uma alternativa depois de consultar o JEI"
 					type: "checkmark"
-					title: "Revise o equipamento e faça um teste de combate"
 				}
 			]
-			rewards: [
-				{
-					id: "05CB4C4EBBBDB475"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "7955DC93BA203FB4"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-			]
+			title: "Tesouros e variantes"
+			x: 16.0d
+			y: 8.0d
+		}
+		{
 			dependencies: [
 				"06E5F1F23637EC39"
 				"5AD1AB4F836135C6"
 				"2D8D57F8934D82DA"
 			]
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Leve a provisão para uma expedição ou arena ainda pendente e teste o conjunto completo com sua segunda configuração, se tiver uma."
+			]
+			id: "714B27AE1F5824EE"
 			optional: true
+			rewards: [{
+				id: "05CB4C4EBBBDB475"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:strong_healing"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "forcemaster"
+					id: "769EA2A581E3D5BD"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+					type: "jornada:classe"
+				}
+				{
+					id: "17998E9E4CA4F1FD"
+					title: "Revise o equipamento e faça um teste de combate"
+					type: "checkmark"
+				}
+			]
+			title: "Pronto para a expedição"
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			id: "7B563C2155A21371"
+			title: "Preparação · Manobras de flanco"
+			icon: "minecraft:leather"
+			description: [
+				"Entre pelo lado, confirme espaço para a esquiva e volte à cobertura durante a recarga do golpe. Marque a volta antes de gastar os consumíveis da primeira saída."
+			]
+			x: 28
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"7E76ADE0DEC3157C"
+			]
+			tasks: [
+				{
+					id: "568E1E415F8C32E2"
+					type: "jornada:classe"
+					class_key: "forcemaster"
+					nodes: 1
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "03137F43D092E296"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					consume_items: false
+				}
+				{
+					id: "7A71221419FEAF35"
+					type: "item"
+					item: "minecraft:torch"
+					count: 6
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0C7B223FDF3AE1CC"
+					type: "item"
+					item: "minecraft:cooked_chicken"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0A5B0377C920B4DE"
+			title: "Patrulha · Manobras de flanco"
+			icon: "forcemaster_rpg:iron_knuckle"
+			description: [
+				"Entre pelo lado, confirme espaço para a esquiva e volte à cobertura durante a recarga do golpe. A patrulha registra os abates da equipe. O resgate depende dos nós do seu próprio ramo."
+			]
+			x: 28
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"58989EF4D3B7C19F"
+				"7B563C2155A21371"
+			]
+			tasks: [
+				{
+					id: "36C7A9EBD312B24B"
+					type: "jornada:classe"
+					class_key: "forcemaster"
+					nodes: 4
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "76944648DC930449"
+					type: "item"
+					item: "forcemaster_rpg:iron_knuckle"
+					count: 1
+					consume_items: false
+				}
+				{
+					id: "2ABD0F79295ADB6D"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 6
+				}
+			]
+			rewards: [
+				{
+					id: "2C3CA8F812E9581A"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:swiftness"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "29DA57C697B06206"
+			title: "Expedição em grupo · Manobras de flanco"
+			icon: "minecraft:golden_carrot"
+			description: [
+				"Entre pelo lado, confirme espaço para a esquiva e volte à cobertura durante a recarga do golpe. Prepare uma segunda expedição com outra formação de aliados. Use o prêmio para manter o arsenal, a cura ou a munição da sua função."
+			]
+			x: 28
+			y: 1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"0A5B0377C920B4DE"
+				"2D8D57F8934D82DA"
+				"397CE7F85E735B18"
+			]
+			tasks: [
+				{
+					id: "4D13AB938E270112"
+					type: "jornada:classe"
+					class_key: "forcemaster"
+					nodes: 8
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "65430132565BF830"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 10
+				}
+				{
+					id: "0961E5C4A71B1EEF"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5718F8893149CED3"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "036DC2E07BD4A95C"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:swiftness"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
 		}
 	]
-	default_quest_shape: "square"
+	tags: ["jornada_forcemaster"]
+	title: "Mestre da força"
 }

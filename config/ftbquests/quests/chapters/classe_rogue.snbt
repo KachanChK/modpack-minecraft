@@ -1,813 +1,1043 @@
 {
-	id: "7BF33B6C68E98325"
-	group: "7CF3FC8480127E2A"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
 	filename: "classe_rogue"
-	title: "Assassino"
-	tags: [
-		"jornada_rogue"
-	]
-	icon: {
-		id: "spell_engine:spell_book"
-		tag: "{spell_engine:{item_model:\"rogues:item/spell_book/rogue\"}}"
-	}
+	group: "7CF3FC8480127E2A"
+	id: "7BF33B6C68E98325"
 	order_index: 1
+	quest_links: [ ]
+	hide_quest_details_until_startable: false
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "79B4E5F746246280"
-			title: "Primeiro ponto"
 			description: [
 				"Flancos e alvos isolados. Use adaga e esquiva para entrar, aplicar o combo e sair enquanto o grupo segura os inimigos."
 				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
 				"Rota de armas • Adaga de sílex → Adaga de ferro → Adaga de diamante → Adaga de netherite."
 				"Guarde o livro de Assassino nos Curios. O primeiro feitiço do livro é slice and dice."
+				"Equipe o livro nos Curios e use os insumos na primeira arma ou na bolsa. Siga primeiro por Arma inicial."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"rogues:item/spell_book/rogue\"}}"
-			}
-			x: 0d
-			y: 0d
-			tasks: [
-				{
-					id: "7A09D48CEDDA1F60"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "rogue"
-					nodes: 1
-				}
-			]
-			rewards: [
-				{
-					id: "768CCF6678DF6B39"
-					type: "item"
-					item: "minecraft:leather"
-					count: 4
-					team_reward: false
-				}
-			]
+			id: "79B4E5F746246280"
+			rewards: [{
+				count: 2
+				id: "768CCF6678DF6B39"
+				item: "minecraft:flint"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "rogue"
+				id: "7A09D48CEDDA1F60"
+				nodes: 1
+				title: "Invista no quadrado inicial"
+				type: "jornada:classe"
+			}]
+			title: "Primeiro ponto"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "407BC9774124D453"
-			title: "Arma intermediária · Adaga de ferro"
+			dependencies: ["71A5DCC8DA59DFB4"]
 			description: [
 				"Na receita, separe Iron ingot, Stick. Veja as quantidades exatas no JEI."
 				"Flancos e alvos isolados. Use adaga e esquiva para entrar, aplicar o combo e sair enquanto o grupo segura os inimigos."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Adaga de diamante. O JEI mostra os outros ingredientes e as opções da receita."
 			]
-			icon: "rogues:iron_dagger"
-			x: 8d
-			y: -4d
-			tasks: [
-				{
-					id: "2A3DA6E089460889"
-					type: "jornada:classe"
-					title: "Invista no quadrado inicial"
-					class_key: "rogue"
-					nodes: 1
+			icon: {
+				Count: 1
+				id: "rogues:iron_dagger"
+				tag: {
+					Damage: 0
 				}
-				{
-					id: "37F182D26906D06C"
-					type: "item"
-					item: "rogues:iron_dagger"
-					count: 1L
-					consume_items: false
-				}
-			]
+			}
+			id: "407BC9774124D453"
 			rewards: [
+				{
+					id: "295B62782F21CD45"
+					item: "minecraft:stick"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "19150CF300FD73B5"
 					type: "xp"
-					xp: 25
-				}
-				{
-					id: "295B62782F21CD45"
-					type: "item"
-					item: "minecraft:lapis_lazuli"
-					count: 4
-					team_reward: false
-				}
-				{
-					id: "76F32FA4C5FF960B"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
+					xp: 15
 				}
 			]
-			dependencies: [
-				"71A5DCC8DA59DFB4"
+			tasks: [
+				{
+					class_key: "rogue"
+					id: "2A3DA6E089460889"
+					nodes: 1
+					title: "Invista no quadrado inicial"
+					type: "jornada:classe"
+				}
+				{
+					consume_items: false
+					id: "37F182D26906D06C"
+					item: {
+						Count: 1
+						id: "rogues:iron_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
 			]
+			title: "Arma intermediária · Adaga de ferro"
+			x: 8.0d
+			y: -4.0d
 		}
 		{
-			id: "7F1C67C6509B72C6"
-			title: "Aplique sua especialização"
+			dependencies: ["7E229C8A76954AC5"]
 			description: [
 				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
 				"Use Slice and Dice num alvo ao alcance de uma adaga. Tente alternar um golpe curto, a magia e uma esquiva de retirada."
 				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+				"Teste a nova habilidade com a poção à mão e acumule oito nós para Domínio do ramo."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"rogues:item/spell_book/rogue\"}}"
-			}
-			x: 12d
-			y: 4d
-			tasks: [
-				{
-					id: "72A5D8BDFC0FC427"
-					type: "jornada:classe"
-					title: "Invista em 4 nós deste ramo"
-					class_key: "rogue"
-					nodes: 4
+			id: "7F1C67C6509B72C6"
+			rewards: [{
+				id: "7F2EF749AD22C43B"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:swiftness"
+					}
 				}
-			]
-			rewards: [
-				{
-					id: "7F2EF749AD22C43B"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-				{
-					id: "734ADF10B207D9D8"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 4
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7E229C8A76954AC5"
-			]
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "rogue"
+				id: "72A5D8BDFC0FC427"
+				nodes: 4
+				title: "Invista em 4 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Aplique sua especialização"
+			x: 12.0d
+			y: 4.0d
 		}
 		{
-			id: "71CF4B050BB53457"
-			title: "Domínio do ramo"
+			dependencies: ["7F1C67C6509B72C6"]
 			description: [
 				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
 				"Flancos e alvos isolados. Use adaga e esquiva para entrar, aplicar o combo e sair enquanto o grupo segura os inimigos."
 				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+				"Use os níveis para reparar ou encantar na bigorna. Complete as linhas de arma e traje antes de Pronto para a expedição."
 			]
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"rogues:item/spell_book/rogue\"}}"
-			}
-			x: 16d
-			y: 4d
-			tasks: [
-				{
-					id: "700C9B01C1C12A02"
-					type: "jornada:classe"
-					title: "Invista em 8 nós deste ramo"
-					class_key: "rogue"
-					nodes: 8
-				}
-			]
-			rewards: [
-				{
-					id: "679E6593BD7BE16B"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "45109BD44FA8E802"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 6
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7F1C67C6509B72C6"
-			]
+			id: "71CF4B050BB53457"
+			rewards: [{
+				count: 4
+				id: "679E6593BD7BE16B"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				class_key: "rogue"
+				id: "700C9B01C1C12A02"
+				nodes: 8
+				title: "Invista em 8 nós deste ramo"
+				type: "jornada:classe"
+			}]
+			title: "Domínio do ramo"
+			x: 16.0d
+			y: 4.0d
 		}
 		{
-			id: "71A5DCC8DA59DFB4"
-			title: "Arma inicial · Adaga de sílex"
-			icon: "rogues:flint_dagger"
-			x: 4d
-			y: -4d
+			dependencies: ["79B4E5F746246280"]
 			description: [
 				"Na receita, separe Flint, Stick. Veja as quantidades exatas no JEI."
 				"Flancos e alvos isolados. Use adaga e esquiva para entrar, aplicar o combo e sair enquanto o grupo segura os inimigos."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Separe o material do prêmio para avançar para Adaga de ferro. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "rogues:flint_dagger"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "71A5DCC8DA59DFB4"
+			rewards: [{
+				id: "70D5D4F1F2082D4C"
+				item: "minecraft:iron_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "35C0EE34EF7C2A13"
-					type: "jornada:classe"
 					class_key: "rogue"
+					id: "35C0EE34EF7C2A13"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "7C53A3BEB94888F2"
-					type: "item"
-					item: "rogues:flint_dagger"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "70D5D4F1F2082D4C"
+					id: "7C53A3BEB94888F2"
+					item: {
+						Count: 1
+						id: "rogues:flint_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:bread"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"79B4E5F746246280"
-			]
+			title: "Arma inicial · Adaga de sílex"
+			x: 4.0d
+			y: -4.0d
 		}
 		{
-			id: "75B260705021226F"
-			title: "Arma intermediária · Adaga de diamante"
-			icon: "rogues:diamond_dagger"
-			x: 12d
-			y: -4d
+			dependencies: ["407BC9774124D453"]
 			description: [
 				"Na receita, separe Diamond, Stick. Veja as quantidades exatas no JEI."
 				"Flancos e alvos isolados. Use adaga e esquiva para entrar, aplicar o combo e sair enquanto o grupo segura os inimigos."
 				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+				"Reserve o ouro para a liga de netherita. Guarde a arma-base e reúna os detritos e o molde para Adaga de netherite."
 			]
+			icon: {
+				Count: 1
+				id: "rogues:diamond_dagger"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "75B260705021226F"
+			rewards: [{
+				count: 2
+				id: "6F50A2301D2E642A"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "68EEC48E7AF4C12C"
-					type: "jornada:classe"
 					class_key: "rogue"
+					id: "68EEC48E7AF4C12C"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "26655D8AE88D2B43"
-					type: "item"
-					item: "rogues:diamond_dagger"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "6F50A2301D2E642A"
+					id: "26655D8AE88D2B43"
+					item: {
+						Count: 1
+						id: "rogues:diamond_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:bread"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"407BC9774124D453"
-			]
+			title: "Arma intermediária · Adaga de diamante"
+			x: 12.0d
+			y: -4.0d
 		}
 		{
-			id: "1E4022440E1A86AB"
-			title: "Arma final · Adaga de netherite"
-			icon: "rogues:netherite_dagger"
-			x: 16d
-			y: -4d
+			dependencies: ["75B260705021226F"]
 			description: [
 				"Na bancada de ferraria, use Adaga de diamante, Netherite upgrade smithing template, Netherite ingot."
 				"Flancos e alvos isolados. Use adaga e esquiva para entrar, aplicar o combo e sair enquanto o grupo segura os inimigos."
 				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+				"Guarde os níveis para manutenção da arma final e compare-a com a alternativa antes de sair para uma arena."
 			]
+			icon: {
+				Count: 1
+				id: "rogues:netherite_dagger"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1E4022440E1A86AB"
+			rewards: [{
+				count: 3
+				id: "7EF27B7FB2B0236C"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "651647FB85FFC971"
-					type: "jornada:classe"
 					class_key: "rogue"
+					id: "651647FB85FFC971"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "4B665EE6C38340B0"
-					type: "item"
-					item: "rogues:netherite_dagger"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7EF27B7FB2B0236C"
+					id: "4B665EE6C38340B0"
+					item: {
+						Count: 1
+						id: "rogues:netherite_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:bread"
-					count: 6
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"75B260705021226F"
-			]
+			title: "Arma final · Adaga de netherite"
+			x: 16.0d
+			y: -4.0d
 		}
 		{
-			id: "7FD698FC4431C530"
-			title: "Traje inicial · Túnica de ladrão"
-			icon: "rogues:rogue_armor_chest"
-			x: 4d
-			y: 0d
+			dependencies: ["79B4E5F746246280"]
 			description: [
 				"Na receita, separe Leather. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Máscara de ladrão · Túnica de ladrão · Calças de ladrão · Botas de ladrão."
+				"Separe o material do prêmio para começar uma peça de Túnica de assassino. O JEI mostra os outros ingredientes e as opções da receita."
 			]
+			icon: {
+				Count: 1
+				id: "rogues:rogue_armor_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7FD698FC4431C530"
+			rewards: [{
+				id: "71D6FB5E3A4B31C1"
+				item: "minecraft:rabbit_hide"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "75A04D463593298D"
-					type: "jornada:classe"
 					class_key: "rogue"
+					id: "75A04D463593298D"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "7F016FCEB68F9E29"
+					item: {
+						Count: 1
+						id: "rogues:rogue_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "rogues:rogue_armor_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7C03B7FC30ECBD15"
+					item: {
+						Count: 1
+						id: "rogues:rogue_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "rogues:rogue_armor_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "456588F75BF8A1C7"
+					item: {
+						Count: 1
+						id: "rogues:rogue_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "rogues:rogue_armor_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7D580A7A5604A7F8"
+					item: {
+						Count: 1
+						id: "rogues:rogue_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "rogues:rogue_armor_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "71D6FB5E3A4B31C1"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"79B4E5F746246280"
-			]
+			title: "Traje inicial · Túnica de ladrão"
+			x: 4.0d
+			y: 0.0d
 		}
 		{
-			id: "7C0BECE4CD3532A3"
-			title: "Traje de progressão · Túnica de assassino"
-			icon: "rogues:assassin_armor_chest"
-			x: 8d
-			y: 0d
+			dependencies: ["7FD698FC4431C530"]
 			description: [
 				"Na receita, separe Gold ingot, Rabbit hide, Ink sac. Veja as quantidades exatas no JEI."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Máscara de assassino · Túnica de assassino · Calças de assassino · Botas de assassino."
+				"Prepare as peças que já tem antes de montar Túnica de assassino de netherite. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "rogues:assassin_armor_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7C0BECE4CD3532A3"
+			rewards: [{
+				count: 3
+				id: "7936C3CCD072B51A"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "1771D127E588F795"
-					type: "jornada:classe"
 					class_key: "rogue"
+					id: "1771D127E588F795"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "7A5744DE36128F8A"
+					item: {
+						Count: 1
+						id: "rogues:assassin_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "rogues:assassin_armor_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "757C9E6ADB7C3F03"
+					item: {
+						Count: 1
+						id: "rogues:assassin_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "rogues:assassin_armor_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7DD4F2C3E74CF605"
+					item: {
+						Count: 1
+						id: "rogues:assassin_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "rogues:assassin_armor_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "0258E42D1FFDCA69"
+					item: {
+						Count: 1
+						id: "rogues:assassin_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "rogues:assassin_armor_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "7936C3CCD072B51A"
-					type: "item"
-					item: "minecraft:leather"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7FD698FC4431C530"
-			]
+			title: "Traje de progressão · Túnica de assassino"
+			x: 8.0d
+			y: 0.0d
 		}
 		{
-			id: "7231103218C1090F"
-			title: "Traje de progressão · Túnica de assassino de netherite"
-			icon: "rogues:netherite_assassin_armor_chest"
-			x: 12d
-			y: 0d
+			dependencies: ["7C0BECE4CD3532A3"]
 			description: [
 				"Na bancada de ferraria, use Túnica de assassino, Netherite upgrade smithing template, Netherite ingot."
 				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
 				"Peças • Máscara de assassino de netherite · Túnica de assassino de netherite · Calças de assassino de netherite · Botas de assassino de netherite."
+				"Prepare as peças que já tem antes de montar Túnica do Manto Mortal. Confira no JEI o molde ou diagrama e o catalisador da etapa."
 			]
+			icon: {
+				Count: 1
+				id: "rogues:netherite_assassin_armor_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7231103218C1090F"
+			rewards: [{
+				count: 3
+				id: "021B94B0A1F5FCF7"
+				item: "minecraft:experience_bottle"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "5FC8D9D6E7776291"
-					type: "jornada:classe"
 					class_key: "rogue"
+					id: "5FC8D9D6E7776291"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "7A86FEB1B9A194FC"
+					item: {
+						Count: 1
+						id: "rogues:netherite_assassin_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "rogues:netherite_assassin_armor_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "004601FAFB870BB5"
+					item: {
+						Count: 1
+						id: "rogues:netherite_assassin_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "rogues:netherite_assassin_armor_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "726202B37CFF43B9"
+					item: {
+						Count: 1
+						id: "rogues:netherite_assassin_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "rogues:netherite_assassin_armor_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "78CC951BE722BD98"
+					item: {
+						Count: 1
+						id: "rogues:netherite_assassin_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "rogues:netherite_assassin_armor_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "021B94B0A1F5FCF7"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7C0BECE4CD3532A3"
-			]
+			title: "Traje de progressão · Túnica de assassino de netherite"
+			x: 12.0d
+			y: 0.0d
 		}
 		{
-			id: "3C7523360097B1E6"
-			title: "Traje final · Túnica do Manto Mortal"
-			icon: "armory_rpgs:deathmantle_armor_chest"
-			x: 16d
-			y: 0d
+			dependencies: ["7231103218C1090F"]
 			description: [
 				"Na bancada de ferraria, use Túnica de assassino, Modelo de Ferraria, Cristal Perdido do Campeão."
 				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
 				"Peças • Capuz do Manto Mortal · Túnica do Manto Mortal · Calças do Manto Mortal · Botas do Manto Mortal."
+				"Use a comida em um teste curto da proteção do conjunto. Combine a armadura com a arma final e oito nós para a última tarefa."
 			]
+			icon: {
+				Count: 1
+				id: "armory_rpgs:deathmantle_armor_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3C7523360097B1E6"
+			rewards: [{
+				count: 3
+				id: "0CA47AD0363B170F"
+				item: "minecraft:golden_carrot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "6316637D6D204CF1"
-					type: "jornada:classe"
 					class_key: "rogue"
+					id: "6316637D6D204CF1"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
+					consume_items: false
 					id: "73D4A6A1E53D6A2D"
+					item: {
+						Count: 1
+						id: "armory_rpgs:deathmantle_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:deathmantle_armor_head"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "7611B9FE5E5F8279"
+					item: {
+						Count: 1
+						id: "armory_rpgs:deathmantle_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:deathmantle_armor_chest"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "716A2428FE2A15B4"
+					item: {
+						Count: 1
+						id: "armory_rpgs:deathmantle_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:deathmantle_armor_legs"
-					count: 1L
-					consume_items: false
 				}
 				{
+					consume_items: false
 					id: "41CD8FBC25570B60"
+					item: {
+						Count: 1
+						id: "armory_rpgs:deathmantle_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "armory_rpgs:deathmantle_armor_feet"
-					count: 1L
-					consume_items: false
 				}
 			]
-			rewards: [
-				{
-					id: "0CA47AD0363B170F"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
-				}
-			]
-			dependencies: [
-				"7231103218C1090F"
-			]
+			title: "Traje final · Túnica do Manto Mortal"
+			x: 16.0d
+			y: 0.0d
 		}
 		{
-			id: "3488E6D81FA228D5"
-			title: "Prepare sua bolsa"
-			icon: "minecraft:torch"
-			x: 4d
-			y: 4d
+			dependencies: ["79B4E5F746246280"]
 			description: [
 				"Separe os itens para esta especialização • Torch ×8 · Leather ×3."
 				"Leve o consumível ou equipamento indicado e organize um espaço livre para trocar de arma durante a luta."
 				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+				"Reserve carvão para refazer as tochas gastas ao marcar o recuo. Leve a adaga intermediária e os suprimentos da bolsa."
 			]
+			icon: "minecraft:torch"
+			id: "3488E6D81FA228D5"
+			rewards: [{
+				count: 4
+				id: "7ADAA4A65DE2409C"
+				item: "minecraft:charcoal"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7BFB4193D518F636"
-					type: "jornada:classe"
 					class_key: "rogue"
+					id: "7BFB4193D518F636"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "1ECF710D6674DDD3"
-					type: "item"
-					item: "minecraft:torch"
+					consume_items: false
 					count: 8L
-					consume_items: false
+					id: "1ECF710D6674DDD3"
+					item: "minecraft:torch"
+					type: "item"
 				}
 				{
-					id: "703676BD80A7AA14"
-					type: "item"
-					item: "minecraft:leather"
+					consume_items: false
 					count: 3L
-					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "7ADAA4A65DE2409C"
+					id: "703676BD80A7AA14"
+					item: "minecraft:leather"
 					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"79B4E5F746246280"
-			]
+			title: "Prepare sua bolsa"
+			x: 4.0d
+			y: 4.0d
 		}
 		{
-			id: "7E229C8A76954AC5"
-			title: "Primeiro feitiço em campo"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"rogues:item/spell_book/rogue\"}}"
-			}
-			x: 8d
-			y: 4d
-			description: [
-				"Use Slice and Dice num alvo ao alcance de uma adaga. Tente alternar um golpe curto, a magia e uma esquiva de retirada."
-				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
-			]
-			tasks: [
-				{
-					id: "1A6486958731FC66"
-					type: "jornada:classe"
-					class_key: "rogue"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "2E40B38D9502654E"
-					type: "advancement"
-					advancement: "jornada:treino/rogue"
-					title: "Lance o feitiço inicial"
-				}
-			]
-			rewards: [
-				{
-					id: "51389A1EDD51363C"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"3488E6D81FA228D5"
 				"407BC9774124D453"
 			]
+			description: [
+				"Use Slice and Dice num alvo ao alcance de uma adaga. Tente alternar um golpe curto, a magia e uma esquiva de retirada."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+				"Faça um intervalo para recuperar a fome e leve a comida aos próximos treinos. A próxima missão da prática pede quatro nós."
+			]
+			id: "7E229C8A76954AC5"
+			rewards: [{
+				count: 4
+				id: "51389A1EDD51363C"
+				item: "minecraft:cooked_porkchop"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "rogue"
+					id: "1A6486958731FC66"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
+				}
+				{
+					advancement: "jornada:treino/rogue"
+					criterion: ""
+					id: "2E40B38D9502654E"
+					title: "Lance o feitiço inicial"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro feitiço em campo"
+			x: 8.0d
+			y: 4.0d
 		}
 		{
-			id: "71857B70FB1FB003"
-			title: "Arma secundária · Foice de ferro"
-			icon: "rogues:iron_sickle"
-			x: 12d
-			y: -8d
+			dependencies: ["407BC9774124D453"]
 			description: [
 				"Na receita, separe Iron ingot, Stick. Veja as quantidades exatas no JEI."
 				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+				"Leve comida para comparar a alternativa com a arma principal em duas lutas curtas."
 			]
+			icon: {
+				Count: 1
+				id: "rogues:iron_sickle"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "71857B70FB1FB003"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "71055A56DBD73485"
+				item: "minecraft:cooked_mutton"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "0BD301C613EF64A1"
-					type: "jornada:classe"
 					class_key: "rogue"
+					id: "0BD301C613EF64A1"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "4056CECC2ECB45B6"
-					type: "item"
-					item: "rogues:iron_sickle"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "71055A56DBD73485"
+					id: "4056CECC2ECB45B6"
+					item: {
+						Count: 1
+						id: "rogues:iron_sickle"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"407BC9774124D453"
-			]
-			optional: true
+			title: "Arma secundária · Foice de ferro"
+			x: 12.0d
+			y: -8.0d
 		}
 		{
-			id: "707EBED883046237"
-			title: "Joias e acessórios"
-			icon: "jewelry:jade_ring"
-			x: 8d
-			y: 8d
+			dependencies: ["3488E6D81FA228D5"]
 			description: [
 				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
 				"Anel de jade • Na receita, separe Jade, Gold ingot. Veja as quantidades exatas no JEI."
 				"Colar de jade • Na receita, separe Jade, Gold ingot, String. Veja as quantidades exatas no JEI."
+				"Equipe a joia no slot compatível dos Curios e compare os efeitos. A próxima etapa de variantes pede a arma final."
 			]
+			icon: "jewelry:jade_ring"
+			id: "707EBED883046237"
+			optional: true
+			rewards: [{
+				id: "4A4EFB644E0C4752"
+				item: "minecraft:gold_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "7F3CA54D08F0F63E"
-					type: "jornada:classe"
 					class_key: "rogue"
+					id: "7F3CA54D08F0F63E"
 					nodes: 1
 					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "33D8EE8159E62EEB"
-					type: "item"
-					item: "jewelry:jade_ring"
-					count: 1L
 					consume_items: false
-				}
-			]
-			rewards: [
-				{
-					id: "4A4EFB644E0C4752"
+					id: "33D8EE8159E62EEB"
+					item: "jewelry:jade_ring"
 					type: "item"
-					item: "minecraft:gold_ingot"
-					count: 2
-					team_reward: false
 				}
 			]
-			dependencies: [
-				"3488E6D81FA228D5"
-			]
-			optional: true
+			title: "Joias e acessórios"
+			x: 8.0d
+			y: 8.0d
 		}
 		{
-			id: "7DCCEEF5E921855B"
-			title: "Tesouros e variantes"
-			icon: "minecraft:amethyst_shard"
-			x: 16d
-			y: 8d
-			description: [
-				"Presa Gélida • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
-				"Túnica do Matador • Na bancada de ferraria, use Túnica de assassino, Modelo de Ferraria, Cristal Esquecido do Campeão."
-				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
-			]
-			tasks: [
-				{
-					id: "2CA53F46585543D5"
-					type: "jornada:classe"
-					class_key: "rogue"
-					nodes: 1
-					title: "Desbloqueie este ramo"
-				}
-				{
-					id: "7EA881B63CC0E2FE"
-					type: "checkmark"
-					title: "Escolha uma alternativa depois de consultar o JEI"
-				}
-			]
-			rewards: [
-				{
-					id: "0DCB36BF8E97AA6D"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 2
-					team_reward: false
-				}
-			]
 			dependencies: [
 				"707EBED883046237"
 				"1E4022440E1A86AB"
 			]
-			optional: true
-		}
-		{
-			id: "746CE3E4CE91A44C"
-			title: "Pronto para a expedição"
-			icon: {
-				id: "spell_engine:spell_book"
-				tag: "{spell_engine:{item_model:\"rogues:item/spell_book/rogue\"}}"
-			}
-			x: 20d
-			y: 4d
 			description: [
-				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
-				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Presa Gélida • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Túnica do Matador • Na bancada de ferraria, use Túnica de assassino, Modelo de Ferraria, Cristal Esquecido do Campeão."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+				"Reserve o ferro para refazer o escudo ou manter o equipamento de apoio ao testar a variante."
 			]
+			icon: "minecraft:amethyst_shard"
+			id: "7DCCEEF5E921855B"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "0DCB36BF8E97AA6D"
+				item: "minecraft:iron_ingot"
+				team_reward: false
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "75B90095C9257D88"
-					type: "jornada:classe"
 					class_key: "rogue"
-					nodes: 8
-					title: "Desbloqueie 8 nós do ramo"
+					id: "2CA53F46585543D5"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+					type: "jornada:classe"
 				}
 				{
-					id: "76AC5A1DB0DA742F"
+					id: "7EA881B63CC0E2FE"
+					title: "Escolha uma alternativa depois de consultar o JEI"
 					type: "checkmark"
-					title: "Revise o equipamento e faça um teste de combate"
 				}
 			]
-			rewards: [
-				{
-					id: "1E829FCEF88C1AD3"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 5
-					team_reward: false
-				}
-				{
-					id: "59A4BE292087D7A0"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 3
-					team_reward: false
-				}
-			]
+			title: "Tesouros e variantes"
+			x: 16.0d
+			y: 8.0d
+		}
+		{
 			dependencies: [
 				"1E4022440E1A86AB"
 				"3C7523360097B1E6"
 				"71CF4B050BB53457"
 			]
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+				"Leve a provisão para uma expedição ou arena ainda pendente e teste o conjunto completo com sua segunda configuração, se tiver uma."
+			]
+			id: "746CE3E4CE91A44C"
 			optional: true
+			rewards: [{
+				id: "1E829FCEF88C1AD3"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:invisibility"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					class_key: "rogue"
+					id: "75B90095C9257D88"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+					type: "jornada:classe"
+				}
+				{
+					id: "76AC5A1DB0DA742F"
+					title: "Revise o equipamento e faça um teste de combate"
+					type: "checkmark"
+				}
+			]
+			title: "Pronto para a expedição"
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			id: "6783F903610977DE"
+			title: "Preparação · Ataque nas aberturas"
+			icon: "minecraft:leather"
+			description: [
+				"Mantenha o inimigo ocupado com um aliado, entre pelo flanco e saia antes da contraofensiva. Marque a volta antes de gastar os consumíveis da primeira saída."
+			]
+			x: 28
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"79B4E5F746246280"
+			]
+			tasks: [
+				{
+					id: "2A86C891B1D6E71F"
+					type: "jornada:classe"
+					class_key: "rogue"
+					nodes: 1
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "1682402415FB43EE"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					consume_items: false
+				}
+				{
+					id: "1D5B68BF7BBA4B0F"
+					type: "item"
+					item: "minecraft:torch"
+					count: 6
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1B9DD42F60B404EC"
+					type: "item"
+					item: "minecraft:cooked_chicken"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "345345C6B738B54A"
+			title: "Patrulha · Ataque nas aberturas"
+			icon: "rogues:iron_dagger"
+			description: [
+				"Mantenha o inimigo ocupado com um aliado, entre pelo flanco e saia antes da contraofensiva. A patrulha registra os abates da equipe. O resgate depende dos nós do seu próprio ramo."
+			]
+			x: 28
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"7E229C8A76954AC5"
+				"6783F903610977DE"
+			]
+			tasks: [
+				{
+					id: "4DBDD88511867C49"
+					type: "jornada:classe"
+					class_key: "rogue"
+					nodes: 4
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "2E879FFF3CDD36DB"
+					type: "item"
+					item: "rogues:iron_dagger"
+					count: 1
+					consume_items: false
+				}
+				{
+					id: "14E265628EA6459E"
+					type: "kill"
+					entity: "minecraft:cave_spider"
+					value: 6
+				}
+			]
+			rewards: [
+				{
+					id: "1CD3850340473424"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:invisibility"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "325577160289B179"
+			title: "Expedição em grupo · Ataque nas aberturas"
+			icon: "minecraft:golden_carrot"
+			description: [
+				"Mantenha o inimigo ocupado com um aliado, entre pelo flanco e saia antes da contraofensiva. Prepare uma segunda expedição com outra formação de aliados. Use o prêmio para manter o arsenal, a cura ou a munição da sua função."
+			]
+			x: 28
+			y: 1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"345345C6B738B54A"
+				"71CF4B050BB53457"
+				"513E63E5558F0E81"
+			]
+			tasks: [
+				{
+					id: "141285BE3819373B"
+					type: "jornada:classe"
+					class_key: "rogue"
+					nodes: 8
+					title: "Invista no ramo deste capítulo"
+				}
+				{
+					id: "3307E5B5E64BBE69"
+					type: "kill"
+					entity: "minecraft:cave_spider"
+					value: 10
+				}
+				{
+					id: "68197030C019D1AD"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "00646482444003B7"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "6CD511BDE6967492"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:invisibility"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+			]
 		}
 	]
-	default_quest_shape: "square"
+	tags: ["jornada_rogue"]
+	title: "Assassino"
 }

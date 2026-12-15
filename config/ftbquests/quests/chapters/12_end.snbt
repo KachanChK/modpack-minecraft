@@ -1,810 +1,1254 @@
 {
-	id: "77B9DA59D57857DE"
-	group: "069A96D0362429FB"
-	filename: "12_end"
-	title: "End Remastered e o dragão"
-	icon: "endrem:old_eye"
-	order_index: 11
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
+	filename: "12_end"
+	group: "069A96D0362429FB"
+	hide_quest_details_until_startable: false
+	icon: {
+		Count: 1
+		id: "endrem:old_eye"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "77B9DA59D57857DE"
+	order_index: 5
+	progression_mode: "linear"
 	quest_links: [ ]
+	hide_quest_until_deps_visible: false
+	hide_quest_until_deps_complete: false
 	quests: [
 		{
-			id: "52DA87C5D59027CB"
-			title: "O caminho ao End"
+			dependencies: ["69C992F7B6303E7A"]
 			description: [
 				"End Remastered pede 12 olhos diferentes para ativar o portal. Consulte as missões individuais pelas dicas de fontes. Caçar o Wither é uma das formas de achar um olho."
 				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Reserve papel para mapas e escadas para reconhecer fortalezas. Colete doze olhos diferentes e use o livro para escolher as fontes."
 			]
-			icon: "endrem:old_eye"
-			x: 0.00d
-			y: 0.00d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"69C992F7B6303E7A"
-			]
-			tasks: [
-				{
-					id: "747BEF6D654F959B"
-					type: "checkmark"
+			icon: {
+				Count: 1
+				id: "endrem:old_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "52DA87C5D59027CB"
 			rewards: [
 				{
-					id: "3F5C35F3D28674C1"
-					type: "xp"
-					xp: 30
+					count: 8
+					id: "2D561D66CB1F37A6"
+					item: "minecraft:paper"
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "2D561D66CB1F37A6"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 12
+					count: 6
+					id: "3F5C35F3D28674C1"
+					item: "minecraft:ladder"
 					team_reward: false
+					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				id: "747BEF6D654F959B"
+				type: "checkmark"
+			}]
+			title: "O caminho ao End"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			id: "4193C7EE42CE3231"
-			title: "Olho antigo"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Procure em baús de pirâmides do deserto e dungeons. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Marque as bifurcações da mina e guarde o olho no baú da equipe."
 			]
-			icon: "endrem:old_eye"
-			x: 5.40d
-			y: -9.20d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "5F4573C08B30CC4B"
-					type: "advancement"
-					advancement: "endrem:main/old_eye"
+			icon: {
+				Count: 1
+				id: "endrem:old_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "4193C7EE42CE3231"
+			optional: true
 			rewards: [
+				{
+					count: 6
+					id: "7AA6BEA94C9A8F5E"
+					item: "minecraft:torch"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "4207658B70BC06DD"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "7AA6BEA94C9A8F5E"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/old_eye"
+				criterion: ""
+				id: "5F4573C08B30CC4B"
+				type: "advancement"
+			}]
+			title: "Olho antigo"
+			x: 5.4d
+			y: -9.2d
 		}
 		{
-			id: "4507B3D3EABA377A"
-			title: "Olho perdido"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Busque baús de minas abandonadas e dungeons. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Guarde o isqueiro de reserva para reabrir um portal durante as buscas pelos olhos."
 			]
-			icon: "endrem:lost_eye"
-			x: 5.40d
-			y: -6.90d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "1A557CA7F6201330"
-					type: "advancement"
-					advancement: "endrem:main/lost_eye"
+			icon: {
+				Count: 1
+				id: "endrem:lost_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "4507B3D3EABA377A"
+			optional: true
 			rewards: [
+				{
+					id: "356DB4244B9011C5"
+					item: {
+						Count: 1
+						id: "minecraft:flint_and_steel"
+						tag: {
+							Damage: 0
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "12E9B1EC537ED19A"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "356DB4244B9011C5"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 4
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/lost_eye"
+				criterion: ""
+				id: "1A557CA7F6201330"
+				type: "advancement"
+			}]
+			title: "Olho perdido"
+			x: 5.4d
+			y: -6.9d
 		}
 		{
-			id: "2995BC44340BB026"
-			title: "Olho do aventureiro"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Procure em baús de templos da selva. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Anote a origem no seu mapa ou livro para evitar repetir a mesma rota."
 			]
-			icon: "endrem:rogue_eye"
-			x: 5.40d
-			y: -4.60d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "126BBA144C77533E"
-					type: "advancement"
-					advancement: "endrem:main/rogue_eye"
+			icon: {
+				Count: 1
+				id: "endrem:rogue_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "2995BC44340BB026"
+			optional: true
 			rewards: [
+				{
+					count: 4
+					id: "3B77FD8FAE99C6D6"
+					item: "minecraft:paper"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "4A96FDF444569062"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "3B77FD8FAE99C6D6"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 3
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/rogue_eye"
+				criterion: ""
+				id: "126BBA144C77533E"
+				type: "advancement"
+			}]
+			title: "Olho do aventureiro"
+			x: 5.4d
+			y: -4.6d
 		}
 		{
-			id: "3F2B8F746A5AA78D"
-			title: "Olho negro"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Explore tesouros enterrados e naufrágios. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Ilumine a entrada da próxima ruína e mantenha os olhos separados dos itens de uso diário."
 			]
-			icon: "endrem:black_eye"
-			x: 5.40d
-			y: -2.30d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "79E9517509761C37"
-					type: "advancement"
-					advancement: "endrem:main/black_eye"
+			icon: {
+				Count: 1
+				id: "endrem:black_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "3F2B8F746A5AA78D"
+			optional: true
 			rewards: [
+				{
+					count: 5
+					id: "624ED64225012C4C"
+					item: "minecraft:torch"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "1D80064C634963AD"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "624ED64225012C4C"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 12
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/black_eye"
+				criterion: ""
+				id: "79E9517509761C37"
+				type: "advancement"
+			}]
+			title: "Olho negro"
+			x: 5.4d
+			y: -2.3d
 		}
 		{
-			id: "29D1A392667E2727"
-			title: "Olho frio"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Investigue os baús dos iglus. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Use o couro para completar a mochila antes de procurar em outro bioma."
 			]
-			icon: "endrem:cold_eye"
-			x: 5.40d
-			y: 0.00d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "224B446B504EDFB8"
-					type: "advancement"
-					advancement: "endrem:main/cold_eye"
+			icon: {
+				Count: 1
+				id: "endrem:cold_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "29D1A392667E2727"
+			optional: true
 			rewards: [
+				{
+					count: 2
+					id: "729BF2913CC30FBD"
+					item: "minecraft:leather"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "22994074A04C5998"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "729BF2913CC30FBD"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/cold_eye"
+				criterion: ""
+				id: "224B446B504EDFB8"
+				type: "advancement"
+			}]
+			title: "Olho frio"
+			x: 5.4d
+			y: 0.0d
 		}
 		{
-			id: "382C3539251CDC5A"
-			title: "Olho corrompido"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Explore os baús de postos avançados de pillagers. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Use a barra no comércio com piglins em uma nova busca e mantenha o olho guardado na base."
 			]
-			icon: "endrem:corrupted_eye"
-			x: 5.40d
-			y: 2.30d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "3BF919333243FD23"
-					type: "advancement"
-					advancement: "endrem:main/corrupted_eye"
+			icon: {
+				Count: 1
+				id: "endrem:corrupted_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "382C3539251CDC5A"
+			optional: true
 			rewards: [
+				{
+					id: "703F936F5691D7A3"
+					item: "minecraft:gold_ingot"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "6ACCE14B7DDF0344"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "703F936F5691D7A3"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 4
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/corrupted_eye"
+				criterion: ""
+				id: "3BF919333243FD23"
+				type: "advancement"
+			}]
+			title: "Olho corrompido"
+			x: 5.4d
+			y: 2.3d
 		}
 		{
-			id: "124FDBDC98FF94E1"
-			title: "Olho mágico"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Procure mansões e enfrente evocadores. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Reserve frascos para alquimia antes de cruzar o portal do End."
 			]
-			icon: "endrem:magical_eye"
-			x: 5.40d
-			y: 4.60d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "007CF53A016FEA2B"
-					type: "advancement"
-					advancement: "endrem:main/magical_eye"
+			icon: {
+				Count: 1
+				id: "endrem:magical_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "124FDBDC98FF94E1"
+			optional: true
 			rewards: [
+				{
+					count: 3
+					id: "7690F4BA9A492513"
+					item: "minecraft:glass_bottle"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "3683253A30365713"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "7690F4BA9A492513"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 3
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/magical_eye"
+				criterion: ""
+				id: "007CF53A016FEA2B"
+				type: "advancement"
+			}]
+			title: "Olho mágico"
+			x: 5.4d
+			y: 4.6d
 		}
 		{
-			id: "1D89E53D0DE76557"
-			title: "Olho do guardião"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Enfrente Elder Guardians em monumentos oceânicos. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Use a poção para explorar o restante do monumento ou uma rota submersa da campanha."
 			]
-			icon: "endrem:guardian_eye"
-			x: 5.40d
-			y: 6.90d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "78C234AB6BF03AE9"
-					type: "advancement"
-					advancement: "endrem:main/guardian_eye"
+			icon: {
+				Count: 1
+				id: "endrem:guardian_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "1D89E53D0DE76557"
+			optional: true
 			rewards: [
+				{
+					id: "7FD33A88E61B1E3C"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:water_breathing"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "5EC6BEA45CC97EB8"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "7FD33A88E61B1E3C"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 12
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/guardian_eye"
+				criterion: ""
+				id: "78C234AB6BF03AE9"
+				type: "advancement"
+			}]
+			title: "Olho do guardião"
+			x: 5.4d
+			y: 6.9d
 		}
 		{
-			id: "7E630FAEE5033E9D"
-			title: "Olho do Nether"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Investigue os baús das fortalezas do Nether. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Use o pó para abastecer a bancada de poções e preserve o olho para o portal."
 			]
-			icon: "endrem:nether_eye"
-			x: 5.40d
-			y: 9.20d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "07236555F02AE277"
-					type: "advancement"
-					advancement: "endrem:main/nether_eye"
+			icon: {
+				Count: 1
+				id: "endrem:nether_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "7E630FAEE5033E9D"
+			optional: true
 			rewards: [
+				{
+					id: "74A520ACE6501B64"
+					item: "minecraft:blaze_powder"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "7F43187341D61E6E"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "74A520ACE6501B64"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/nether_eye"
+				criterion: ""
+				id: "07236555F02AE277"
+				type: "advancement"
+			}]
+			title: "Olho do Nether"
+			x: 5.4d
+			y: 9.2d
 		}
 		{
-			id: "1A7044DC67546EE0"
-			title: "Olho amaldiçoado"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Procure tesouros em bastiões do Nether. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Reponha comida antes de seguir para outra fonte de olhos. O portal pede tipos diferentes."
 			]
-			icon: "endrem:cursed_eye"
-			x: 7.70d
-			y: -9.20d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "69323C066277C9EE"
-					type: "advancement"
-					advancement: "endrem:main/cursed_eye"
+			icon: {
+				Count: 1
+				id: "endrem:cursed_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "1A7044DC67546EE0"
+			optional: true
 			rewards: [
+				{
+					count: 3
+					id: "787495CEFDD46493"
+					item: "minecraft:cooked_salmon"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "3521FF543A2F629B"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "787495CEFDD46493"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 4
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/cursed_eye"
+				criterion: ""
+				id: "69323C066277C9EE"
+				type: "advancement"
+			}]
+			title: "Olho amaldiçoado"
+			x: 7.7d
+			y: -9.2d
 		}
 		{
-			id: "6A072C9F0CF7316B"
-			title: "Olho do Wither"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Derrote o Wither; a recompensa tem chance de vir no loot. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Use a obsidiana como proteção de acesso a estruturas perigosas ou guarde-a para o sinalizador quando tiver a estrela."
 			]
-			icon: "endrem:wither_eye"
-			x: 7.70d
-			y: -6.90d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "2FACFD857ECF2F40"
-					type: "advancement"
-					advancement: "endrem:main/wither_eye"
+			icon: {
+				Count: 1
+				id: "endrem:wither_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "6A072C9F0CF7316B"
+			optional: true
 			rewards: [
+				{
+					count: 2
+					id: "753EB8013404BEC9"
+					item: "minecraft:obsidian"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "423F54592DAC3783"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "753EB8013404BEC9"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 3
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/wither_eye"
+				criterion: ""
+				id: "2FACFD857ECF2F40"
+				type: "advancement"
+			}]
+			title: "Olho do Wither"
+			x: 7.7d
+			y: -6.9d
 		}
 		{
-			id: "5D14E14D4056FF9F"
-			title: "Olho exótico"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Use a receita do JEI com coral e outros ingredientes. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Acelere a reposição da horta da equipe antes de procurar o próximo olho."
 			]
-			icon: "endrem:exotic_eye"
-			x: 7.70d
-			y: -4.60d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "258FA8ECCCD1EC07"
-					type: "advancement"
-					advancement: "endrem:main/exotic_eye"
+			icon: {
+				Count: 1
+				id: "endrem:exotic_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "5D14E14D4056FF9F"
+			optional: true
 			rewards: [
+				{
+					count: 4
+					id: "418030F87BD207E5"
+					item: "minecraft:bone_meal"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "377C98987C432BE6"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "418030F87BD207E5"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 12
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/exotic_eye"
+				criterion: ""
+				id: "258FA8ECCCD1EC07"
+				type: "advancement"
+			}]
+			title: "Olho exótico"
+			x: 7.7d
+			y: -4.6d
 		}
 		{
-			id: "450BBB031C142507"
-			title: "Olho da bruxa"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Obtenha Witch Pupil de bruxas, combine-o com um Eye of Ender conforme JEI. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Use o açúcar em poções de velocidade para as próximas buscas de superfície."
 			]
-			icon: "endrem:witch_eye"
-			x: 7.70d
-			y: -2.30d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "009F11FC63C210AE"
-					type: "advancement"
-					advancement: "endrem:main/witch_eye"
+			icon: {
+				Count: 1
+				id: "endrem:witch_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "450BBB031C142507"
+			optional: true
 			rewards: [
+				{
+					count: 3
+					id: "760A28837E39843B"
+					item: "minecraft:sugar"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "0A404050AB52626C"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "760A28837E39843B"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/witch_eye"
+				criterion: ""
+				id: "009F11FC63C210AE"
+				type: "advancement"
+			}]
+			title: "Olho da bruxa"
+			x: 7.7d
+			y: -2.3d
 		}
 		{
-			id: "7C989C40ADD423FC"
-			title: "Olho dos mortos-vivos"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Obtenha Undead Soul de cavalos esqueletos e consulte a receita no JEI. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Reponha iluminação consumida nas estruturas dos mortos-vivos antes de seguir para outro olho."
 			]
-			icon: "endrem:undead_eye"
-			x: 7.70d
-			y: 0.00d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "1DB8866EF197E9B6"
-					type: "advancement"
-					advancement: "endrem:main/undead_eye"
+			icon: {
+				Count: 1
+				id: "endrem:undead_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "7C989C40ADD423FC"
+			optional: true
 			rewards: [
+				{
+					count: 4
+					id: "7A748EDC3B987787"
+					item: "minecraft:coal"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "0083E5EA3D915A1C"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "7A748EDC3B987787"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 4
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/undead_eye"
+				criterion: ""
+				id: "1DB8866EF197E9B6"
+				type: "advancement"
+			}]
+			title: "Olho dos mortos-vivos"
+			x: 7.7d
+			y: 0.0d
 		}
 		{
-			id: "4DF18C8FE13733B6"
-			title: "Olho maligno"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Negocie com um clérigo aldeão de nível mestre e procure a oferta do Evil Eye. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Guarde o ferro para manutenção do escudo na próxima ruína."
 			]
-			icon: "endrem:evil_eye"
-			x: 7.70d
-			y: 2.30d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "6A9E623395CCA166"
-					type: "advancement"
-					advancement: "endrem:main/evil_eye"
+			icon: {
+				Count: 1
+				id: "endrem:evil_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "4DF18C8FE13733B6"
+			optional: true
 			rewards: [
+				{
+					id: "70890F14AC69FCFD"
+					item: "minecraft:iron_ingot"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "34E209A316E8D7E7"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "70890F14AC69FCFD"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 3
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/evil_eye"
+				criterion: ""
+				id: "6A9E623395CCA166"
+				type: "advancement"
+			}]
+			title: "Olho maligno"
+			x: 7.7d
+			y: 2.3d
 		}
 		{
-			id: "7BFBDB1C82673311"
-			title: "Olho críptico"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Encante itens em uma mesa de encantamentos: há uma chance de obter o Cryptic Eye. Faça outras atividades enquanto obtém experiência. A coleta é opcional; escolha os 12 tipos mais viáveis para o grupo."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Guarde esta pérola para reposicionar. Ela ajuda na travessia, enquanto o olho críptico fica reservado para o portal."
 			]
-			icon: "endrem:cryptic_eye"
-			x: 7.70d
-			y: 4.60d
-			optional: true
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "5E2BCA1F7AE7D9A0"
-					type: "advancement"
-					advancement: "endrem:main/cryptic_eye"
+			icon: {
+				Count: 1
+				id: "endrem:cryptic_eye"
+				tag: {
+					Damage: 0
 				}
-			]
+			}
+			id: "7BFBDB1C82673311"
+			optional: true
 			rewards: [
+				{
+					id: "72EADC4A7C6441D8"
+					item: "minecraft:ender_pearl"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "530D9346F0B7DE01"
 					type: "xp"
-					xp: 24
-				}
-				{
-					id: "72EADC4A7C6441D8"
-					type: "item"
-					item: "minecraft:arrow"
-					count: 12
-					team_reward: false
+					xp: 14
 				}
 			]
+			tasks: [{
+				advancement: "endrem:main/cryptic_eye"
+				criterion: ""
+				id: "5E2BCA1F7AE7D9A0"
+				type: "advancement"
+			}]
+			title: "Olho críptico"
+			x: 7.7d
+			y: 4.6d
 		}
 		{
-			id: "114EF788BC44FAC4"
-			title: "O portal dos destinos"
+			dependencies: ["52DA87C5D59027CB"]
 			description: [
 				"Use os 12 olhos distintos no portal da fortaleza e visite o End. As tarefas individuais dos olhos são opcionais; nenhuma combinação específica é obrigatória."
 				"O objetivo registra sua chegada à dimensão. Se o grupo entrou cedo, permaneça ou volte ao local com a missão disponível."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Use a queda lenta contra arremessos do Dragão. Reserve os frascos para coletar o sopro que ele deixar na arena."
 			]
 			icon: "endrem:ancient_portal_frame"
-			x: 7.70d
-			y: 6.90d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"52DA87C5D59027CB"
-			]
-			tasks: [
-				{
-					id: "5688BDE9302157D1"
-					type: "dimension"
-					dimension: "minecraft:the_end"
-				}
-			]
+			id: "114EF788BC44FAC4"
 			rewards: [
 				{
-					id: "2507B4D82C348BDB"
-					type: "xp"
-					xp: 100
+					id: "34DC21BFC27A327D"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:slow_falling"
+						}
+					}
+					team_reward: false
+					type: "item"
 				}
 				{
-					id: "34DC21BFC27A327D"
-					type: "item"
-					item: "minecraft:bread"
-					count: 4
+					count: 2
+					id: "2507B4D82C348BDB"
+					item: "minecraft:glass_bottle"
 					team_reward: false
+					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "5688BDE9302157D1"
+				type: "dimension"
+			}]
+			title: "O portal dos destinos"
+			x: 7.7d
+			y: 6.9d
 		}
 		{
-			id: "620A2A00F78C219D"
-			title: "A queda do dragão"
+			dependencies: ["114EF788BC44FAC4"]
 			description: [
 				"Destrua cristais e derrote o Ender Dragon. Organize arqueiros, suporte, dano e cura."
 				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
 				"Resgate um ponto de classe por a queda do dragão do End. A campanha oferece três pontos individuais ao todo."
+				"Use as pérolas nas ilhas externas. Guarde os foguetes até achar um élitro. As rotas do Obsidilith, Scylla e Ender Guardian têm seus próprios requisitos."
 			]
 			icon: "minecraft:dragon_egg"
-			x: 10.80d
-			y: 0.00d
-			shape: "gear"
-			size: 1.4d
-			dependencies: [
-				"114EF788BC44FAC4"
-			]
-			tasks: [
-				{
-					id: "50750E4D2716E50E"
-					type: "advancement"
-					advancement: "minecraft:end/kill_dragon"
-				}
-			]
+			id: "620A2A00F78C219D"
 			rewards: [
+				{
+					count: 2
+					id: "7765D905E81E4176"
+					item: "minecraft:ender_pearl"
+					team_reward: false
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7AD4D7AC6109D61F"
+					item: "minecraft:firework_rocket"
+					team_reward: false
+					type: "item"
+				}
 				{
 					id: "5A66BECB79BADD01"
 					type: "xp"
-					xp: 160
-				}
-				{
-					id: "7765D905E81E4176"
-					type: "item"
-					item: "minecraft:shulker_shell"
-					count: 2
-					team_reward: false
-				}
-				{
-					id: "7AD4D7AC6109D61F"
-					type: "item"
-					item: "minecraft:experience_bottle"
-					count: 5
-					team_reward: false
+					xp: 80
 				}
 				{
 					id: "52B6464BAC670E3F"
-					type: "jornada:ponto_de_classe"
 					team_reward: false
+					type: "jornada:ponto_de_classe"
 				}
 			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				advancement: "minecraft:end/kill_dragon"
+				criterion: ""
+				id: "50750E4D2716E50E"
+				type: "advancement"
+			}]
+			title: "A queda do dragão"
+			x: 10.8d
+			y: 0.0d
 		}
 		{
-			id: "2F84B62C7AB30BBD"
-			title: "Asas do explorador"
+			dependencies: ["620A2A00F78C219D"]
 			description: [
 				"Explore as ilhas externas e as End Cities em busca de Elytra. Use Waystones e recursos de retorno quando possível."
 				"Objetivo de inventário • Elytra. Deixe o livro registrar o item antes de usar ou guardar o material."
 				"Guarde os olhos restantes em um baú no Overworld. Prepare o retorno antes de atravessar o portal e distribua alimentos e projéteis."
+				"Use as membranas na bigorna para reparar o élitro. Guarde pólvora e papel para produzir foguetes."
 			]
-			icon: "minecraft:elytra"
-			x: 16.20d
-			y: 0.00d
+			icon: {
+				Count: 1
+				id: "minecraft:elytra"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2F84B62C7AB30BBD"
 			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7A810DB60071DC9A"
+					item: "minecraft:phantom_membrane"
+					team_reward: false
+					type: "item"
+				}
+				{
+					id: "49226CF7CDFC31AC"
+					type: "xp"
+					xp: 54
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "7E1228552EBD0844"
+				item: {
+					Count: 1
+					id: "minecraft:elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Asas do explorador"
+			x: 16.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["620A2A00F78C219D"]
+			description: [
+				"Depois do dragão, encontre uma cidade do End e traga casco de shulker. Use uma ponte larga ou pérolas com plataformas de chegada seguras."
+				"Use os blocos para marcar a passagem de volta ou completar uma ponte curta. As conchas ficam livres para caixas de shulker."
+			]
+			icon: "minecraft:shulker_shell"
+			id: "683B4DE3E549E711"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "257336C332A4D8C9"
+				item: "minecraft:purpur_block"
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [
+				{
+					advancement: "minecraft:end/find_end_city"
+					criterion: ""
+					id: "7EC86963AB7FF4D3"
+					title: "Encontre uma cidade do End"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4FD4B433EB68D044"
+					item: "minecraft:shulker_shell"
+					type: "item"
+				}
+			]
+			title: "Salto para as ilhas externas"
+			x: 23.0d
+			y: 13.0d
+		}
+		{
+			id: "628114BDA8F4723A"
+			title: "Reserva para as ilhas"
+			icon: "minecraft:ender_pearl"
+			description: [
+				"Prepare pontes e quedas antes de usar o portal das ilhas externas. Guarde os foguetes para quando tiver elytra."
+			]
+			x: 32
+			y: -5.1
+			optional: true
+			shape: "square"
 			dependencies: [
 				"620A2A00F78C219D"
 			]
 			tasks: [
 				{
-					id: "7E1228552EBD0844"
+					id: "5142CD61D7280CAE"
 					type: "item"
-					item: "minecraft:elytra"
-					count: 1L
+					item: "minecraft:ender_pearl"
+					count: 6
+					consume_items: false
+				}
+				{
+					id: "0306622AAA077430"
+					type: "item"
+					item: "minecraft:end_stone"
+					count: 32
+					consume_items: false
+				}
+				{
+					id: "04C4DBC533AB2D31"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 4
 					consume_items: false
 				}
 			]
 			rewards: [
 				{
-					id: "49226CF7CDFC31AC"
-					type: "xp"
-					xp: 90
+					id: "63EC7288D8F66A5C"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:slow_falling"
+						}
+					}
+					count: 1
+					team_reward: false
 				}
 				{
-					id: "7A810DB60071DC9A"
+					id: "4755257496AA3133"
 					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 3
+					item: "minecraft:firework_rocket"
+					count: 6
 					team_reward: false
 				}
 			]
 		}
 		{
-			id: "683B4DE3E549E711"
-			title: "Salto para as ilhas externas"
-			icon: "minecraft:shulker_shell"
-			x: 23d
-			y: 13d
+			id: "5BF9B475D7B8F707"
+			title: "O santuário do vazio"
+			icon: "minecraft:compass"
 			description: [
-				"Depois do dragão, encontre uma cidade do End e traga casco de shulker. Use uma ponte larga ou pérolas com plataformas de chegada seguras."
+				"Marque a ilha do santuário e deixe um abrigo baixo contra endermen. Siga para as rotas da pirâmide e do navio."
+			]
+			x: 32
+			y: -1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"628114BDA8F4723A"
 			]
 			tasks: [
 				{
-					id: "7EC86963AB7FF4D3"
+					id: "05BB4FF9A5979F4C"
 					type: "advancement"
-					advancement: "minecraft:end/find_end_city"
-					title: "Encontre uma cidade do End"
+					advancement: "jornada_coop:visita/medievalend/shrine"
+					title: "Visite santuário das ilhas externas"
 				}
 				{
-					id: "4FD4B433EB68D044"
+					id: "7A49DDC8A097F642"
+					type: "kill"
+					entity: "minecraft:enderman"
+					value: 8
+				}
+			]
+			rewards: [
+				{
+					id: "2EA8E71ED05F95C2"
 					type: "item"
-					item: "minecraft:shulker_shell"
-					count: 2L
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:night_vision"
+						}
+					}
+					count: 1
+					team_reward: false
+				}
+				{
+					id: "63B4904C96CB54BE"
+					type: "item"
+					item: "minecraft:cooked_salmon"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "17B566AFFC451566"
+			title: "Pirâmide nas ilhas externas"
+			icon: "minecraft:compass"
+			description: [
+				"Separe quem ilumina do restante do grupo. Guarde os diamantes para equipamentos de ponte ou reparo. Os prêmios marcados como recompensa de equipe são compartilhados."
+			]
+			x: 32
+			y: 1.7
+			optional: true
+			shape: "square"
+			dependencies: [
+				"5BF9B475D7B8F707"
+			]
+			tasks: [
+				{
+					id: "7A5624A0B2AE21C4"
+					type: "advancement"
+					advancement: "jornada_coop:visita/medievalend/pyramid"
+					title: "Visite pirâmide das ilhas externas"
+				}
+				{
+					id: "7E96D3FA4CA46B83"
+					type: "kill"
+					entity: "minecraft:enderman"
+					value: 12
+				}
+			]
+			rewards: [
+				{
+					id: "55801B252D7C2102"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+					team_reward: true
+				}
+			]
+		}
+		{
+			id: "3CE2683D65943D71"
+			title: "Navios de dois reinos"
+			icon: "minecraft:compass"
+			description: [
+				"Procure tanto o navio medieval quanto uma cidade do End. Guarde membranas para o elytra e marque uma rota sem depender do voo."
+			]
+			x: 32
+			y: 5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"5BF9B475D7B8F707"
+			]
+			tasks: [
+				{
+					id: "5BAF21E9DE02536C"
+					type: "advancement"
+					advancement: "jornada_coop:visita/medievalend/ship"
+					title: "Visite navio das ilhas externas"
+				}
+				{
+					id: "5864B63E5B3CCCCD"
+					type: "advancement"
+					advancement: "jornada_coop:visita/minecraft/end_city"
+					title: "Visite cidade do End"
+				}
+				{
+					id: "5BFD2CC9F457BC61"
+					type: "kill"
+					entity: "minecraft:shulker"
+					value: 5
+				}
+			]
+			rewards: [
+				{
+					id: "03F5694AC9AF2620"
+					type: "item"
+					item: "minecraft:phantom_membrane"
+					count: 2
+					team_reward: false
+				}
+				{
+					id: "79FAF42F46F68473"
+					type: "item"
+					item: "minecraft:firework_rocket"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "11039DD25EFB742B"
+			title: "Castelo do vazio"
+			icon: "minecraft:purpur_block"
+			description: [
+				"Ataquem de posições diferentes para reduzir o risco de levitação da equipe inteira. Use púrpura para sinalizar os andares explorados. Os prêmios marcados como recompensa de equipe são compartilhados."
+			]
+			x: 37
+			y: -5.1
+			optional: true
+			shape: "square"
+			dependencies: [
+				"17B566AFFC451566"
+				"3CE2683D65943D71"
+			]
+			tasks: [
+				{
+					id: "60D434525529865A"
+					type: "advancement"
+					advancement: "jornada_coop:visita/medievalend/castle"
+					title: "Visite castelo das ilhas externas"
+				}
+				{
+					id: "5E54E44DD6D9DE72"
+					type: "kill"
+					entity: "minecraft:shulker"
+					value: 7
+				}
+				{
+					id: "5F667ABAA5967A89"
+					type: "item"
+					item: "minecraft:purpur_block"
+					count: 16
 					consume_items: false
 				}
 			]
 			rewards: [
 				{
-					id: "257336C332A4D8C9"
+					id: "772C3A57F3171A54"
 					type: "item"
-					item: "minecraft:arrow"
-					count: 16
+					item: "minecraft:netherite_scrap"
+					count: 1
+					team_reward: true
+				}
+				{
+					id: "7BEBE23F272C9B6A"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:slow_falling"
+						}
+					}
+					count: 1
 					team_reward: false
 				}
 			]
-			dependencies: [
-				"620A2A00F78C219D"
+		}
+		{
+			id: "0C7E8FF26FA322AB"
+			title: "Via aérea da guilda"
+			icon: "minecraft:firework_rocket"
+			description: [
+				"Leve um piloto e mantenha uma rota terrestre para os outros. Guarde membranas para o reparo antes de sair novamente."
 			]
+			x: 37
+			y: -1.7
 			optional: true
+			shape: "square"
+			dependencies: [
+				"3CE2683D65943D71"
+				"2F84B62C7AB30BBD"
+			]
+			tasks: [
+				{
+					id: "38B90334D26B6200"
+					type: "item"
+					item: "minecraft:firework_rocket"
+					count: 16
+					consume_items: false
+				}
+				{
+					id: "2304BED4FD0F48AF"
+					type: "item"
+					item: "minecraft:chorus_fruit"
+					count: 8
+					consume_items: false
+				}
+				{
+					id: "0DE47016D4B6CBD0"
+					type: "advancement"
+					advancement: "jornada_coop:visita/medievalend/house"
+					title: "Visite casa das ilhas externas"
+				}
+			]
+			rewards: [
+				{
+					id: "7242CEB1D4BC0727"
+					type: "item"
+					item: "minecraft:phantom_membrane"
+					count: 2
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "2361999CA1DF0188"
+			title: "Atlas das ilhas perdidas"
+			icon: "minecraft:compass"
+			description: [
+				"Marquem uma ilha de retorno e enfrentem uma segunda patrulha já longe do portal. Os prêmios compartilhados ficam no depósito do grupo. Os prêmios marcados como recompensa de equipe são compartilhados."
+			]
+			x: 37
+			y: 1.7
+			optional: true
+			shape: "hexagon"
+			dependencies: [
+				"11039DD25EFB742B"
+				"0C7E8FF26FA322AB"
+				"3E95C5721FFF4F1D"
+			]
+			tasks: [
+				{
+					id: "7E8D478F10F3C1F1"
+					type: "kill"
+					entity: "minecraft:enderman"
+					value: 18
+				}
+				{
+					id: "00FE752EE2A7D2D1"
+					type: "kill"
+					entity: "minecraft:shulker"
+					value: 8
+				}
+			]
+			rewards: [
+				{
+					id: "59A5EFEE7B40B3F3"
+					type: "item"
+					item: "minecraft:shulker_shell"
+					count: 1
+					team_reward: true
+				}
+				{
+					id: "4655E457AF8DF4D2"
+					type: "item"
+					item: "minecraft:diamond_block"
+					count: 1
+					team_reward: true
+				}
+			]
 		}
 	]
-	hide_quest_details_until_startable: true
-	progression_mode: "linear"
+	title: "End Remastered e o dragão"
 }

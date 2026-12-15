@@ -1,0 +1,111 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_scrap",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_apple",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "armory_rpgs:epic_armor_upgrade",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "arsenal:unique_dagger_1",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "archers:diamond_spear",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bards_rpg:diamond_rapier",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forcemaster_rpg:diamond_knuckle",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "paladins:diamond_claymore",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rogues:diamond_glaive",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_longsword",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:arrow_quiver",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "more_relics:medium_proc_rage",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics_rpgs:lesser_melee_crit_chance",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ringsofascension:ring_knockback_resistance",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "witcher_rpg:meteorite_ingot",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mowziesmobs:naga_fang",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bosses_of_mass_destruction:charged_ender_pearl",
+          "weight": 4
+        }
+      ]
+    }
+  ]
+}
