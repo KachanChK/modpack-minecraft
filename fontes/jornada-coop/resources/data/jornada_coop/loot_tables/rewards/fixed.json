@@ -6,7 +6,7 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.42
+          "chance": 0.46
         }
       ],
       "entries": [
@@ -21,7 +21,7 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.055
+          "chance": 0.08
         }
       ],
       "entries": [
@@ -30,6 +30,21 @@
           "name": "jornada_coop:rewards/rare"
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [{ "condition": "minecraft:random_chance", "chance": 0.50 }],
+      "entries": [{ "type": "minecraft:loot_table", "name": "jornada_coop:rewards/rpg_starter" }]
+    },
+    {
+      "rolls": 1,
+      "conditions": [{ "condition": "minecraft:random_chance", "chance": 0.06 }],
+      "entries": [{ "type": "minecraft:loot_table", "name": "jornada_coop:rewards/strong" }]
+    },
+    {
+      "rolls": 1,
+      "conditions": [{ "condition": "minecraft:random_chance", "chance": 0.01 }],
+      "entries": [{ "type": "minecraft:loot_table", "name": "jornada_coop:rewards/relic" }]
     }
   ]
 }

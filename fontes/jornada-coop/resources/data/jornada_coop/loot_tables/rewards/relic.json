@@ -4,107 +4,33 @@
     {
       "rolls": 1,
       "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:netherite_scrap",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:golden_apple",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:diamond",
-          "weight": 4,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": 2
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:echo_shard",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "armory_rpgs:epic_armor_upgrade",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "arsenal:unique_dagger_1",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "archers:diamond_spear",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "bards_rpg:diamond_rapier",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "forcemaster_rpg:diamond_knuckle",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "paladins:diamond_claymore",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "rogues:diamond_glaive",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:diamond_longsword",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "relics:arrow_quiver",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "more_relics:medium_proc_rage",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "relics_rpgs:lesser_melee_crit_chance",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "ringsofascension:ring_knockback_resistance",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "witcher_rpg:meteorite_ingot",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "mowziesmobs:naga_fang",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "bosses_of_mass_destruction:charged_ender_pearl",
-          "weight": 4
-        }
+        {"type": "minecraft:item", "name": "additional_rpg_jewelry:unique_forest_ring", "weight": 2},
+        {"type": "minecraft:item", "name": "additional_rpg_jewelry:unique_witcher_necklace", "weight": 2},
+        {"type": "minecraft:item", "name": "additional_rpg_jewelry:unique_sky_ring", "weight": 2},
+        {"type": "minecraft:item", "name": "jewelry:unique_archer_ring", "weight": 2},
+        {"type": "minecraft:item", "name": "jewelry:unique_crit_necklace", "weight": 2},
+        {"type": "minecraft:item", "name": "jewelry:unique_healing_ring", "weight": 2},
+        {"type": "minecraft:item", "name": "archers_expansion:netherite_tundra_hunter_chest", "weight": 2},
+        {"type": "minecraft:item", "name": "archers_expansion:netherite_war_archer_chest", "weight": 2},
+        {"type": "minecraft:item", "name": "archers_expansion:netherite_deadeye_chest", "weight": 2},
+        {"type": "minecraft:item", "name": "armory_rpgs:epic_armor_upgrade", "weight": 2},
+        {"type": "minecraft:item", "name": "more_rpg_classes:ascetic_upgrade_crystal", "weight": 1},
+        {"type": "minecraft:item", "name": "more_rpg_classes:virtuoso_upgrade_crystal", "weight": 1},
+        {"type": "minecraft:item", "name": "arsenal:unique_dagger_1", "weight": 2},
+        {"type": "minecraft:item", "name": "arsenal:unique_staff_damage_1", "weight": 2},
+        {"type": "minecraft:item", "name": "arsenal:unique_staff_heal_1", "weight": 2},
+        {"type": "minecraft:item", "name": "arsenal:unique_claymore_1", "weight": 2},
+        {"type": "minecraft:item", "name": "bards_rpg:unique_lyre_0", "weight": 2},
+        {"type": "minecraft:item", "name": "berserker_rpg:unique_berserker_axe_1", "weight": 2},
+        {"type": "minecraft:item", "name": "forcemaster_rpg:unique_knuckle_0", "weight": 2},
+        {"type": "minecraft:item", "name": "elemental_wizards_rpg:unique_staff_1", "weight": 2},
+        {"type": "minecraft:item", "name": "druids:wand_netherite_nature", "weight": 2},
+        {"type": "minecraft:item", "name": "witcher_rpg:meteorite_silver_witcher_sword", "weight": 2},
+        {"type": "minecraft:item", "name": "relics_rpgs:superior_use_zone_healing_taken", "weight": 2},
+        {"type": "minecraft:item", "name": "more_relics:superior_mikaels_blessing", "weight": 2},
+        {"type": "minecraft:item", "name": "simplyswords:riftmane", "weight": 1},
+        {"type": "minecraft:item", "name": "simplyswords:emberblade", "weight": 1},
+        {"type": "minecraft:item", "name": "simplyswords:arcanethyst", "weight": 1}
       ]
     }
   ]

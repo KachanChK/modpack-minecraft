@@ -219,7 +219,7 @@
         {
           "type": "minecraft:item",
           "name": "runes:arcane_stone",
-          "weight": 4,
+          "weight": 7,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -230,7 +230,7 @@
         {
           "type": "minecraft:item",
           "name": "runes:fire_stone",
-          "weight": 4,
+          "weight": 7,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -241,7 +241,7 @@
         {
           "type": "minecraft:item",
           "name": "runes:frost_stone",
-          "weight": 4,
+          "weight": 7,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -252,13 +252,25 @@
         {
           "type": "minecraft:item",
           "name": "runes:healing_stone",
-          "weight": 4,
+          "weight": 7,
           "functions": [
             {
               "function": "minecraft:set_count",
               "count": 4
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "runes:lightning_stone",
+          "weight": 7,
+          "functions": [{ "function": "minecraft:set_count", "count": 4 }]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "runes:soul_stone",
+          "weight": 7,
+          "functions": [{ "function": "minecraft:set_count", "count": 4 }]
         },
         {
           "type": "minecraft:item",

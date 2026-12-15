@@ -46,5 +46,149 @@
     "pagina": "https://modrinth.com/mod/yungs-better-nether-fortresses/version/2nUEz0zq",
     "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/2nUEz0zq/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
     "sha512": "bceefeaf84dffd7386a61118d6b1c6c2107e17e7a8f4340eff2c1f0234dba0e6d8f43903521d5a70334362ab6e4069788e5b29cf42d8ee9cd4f2a98feb64112b"
+  },
+  {
+    "nome": "Ping Wheel",
+    "versao": "1.12.1",
+    "arquivo": "Ping-Wheel-1.12.1-forge-1.20.1.jar",
+    "pagina": "https://modrinth.com/mod/ping-wheel/version/OIvI752z",
+    "url": "https://cdn.modrinth.com/data/QQXAdCzh/versions/OIvI752z/Ping-Wheel-1.12.1-forge-1.20.1.jar",
+    "sha512": "8a57040eeb6f57f6b88c50e619db7b3389dc5afd6b9bdc2215ada148511243e71514ffc497a0209539130ad721382c0c771eb115cfe2141367a11a7950f15795"
+  },
+  {
+    "nome": "Exposure",
+    "versao": "1.9.24",
+    "arquivo": "exposure-forge-1.20.1-1.9.24.jar",
+    "pagina": "https://modrinth.com/mod/exposure/version/vPrmURi1",
+    "url": "https://cdn.modrinth.com/data/hB899VmG/versions/vPrmURi1/exposure-forge-1.20.1-1.9.24.jar",
+    "sha512": "1308f6b01cc763971c83f20420d30f94fe58d7a1c274618ab45a8a8a7657dab24679800bf22acf49df96bd5dacee372e910e747d84fe1892b62703bb7a29676b"
+  },
+  {
+    "nome": "Exposure: Polaroid",
+    "versao": "1.1.4",
+    "arquivo": "exposure_polaroid-forge-1.20.1-1.1.4.jar",
+    "pagina": "https://modrinth.com/mod/exposure-polaroid/version/EPtwx6EP",
+    "url": "https://cdn.modrinth.com/data/WEWiqYkW/versions/EPtwx6EP/exposure_polaroid-forge-1.20.1-1.1.4.jar",
+    "sha512": "197b46b55ea5ab541be50eff7eeb0414328ebef36bd5e166078ee67786772c0560f3177eaa68254dd70068952c633ad1de38f2758154fb1a89cf31019f157b2c"
+  },
+  {
+    "nome": "Hardcore Revival",
+    "versao": "20.1.19",
+    "arquivo": "hardcorerevival-forge-1.20.1-20.1.19.jar",
+    "pagina": "https://modrinth.com/mod/hardcore-revival/version/7WqVfW0w",
+    "url": "https://cdn.modrinth.com/data/HqKoXaXz/versions/7WqVfW0w/hardcorerevival-forge-1.20.1-20.1.19.jar",
+    "sha512": "342f8245f3896d8b67e0e921d68f411f23b980ac6eb9167f13f360a1da389712e0a817f18e8ea588f9ec93fb22ec6a59b0ce2afd3b92cdfd5a3fb3cf89de2908"
+  },
+  {
+    "nome": "Joy of Painting",
+    "versao": "2.0.0",
+    "arquivo": "xercapaint-1.20.1-2.0.0.jar",
+    "pagina": "https://modrinth.com/mod/joy-of-painting/version/lK1v231e",
+    "url": "https://cdn.modrinth.com/data/YOs4tZea/versions/lK1v231e/xercapaint-1.20.1-2.0.0.jar",
+    "sha512": "77e5256bb270b1714185d6961b274f1929c0802577edc5add5a42aaab0c68bcaf30422e44745c36c2510c654b7e33e158a9349f103c733651ecafe5c468df507"
+  },
+  {
+    "nome": "Sound Physics Remastered",
+    "versao": "1.5.1",
+    "arquivo": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+    "pagina": "https://modrinth.com/mod/sound-physics-remastered/version/x0sJ9PeR",
+    "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+    "sha512": "5509a7b51ec1d57aae2af0a0200bda474539fcfe28303f3ff0158ba95b8e7a88ae023d8a9bd97d4626a6a8ce809506e19cdcb05b76e8be5bf8a0450c5d6a46b1"
+  },
+  {
+    "nome": "Bosses'Rise",
+    "versao": "2.1.2",
+    "arquivo": "block_factorys_bosses-2.1.2-forge-1.20.1.jar",
+    "pagina": "https://www.curseforge.com/minecraft/mc-mods/bossesrise/files/8123166",
+    "url": "https://cdn.modrinth.com/data/q2bV1Tm1/versions/jwkdmnrh/block_factorys_bosses-2.1.2-forge-1.20.1.jar",
+    "sha512": "ebd416f8851dbbcd3bbe2fd667d9fb63384053b0f0f7deaffcc0dac583ab943df5b891ebca79113ac32e429fa01cd58230a992e378e79166ee115cd490837df4"
+  },
+  {
+    "nome": "Artifacts",
+    "versao": "9.5.20",
+    "arquivo": "artifacts-forge-9.5.20.jar",
+    "pagina": "https://modrinth.com/mod/artifacts/version/wvGxoBog",
+    "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/wvGxoBog/artifacts-forge-9.5.20.jar",
+    "sha512": "d3d95d6ef25deed30038a61c087cdb73164c5383eeea78f826300f8a9c3e7c86ac58a67f30b2545c087017c4e8bcbe4d3a641d23fa0614dde646e1f5fd985fe0"
+  },
+  {
+    "nome": "Reliquified Artifacts",
+    "versao": "0.5",
+    "arquivo": "rarcompat-1.20.1-0.5.jar",
+    "pagina": "https://www.curseforge.com/minecraft/mc-mods/reliquified-artifacts/files/7106942",
+    "url": "https://cdn.modrinth.com/data/GnU07giL/versions/HwYQ3pio/rarcompat-1.20.1-0.5.jar",
+    "sha512": "c3c4a167ce19e11c5e04bed1347df049afdc1cb1ef35f2e22fdcf4709749a210b9067d1c84eba30c67de03bb8204f4dfb7cdceeea4197250f3f44e77f6ab0653"
+  },
+  {
+    "nome": "Dawn of Time",
+    "versao": "1.5.54",
+    "arquivo": "dawnoftimebuilder-forge-1.20.1-1.5.54.jar",
+    "pagina": "https://modrinth.com/mod/dawn-of-time/version/ULcoAnDs",
+    "url": "https://cdn.modrinth.com/data/RgWXq0La/versions/ULcoAnDs/dawnoftimebuilder-forge-1.20.1-1.5.54.jar",
+    "sha512": "3675a7868710c1bfc0c2c796e9b81463e7ab89720feea63cc1961a6934a47fd5cb9385235cdcd7722f12e88d11fd5834dea8e4257d75b05477c5c47caab5a221"
+  },
+  {
+    "nome": "Emotecraft",
+    "versao": "2.2.7-b.build.50+1.20.1-forge",
+    "arquivo": "emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+    "pagina": "https://modrinth.com/mod/emotecraft/version/2f5mEUPY",
+    "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/2f5mEUPY/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+    "sha512": "46ac9c5260232edd24f16d1724fe1acd0690f448927ba888add9d3a7a3a24fc6bec91ff171686ef7feb49f8ded40f9c7a53b25559ea8e9c60133dfdafde89e89"
+  },
+  {
+    "nome": "Xaero's Minimap",
+    "versao": "forge-1.20.1-26.6.0",
+    "arquivo": "xaerominimap-forge-1.20.1-26.6.0.jar",
+    "pagina": "https://modrinth.com/mod/xaeros-minimap/version/dB6E0CY9",
+    "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar",
+    "sha512": "9c566a2b9537c37b438a38a060cc251187e6643e96522466c50c90c7fa747a4e4edc3a5fff0f31fb042e1eeefd047df2a57d1bbe6a3d741837cef8cdb6426a25"
+  },
+  {
+    "nome": "Xaero's World Map",
+    "versao": "forge-1.20.1-1.47.0",
+    "arquivo": "xaeroworldmap-forge-1.20.1-1.47.0.jar",
+    "pagina": "https://modrinth.com/mod/xaeros-world-map/version/KtEupJvB",
+    "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+    "sha512": "a8c775ad1645cd3dc922072955fff65f7874bd6a1c99e6a61d370e7a9a5880e450ba61dafa6c719ad8f719fcff3b17ec6124b7f47288009547b4b136d81e5657"
+  },
+  {
+    "nome": "AmbientSounds",
+    "versao": "6.3.12",
+    "arquivo": "AmbientSounds_FORGE_v6.3.12_mc1.20.1.jar",
+    "pagina": "https://modrinth.com/mod/ambientsounds/version/EzjT7FgT",
+    "url": "https://cdn.modrinth.com/data/fM515JnW/versions/EzjT7FgT/AmbientSounds_FORGE_v6.3.12_mc1.20.1.jar",
+    "sha512": "d04fe99f9e159dc03be3940b7e41a8e71f123ae8f45ae1c885015cf36b28cd7b35f5e43aa498b3eccdb1ebf2def9dd263cee32c285b9bc33a949c86bd64c31c4"
+  },
+  {
+    "nome": "Falling Leaves",
+    "versao": "1.20.1-2.1.2",
+    "arquivo": "fallingleaves-1.20.1-2.1.2.jar",
+    "pagina": "https://modrinth.com/mod/fallingleavesforge/version/j5eND1ZA",
+    "url": "https://cdn.modrinth.com/data/2JAUNCL4/versions/j5eND1ZA/fallingleaves-1.20.1-2.1.2.jar",
+    "sha512": "462eda39b0ae6ec6c40f8c538e30a0acf343ccb0d45eb188c77ad1410cab09b607eb9e0f7b791411aca1e6224415485ee635d5b0f83647aecbf1642bdb7b29cd"
+  },
+  {
+    "nome": "CreativeCore",
+    "versao": "2.12.42",
+    "arquivo": "CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+    "pagina": "https://modrinth.com/mod/creativecore/version/HGkNDl47",
+    "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/HGkNDl47/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+    "sha512": "92581a7ffb9cda8a2080c7da1bdf35cb650c3061082bf6cc43b952004e0a669dd8efd8cb3d6de3444b1466a19a4f8f8704923db33d75939010c77b58012ca6ac"
+  },
+  {
+    "nome": "Fusion",
+    "versao": "1.3.17-forge-mc1.20.1",
+    "arquivo": "fusion-1.3.17-forge-mc1.20.1.jar",
+    "pagina": "https://modrinth.com/mod/fusion-connected-textures/version/s9BwVK9u",
+    "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/s9BwVK9u/fusion-1.3.17-forge-mc1.20.1.jar",
+    "sha512": "1d64b335986aed75d67717551fe1f7c3cb1943c27160259368168a01c0fef220666d6678306ec54d2f4747f1009fcdde204dba833cd9e6d7b4369e1ed59cfccd"
+  },
+  {
+    "nome": "Default Options",
+    "versao": "18.0.5",
+    "arquivo": "defaultoptions-forge-1.20.1-18.0.5.jar",
+    "pagina": "https://modrinth.com/mod/default-options/version/AVz3mvZZ",
+    "url": "https://cdn.modrinth.com/data/WEg59z5b/versions/AVz3mvZZ/defaultoptions-forge-1.20.1-18.0.5.jar",
+    "sha512": "703f2a710ab099fadaaeb96a02fd381ef8eda2f60bb80537c2e7855fc505bf36bbff3e1df216bc85fd60841bb548c3785314fdcef39d12c2ebfabb224b066e0d"
   }
 ]
