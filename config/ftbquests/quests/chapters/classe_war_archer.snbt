@@ -1,0 +1,772 @@
+{
+	id: "350BC985CA1949F9"
+	group: "7CF3FC8480127E2A"
+	filename: "classe_war_archer"
+	title: "Arqueiro de guerra"
+	tags: [
+		"jornada_war_archer"
+	]
+	icon: {
+		id: "spell_engine:spell_book"
+		tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/war_archer\"}}"
+	}
+	order_index: 11
+	quests: [
+		{
+			id: "49356E2769E74ED1"
+			title: "Primeiro ponto"
+			description: [
+				"Besta pesada e proteção de linhas de avanço. Prepare seus tiros antes de se expor e mova-se durante a recarga."
+				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
+				"Rota de armas • Crossbow → Besta pesada → Besta pesada de netherite."
+				"Guarde o livro de Arqueiro de guerra nos Curios. O primeiro feitiço do livro é dual shot."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/war_archer\"}}"
+			}
+			x: 0d
+			y: 0d
+			tasks: [
+				{
+					id: "7A70580747327BC3"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "war_archer"
+					nodes: 1
+				}
+			]
+			rewards: [
+				{
+					id: "7B9F592064639789"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 24
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "120966AF2C4D754E"
+			title: "Arma intermediária · Besta pesada"
+			description: [
+				"Na receita, separe Diamond, Iron ingot, Tripwire hook, String. Veja as quantidades exatas no JEI."
+				"Besta pesada e proteção de linhas de avanço. Prepare seus tiros antes de se expor e mova-se durante a recarga."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			icon: "archers:heavy_crossbow"
+			x: 8d
+			y: -4d
+			tasks: [
+				{
+					id: "7874C4F0300C970B"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "war_archer"
+					nodes: 1
+				}
+				{
+					id: "24F6C88997DA93E2"
+					type: "item"
+					item: "archers:heavy_crossbow"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "486FDF395DBF8835"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "488841BC474024B6"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "583950C35863D66D"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"2B281F574BB05835"
+			]
+		}
+		{
+			id: "7C00662E28A34020"
+			title: "Aplique sua especialização"
+			description: [
+				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
+				"Teste Dual Shot a partir de uma posição alta ou lateral. Prepare a besta de novo atrás de cobertura."
+				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/war_archer\"}}"
+			}
+			x: 12d
+			y: 4d
+			tasks: [
+				{
+					id: "720C5AACF4BA5BDB"
+					type: "jornada:classe"
+					title: "Invista em 4 nós deste ramo"
+					class_key: "war_archer"
+					nodes: 4
+				}
+			]
+			rewards: [
+				{
+					id: "0EA98E560E51CB7E"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "70B184243C43D8B0"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"27524C3853D5CA58"
+			]
+		}
+		{
+			id: "423C388406F00995"
+			title: "Domínio do ramo"
+			description: [
+				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
+				"Besta pesada e proteção de linhas de avanço. Prepare seus tiros antes de se expor e mova-se durante a recarga."
+				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/war_archer\"}}"
+			}
+			x: 16d
+			y: 4d
+			tasks: [
+				{
+					id: "70F3E15994819EED"
+					type: "jornada:classe"
+					title: "Invista em 8 nós deste ramo"
+					class_key: "war_archer"
+					nodes: 8
+				}
+			]
+			rewards: [
+				{
+					id: "29706EC916D187C4"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "31FFBC1BD213EFDF"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7C00662E28A34020"
+			]
+		}
+		{
+			id: "2B281F574BB05835"
+			title: "Arma inicial · Crossbow"
+			icon: "minecraft:crossbow"
+			x: 4d
+			y: -4d
+			description: [
+				"Consulte o JEI para ver as fontes e opções de uso desse item no pack."
+				"Besta pesada e proteção de linhas de avanço. Prepare seus tiros antes de se expor e mova-se durante a recarga."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "317FDC5272EA75E8"
+					type: "jornada:classe"
+					class_key: "war_archer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "70925F044AA9EBA0"
+					type: "item"
+					item: "minecraft:crossbow"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "668EF551C1A05EB7"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"49356E2769E74ED1"
+			]
+		}
+		{
+			id: "220EA67DE9BE1E60"
+			title: "Arma final · Besta pesada de netherite"
+			icon: "archers:netherite_heavy_crossbow"
+			x: 12d
+			y: -4d
+			description: [
+				"Na bancada de ferraria, use Besta pesada, Netherite upgrade smithing template, Netherite ingot."
+				"Besta pesada e proteção de linhas de avanço. Prepare seus tiros antes de se expor e mova-se durante a recarga."
+				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+			]
+			tasks: [
+				{
+					id: "6A13E91FBBE65C55"
+					type: "jornada:classe"
+					class_key: "war_archer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "6A4CE26C390803ED"
+					type: "item"
+					item: "archers:netherite_heavy_crossbow"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1F43ED72E0876EAC"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"120966AF2C4D754E"
+			]
+		}
+		{
+			id: "771BBC17FBF73CBB"
+			title: "Traje inicial · Túnica de arqueiro"
+			icon: "archers:archer_armor_chest"
+			x: 4d
+			y: 0d
+			description: [
+				"Na receita, separe Chain, Leather. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Capuz de arqueiro · Túnica de arqueiro · Calças de arqueiro · Botas de arqueiro."
+			]
+			tasks: [
+				{
+					id: "69A608B0DF1AC3A5"
+					type: "jornada:classe"
+					class_key: "war_archer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "4F3728CB625DFE84"
+					type: "item"
+					item: "archers:archer_armor_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7014D8F4EF1AFD54"
+					type: "item"
+					item: "archers:archer_armor_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7DCBBA9564BCB57E"
+					type: "item"
+					item: "archers:archer_armor_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7516F93388790D86"
+					type: "item"
+					item: "archers:archer_armor_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "26C718E68509ED5C"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"49356E2769E74ED1"
+			]
+		}
+		{
+			id: "71D3086C4533C93E"
+			title: "Traje de progressão · Bowman Chest"
+			icon: "archers_expansion:war_archer_chest"
+			x: 8d
+			y: 0d
+			description: [
+				"Na receita, separe Chain, Leather, Netherite scrap. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Bowman Helmet · Bowman Chest · Bowman Leggings · Bowman Boots."
+			]
+			tasks: [
+				{
+					id: "79C0EC3BEE1E02BA"
+					type: "jornada:classe"
+					class_key: "war_archer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "45F825558CB797D1"
+					type: "item"
+					item: "archers_expansion:war_archer_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "71C70D4147BDA6C3"
+					type: "item"
+					item: "archers_expansion:war_archer_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "718DEAE67008CE91"
+					type: "item"
+					item: "archers_expansion:war_archer_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7DE1A1730A570DD3"
+					type: "item"
+					item: "archers_expansion:war_archer_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "77C52E27C05BE087"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"771BBC17FBF73CBB"
+			]
+		}
+		{
+			id: "187896E381602037"
+			title: "Traje de progressão · Netherite Bowman Chest"
+			icon: "archers_expansion:netherite_war_archer_chest"
+			x: 12d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Bowman Chest, Netherite upgrade smithing template, Netherite ingot."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Netherite Bowman Helmet · Netherite Bowman Chest · Netherite Bowman Leggings · Netherite Bowman Boots."
+			]
+			tasks: [
+				{
+					id: "7DBF4794E0278F23"
+					type: "jornada:classe"
+					class_key: "war_archer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "048E2F988785BAF9"
+					type: "item"
+					item: "archers_expansion:netherite_war_archer_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "1E13108C0A0D9BA9"
+					type: "item"
+					item: "archers_expansion:netherite_war_archer_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "38FC77DB5AB53C8B"
+					type: "item"
+					item: "archers_expansion:netherite_war_archer_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "78005C7CF4769B6D"
+					type: "item"
+					item: "archers_expansion:netherite_war_archer_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7A8279C7D536A40E"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"71D3086C4533C93E"
+			]
+		}
+		{
+			id: "79E96E84D87D4D39"
+			title: "Traje final · Sentinel Archer Chest"
+			icon: "archers_expansion:sentinel_archer_chest"
+			x: 16d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Bowman Chest, Modelo de Ferraria, General's Lost Crystal."
+				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
+				"Peças • Sentinel Archer Helmet · Sentinel Archer Chest · Sentinel Archer Leggings · Sentinel Archer Boots."
+			]
+			tasks: [
+				{
+					id: "7ED71AF07E1034D8"
+					type: "jornada:classe"
+					class_key: "war_archer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "41EC5DCB0F8D8213"
+					type: "item"
+					item: "archers_expansion:sentinel_archer_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "76BDC9F2C9BCE5CF"
+					type: "item"
+					item: "archers_expansion:sentinel_archer_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "1F6688470806C3E1"
+					type: "item"
+					item: "archers_expansion:sentinel_archer_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "6960AE94365A0D6B"
+					type: "item"
+					item: "archers_expansion:sentinel_archer_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7B1EF7E31DE24909"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"187896E381602037"
+			]
+		}
+		{
+			id: "71B28B4630CFEA5B"
+			title: "Prepare sua bolsa"
+			icon: "minecraft:arrow"
+			x: 4d
+			y: 4d
+			description: [
+				"Separe os itens para esta especialização • Arrow ×16 · Aljava ×1."
+				"Leve o consumível ou equipamento indicado e organize um espaço livre para trocar de arma durante a luta."
+				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+			]
+			tasks: [
+				{
+					id: "7BEA7F4FB6056CD2"
+					type: "jornada:classe"
+					class_key: "war_archer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "79643D957DC5451B"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16L
+					consume_items: false
+				}
+				{
+					id: "76905F6072665D82"
+					type: "item"
+					item: "archers:small_quiver"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7225B17106BB429F"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"49356E2769E74ED1"
+			]
+		}
+		{
+			id: "27524C3853D5CA58"
+			title: "Primeiro feitiço em campo"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/war_archer\"}}"
+			}
+			x: 8d
+			y: 4d
+			description: [
+				"Teste Dual Shot a partir de uma posição alta ou lateral. Prepare a besta de novo atrás de cobertura."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+			]
+			tasks: [
+				{
+					id: "714EF7196FE6275F"
+					type: "jornada:classe"
+					class_key: "war_archer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7CF2DE2E7B7BDC5F"
+					type: "advancement"
+					advancement: "jornada:treino/war_archer"
+					title: "Lance o feitiço inicial"
+				}
+			]
+			rewards: [
+				{
+					id: "4593E2BF3C01F115"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"71B28B4630CFEA5B"
+				"120966AF2C4D754E"
+			]
+		}
+		{
+			id: "7BB2A05C2C1507BF"
+			title: "Arma secundária · Lança de ferro"
+			icon: "archers:iron_spear"
+			x: 12d
+			y: -8d
+			description: [
+				"Na receita, separe Stick, Iron ingot. Veja as quantidades exatas no JEI."
+				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+			]
+			tasks: [
+				{
+					id: "0289BC848247701B"
+					type: "jornada:classe"
+					class_key: "war_archer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "738ACAA56CC66C26"
+					type: "item"
+					item: "archers:iron_spear"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3B6697A22F334CC8"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"120966AF2C4D754E"
+			]
+			optional: true
+		}
+		{
+			id: "7B8E6A19AC0C6BD9"
+			title: "Joias e acessórios"
+			icon: "jewelry:topaz_ring"
+			x: 8d
+			y: 8d
+			description: [
+				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
+				"Anel de topázio • Na receita, separe Topázio, Gold ingot. Veja as quantidades exatas no JEI."
+				"Colar de citrino • Na receita, separe Citrino, Gold ingot, String. Veja as quantidades exatas no JEI."
+			]
+			tasks: [
+				{
+					id: "5DCE7D369DCFF426"
+					type: "jornada:classe"
+					class_key: "war_archer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "74B9F2F70DC8C7F0"
+					type: "item"
+					item: "jewelry:topaz_ring"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "73D9D2DC27FECEAD"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"71B28B4630CFEA5B"
+			]
+			optional: true
+		}
+		{
+			id: "7BB02E795D49E2CC"
+			title: "Tesouros e variantes"
+			icon: "minecraft:amethyst_shard"
+			x: 16d
+			y: 8d
+			description: [
+				"Besta Pesada da Fênix • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+			]
+			tasks: [
+				{
+					id: "7CAC8567376A9E97"
+					type: "jornada:classe"
+					class_key: "war_archer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "186DBEAC360A66A1"
+					type: "checkmark"
+					title: "Escolha uma alternativa depois de consultar o JEI"
+				}
+			]
+			rewards: [
+				{
+					id: "7E8C8EF1CA8684A0"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7B8E6A19AC0C6BD9"
+				"220EA67DE9BE1E60"
+			]
+			optional: true
+		}
+		{
+			id: "73659FB766CA5519"
+			title: "Pronto para a expedição"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"archers_expansion:item/spell_book/war_archer\"}}"
+			}
+			x: 20d
+			y: 4d
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+			]
+			tasks: [
+				{
+					id: "19F31608CD5D9A0E"
+					type: "jornada:classe"
+					class_key: "war_archer"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+				}
+				{
+					id: "7A18476065EF394A"
+					type: "checkmark"
+					title: "Revise o equipamento e faça um teste de combate"
+				}
+			]
+			rewards: [
+				{
+					id: "2F805D3002EBB72C"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "794EBB6D0760F633"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"220EA67DE9BE1E60"
+				"79E96E84D87D4D39"
+				"423C388406F00995"
+			]
+			optional: true
+		}
+	]
+	default_quest_shape: "square"
+}

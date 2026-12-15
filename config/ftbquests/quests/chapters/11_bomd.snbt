@@ -1,0 +1,333 @@
+{
+	id: "33937ADCF460BD4D"
+	group: "069A96D0362429FB"
+	filename: "11_bomd"
+	title: "Bosses of Mass Destruction"
+	icon: "bosses_of_mass_destruction:soul_star"
+	order_index: 10
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7142142ED654154C"
+			title: "Estrelas de alma"
+			description: [
+				"Obtenha uma Soul Star e consulte seu uso para encontrar ou despertar o Night Lich."
+				"Objetivo de inventário • Soul Star. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+			]
+			icon: "bosses_of_mass_destruction:soul_star"
+			x: 0.00d
+			y: -3.45d
+			dependencies: [
+				"1D94C7CF16BEAD50"
+			]
+			tasks: [
+				{
+					id: "1D5A2FC1D6B61873"
+					type: "item"
+					item: "bosses_of_mass_destruction:soul_star"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "30D1D9ED14C8D4D8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "73B87BAFAB40798F"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "699709978664E97C"
+			title: "Night Lich"
+			description: [
+				"Localize a torre do Night Lich, prepare ataques de longo alcance e derrote-o."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+				"Leve estrelas de alma e observe o topo da estrutura antes de acordar Night Lich. Guardem uma posição onde a equipe possa recuperar distância."
+			]
+			icon: "minecraft:bone_block"
+			x: 5.40d
+			y: -1.15d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"7142142ED654154C"
+			]
+			tasks: [
+				{
+					id: "1B83D4C9A5B6C683"
+					type: "advancement"
+					advancement: "bosses_of_mass_destruction:adventure/night_lich_defeat"
+				}
+			]
+			rewards: [
+				{
+					id: "6314809CFF77BF36"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0A55A30452B6BBFB"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "2186C6221FA27C42"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "4F6C017428829C8D"
+			title: "Void Blossom"
+			description: [
+				"Explore as profundezas do Overworld e siga as pistas da Void Lily para encontrar a arena; derrote Void Blossom."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+				"Marque o caminho de volta na caverna e não use todos os consumíveis na busca. Guarde distância suficiente para enxergar o centro da arena."
+			]
+			icon: "bosses_of_mass_destruction:void_lily"
+			x: 0.00d
+			y: -1.15d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"699709978664E97C"
+			]
+			tasks: [
+				{
+					id: "68A775B59AFD7F89"
+					type: "advancement"
+					advancement: "bosses_of_mass_destruction:adventure/void_blossom_defeat"
+				}
+			]
+			rewards: [
+				{
+					id: "3EE553D15DD69EC4"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7B0758A9A7362884"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 7
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "641ED9B3281046BC"
+			title: "Anima antiga"
+			description: [
+				"Obtenha Ancient Anima, recompensa de exploração e do Night Lich. Consulte o JEI para equipamentos e dispositivos."
+				"Objetivo de inventário • Ancient Anima. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+			]
+			icon: "bosses_of_mass_destruction:ancient_anima"
+			x: 10.80d
+			y: -1.15d
+			optional: true
+			dependencies: [
+				"699709978664E97C"
+			]
+			tasks: [
+				{
+					id: "0B0160FEE7B6193E"
+					type: "item"
+					item: "bosses_of_mass_destruction:ancient_anima"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0E80FEB0EA7B77E8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "73178CDCB680B36C"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "7EA597A5EDA68F0E"
+			title: "Espinho do vazio"
+			description: [
+				"Obtenha Void Thorn, recurso do Void Blossom usado em criações do mod."
+				"Objetivo de inventário • Void Thorn. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+			]
+			icon: "bosses_of_mass_destruction:void_thorn"
+			x: 5.40d
+			y: 1.15d
+			optional: true
+			dependencies: [
+				"4F6C017428829C8D"
+			]
+			tasks: [
+				{
+					id: "3734BBB69F071F42"
+					type: "item"
+					item: "bosses_of_mass_destruction:void_thorn"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6C407797DA4C252F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "07375BBDCA505ED1"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5E0AAC4C64523A1E"
+			title: "O olho flamejante"
+			description: [
+				"Obtenha Blazing Eye após o Gauntlet. Consulte os usos no JEI."
+				"Objetivo de inventário • Blazing Eye. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+			]
+			icon: "bosses_of_mass_destruction:blazing_eye"
+			x: 0.00d
+			y: 1.15d
+			optional: true
+			dependencies: [
+				"3C809896067FA19B"
+			]
+			tasks: [
+				{
+					id: "70753C6773233918"
+					type: "item"
+					item: "bosses_of_mass_destruction:blazing_eye"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0F5009651779A34D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "532D82C07D295235"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "3E95C5721FFF4F1D"
+			title: "Obsidilith"
+			description: [
+				"Depois de derrotar o dragão, procure a arena do Obsidilith nas ilhas externas do End."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+			]
+			icon: "bosses_of_mass_destruction:obsidilith_rune"
+			x: 0.00d
+			y: 3.45d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"620A2A00F78C219D"
+			]
+			tasks: [
+				{
+					id: "67F1F248BE27E246"
+					type: "advancement"
+					advancement: "bosses_of_mass_destruction:end/obsidilith_defeat"
+				}
+			]
+			rewards: [
+				{
+					id: "308B74162BBB7A14"
+					type: "xp"
+					xp: 140
+				}
+				{
+					id: "3CAC796D87EA3D83"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 7
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "536B30A2F45FDC21"
+			title: "Os quatro titãs abatidos"
+			description: [
+				"Night Lich, Void Blossom, Nether Gauntlet e Obsidilith foram derrotados. Confirme o marco final de Bosses of Mass Destruction."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Em grupo, deixe um colega manter a atenção do chefe enquanto os outros cuidam de cura e pressão. Registre a vitória antes de mudar de dimensão."
+			]
+			icon: "bosses_of_mass_destruction:obsidian_heart"
+			x: 10.80d
+			y: 1.15d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"699709978664E97C"
+				"4F6C017428829C8D"
+				"3C809896067FA19B"
+				"3E95C5721FFF4F1D"
+			]
+			tasks: [
+				{
+					id: "367D1AF99294F64F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "00695656CD6B4FDE"
+					type: "xp"
+					xp: 130
+				}
+				{
+					id: "74F306861FD09671"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+	]
+	hide_quest_details_until_startable: true
+	progression_mode: "linear"
+}

@@ -1,0 +1,716 @@
+{
+	id: "0144156FF0904A8E"
+	group: "34642A07A0346BD1"
+	filename: "03_base"
+	title: "Base, mochilas e viagens"
+	icon: "sophisticatedbackpacks:backpack"
+	order_index: 2
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "22B24B91E954BD64"
+			title: "Mochila do viajante"
+			description: [
+				"Fabrique uma Sophisticated Backpack e organize a reserva de suprimentos do grupo."
+				"Objetivo de inventário • Mochila. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Teste a melhoria num inventário pequeno. Mantenha espaço para entrada de itens e confira os filtros antes de guardar materiais raros."
+			]
+			icon: "sophisticatedbackpacks:backpack"
+			x: 0.00d
+			y: -3.45d
+			dependencies: [
+				"1A11F06EBF99F924"
+			]
+			tasks: [
+				{
+					id: "3A47D587718CF9BC"
+					type: "item"
+					item: "sophisticatedbackpacks:backpack"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "36BEE6DC1971F0DE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7B0C2738DDAD8ACF"
+					type: "item"
+					item: "minecraft:string"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "2A54A1BF1B5B2BAF"
+			title: "Inventário expandido"
+			description: [
+				"Melhore uma mochila para ferro; use JEI e mantenha os itens armazenados em segurança."
+				"Na receita, separe Mochila de Cobre. Veja as quantidades exatas no JEI."
+				"Teste a melhoria num inventário pequeno. Mantenha espaço para entrada de itens e confira os filtros antes de guardar materiais raros."
+			]
+			icon: "sophisticatedbackpacks:iron_backpack"
+			x: 5.40d
+			y: -4.60d
+			dependencies: [
+				"22B24B91E954BD64"
+			]
+			tasks: [
+				{
+					id: "0251F93056461B8C"
+					type: "item"
+					item: "sophisticatedbackpacks:iron_backpack"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0FC49E1BC79DD98D"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1F518FF5337B46FE"
+					type: "item"
+					item: "minecraft:leather"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5FFE270A129E7D17"
+			title: "Melhorias da mochila"
+			description: [
+				"Fabrique a base de upgrade; examine melhorias como coleta e alimentação para escolher a que combina com sua profissão."
+				"Objetivo de inventário • Base do Módulo. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Teste a melhoria num inventário pequeno. Mantenha espaço para entrada de itens e confira os filtros antes de guardar materiais raros."
+			]
+			icon: "sophisticatedbackpacks:upgrade_base"
+			x: 5.40d
+			y: -2.30d
+			dependencies: [
+				"22B24B91E954BD64"
+			]
+			tasks: [
+				{
+					id: "05014FEF8769CE2D"
+					type: "item"
+					item: "sophisticatedbackpacks:upgrade_base"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0F64B04ED9DA35F7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "79DD438A7FE2B271"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "71965EEDB6B00FDC"
+			title: "Coleta automática"
+			description: [
+				"Fabrique o pickup upgrade e configure seus filtros para recolher recursos sem lotar o inventário."
+				"Na receita, separe Base do Módulo, Sticky piston. Veja as quantidades exatas no JEI."
+				"Teste a melhoria num inventário pequeno. Mantenha espaço para entrada de itens e confira os filtros antes de guardar materiais raros."
+			]
+			icon: "sophisticatedbackpacks:pickup_upgrade"
+			x: 10.80d
+			y: -3.45d
+			optional: true
+			dependencies: [
+				"5FFE270A129E7D17"
+			]
+			tasks: [
+				{
+					id: "5B83D0808447CEA0"
+					type: "item"
+					item: "sophisticatedbackpacks:pickup_upgrade"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7A4A549F8BDCB4EF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2900F4AF4B05C10A"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 2
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5F0241A182D24B61"
+			title: "Abastecimento automático"
+			description: [
+				"Fabrique o feeding upgrade e configure alimentos no inventário da mochila."
+				"Na receita, separe Golden apple, Base do Módulo, Golden carrot, Glistering melon slice. Veja as quantidades exatas no JEI."
+				"Teste a melhoria num inventário pequeno. Mantenha espaço para entrada de itens e confira os filtros antes de guardar materiais raros."
+			]
+			icon: "sophisticatedbackpacks:feeding_upgrade"
+			x: 10.80d
+			y: -1.15d
+			optional: true
+			dependencies: [
+				"5FFE270A129E7D17"
+			]
+			tasks: [
+				{
+					id: "5F441ED5E3C9DC9B"
+					type: "item"
+					item: "sophisticatedbackpacks:feeding_upgrade"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7F0D5DCFB20B45A4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7735707C0C34C923"
+					type: "item"
+					item: "minecraft:string"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "48CF27FC9BEE5076"
+			title: "Mochila de expedição"
+			description: [
+				"Aprimore a mochila para diamante, ideal para longas expedições."
+				"Na receita, separe Mochila de Ouro. Veja as quantidades exatas no JEI."
+				"Teste a melhoria num inventário pequeno. Mantenha espaço para entrada de itens e confira os filtros antes de guardar materiais raros."
+			]
+			icon: "sophisticatedbackpacks:diamond_backpack"
+			x: 10.80d
+			y: 1.15d
+			optional: true
+			dependencies: [
+				"2A54A1BF1B5B2BAF"
+			]
+			tasks: [
+				{
+					id: "59F4368514068AF5"
+					type: "item"
+					item: "sophisticatedbackpacks:diamond_backpack"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6E5749C679ECC801"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "7B94851241D1E668"
+					type: "item"
+					item: "minecraft:leather"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "7764DA006066FA3A"
+			title: "Rotas comerciais"
+			description: [
+				"Fabrique ou obtenha uma Waystone. Registre a rota da base e descubra outros pontos de viagem das vilas."
+				"Na receita, separe Stone bricks, Pedra de Teleporte, Obsidian. Veja as quantidades exatas no JEI."
+				"Teste a melhoria num inventário pequeno. Mantenha espaço para entrada de itens e confira os filtros antes de guardar materiais raros."
+			]
+			icon: "waystones:waystone"
+			x: 0.00d
+			y: -1.15d
+			dependencies: [
+				"1D94C7CF16BEAD50"
+			]
+			tasks: [
+				{
+					id: "4FDCB7B165F225BF"
+					type: "item"
+					item: "waystones:waystone"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5A45EB4B05CEBDC2"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "083967A64F55F597"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "500708D35970DDBF"
+			title: "Viagem planejada"
+			description: [
+				"Obtenha uma Warp Stone. Use viagens rápidas conforme o custo e cooldown configurados."
+				"Na receita, separe Ender pearl, Amethyst shard. Veja as quantidades exatas no JEI."
+				"Teste a melhoria num inventário pequeno. Mantenha espaço para entrada de itens e confira os filtros antes de guardar materiais raros."
+			]
+			icon: "waystones:warp_stone"
+			x: 5.40d
+			y: 0.00d
+			optional: true
+			dependencies: [
+				"7764DA006066FA3A"
+			]
+			tasks: [
+				{
+					id: "6A8F9EA895D1FFA0"
+					type: "item"
+					item: "waystones:warp_stone"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4EA33146DA5F45F2"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "76ABFF36D3D677DC"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 2
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "3CFC04107E3AE97C"
+			title: "Tesouro para todos"
+			description: [
+				"Abra um baú Lootr de uma estrutura. Cada aventureiro recebe seu próprio inventário nos baús suportados."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Teste a melhoria num inventário pequeno. Mantenha espaço para entrada de itens e confira os filtros antes de guardar materiais raros."
+			]
+			icon: "lootr:lootr_chest"
+			x: 0.00d
+			y: 1.15d
+			dependencies: [
+				"1D94C7CF16BEAD50"
+			]
+			tasks: [
+				{
+					id: "148C83B749EF3E91"
+					type: "advancement"
+					advancement: "lootr:1chest"
+				}
+			]
+			rewards: [
+				{
+					id: "1900A4EC43A723E1"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "71F5A31114159448"
+					type: "item"
+					item: "minecraft:string"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "2CC32ECDBFC0A534"
+			title: "Organização da equipe"
+			description: [
+				"Use Inventory Profiles Next para configurar ordenação/atalhos. Combine com seus amigos onde serão guardados minérios, artefatos e recompensas. Emojiful é opcional para comunicação."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Teste a melhoria num inventário pequeno. Mantenha espaço para entrada de itens e confira os filtros antes de guardar materiais raros."
+			]
+			icon: "minecraft:chest"
+			x: 5.40d
+			y: 2.30d
+			optional: true
+			dependencies: [
+				"22B24B91E954BD64"
+			]
+			tasks: [
+				{
+					id: "16CB3EA6AC98AE5B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "79B92C6E90A6A61B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "666D3CAED015AF8D"
+					type: "item"
+					item: "minecraft:leather"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "7321D608F38A8C2E"
+			title: "Conectando baús"
+			description: [
+				"Obtenha um conectador de inventário do Tom’s Simple Storage. Conecte baús adjacentes usando os componentes do mod."
+				"Na receita, separe Comparator. Veja as quantidades exatas no JEI."
+				"Teste a melhoria num inventário pequeno. Mantenha espaço para entrada de itens e confira os filtros antes de guardar materiais raros."
+			]
+			icon: "toms_storage:ts.inventory_connector"
+			x: 0.00d
+			y: 3.45d
+			dependencies: [
+				"0B9CA3A1F5179C69"
+			]
+			tasks: [
+				{
+					id: "19B9C82DE1541136"
+					type: "item"
+					item: "toms_storage:ts.inventory_connector"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "2E60B8A9774D22FC"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "5C181F03F75F0DFC"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0296B9CB2259228E"
+			title: "Armazém compartilhado"
+			description: [
+				"Construa um terminal de armazenamento e ligue-o ao conjunto de baús. Se precisar de glowstone, faça a trilha do Nether."
+				"Na receita, separe Comparator, Glowstone. Veja as quantidades exatas no JEI."
+				"Teste a melhoria num inventário pequeno. Mantenha espaço para entrada de itens e confira os filtros antes de guardar materiais raros."
+			]
+			icon: "toms_storage:ts.storage_terminal"
+			x: 5.40d
+			y: 4.60d
+			dependencies: [
+				"7321D608F38A8C2E"
+			]
+			tasks: [
+				{
+					id: "25DB31502590F965"
+					type: "item"
+					item: "toms_storage:ts.storage_terminal"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "01E5F64364D2D624"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "7439E7C0FE5E58C0"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 2
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "695DEC6DC919417A"
+			title: "Oficina central"
+			description: [
+				"Construa o crafting terminal para manipular itens e fabricar objetos a partir do armazém."
+				"Na receita, separe Crafting table, Ts.storage terminal. Veja as quantidades exatas no JEI."
+				"Teste a melhoria num inventário pequeno. Mantenha espaço para entrada de itens e confira os filtros antes de guardar materiais raros."
+			]
+			icon: "toms_storage:ts.crafting_terminal"
+			x: 10.80d
+			y: 3.45d
+			optional: true
+			dependencies: [
+				"0296B9CB2259228E"
+			]
+			tasks: [
+				{
+					id: "2238AFFB9DFAAFF4"
+					type: "item"
+					item: "toms_storage:ts.crafting_terminal"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6984632B34ACDAC2"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3F61FC4FB80C0435"
+					type: "item"
+					item: "minecraft:string"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "17C93021A4EB01CA"
+			title: "Recolha o que importa"
+			icon: "sophisticatedbackpacks:advanced_pickup_upgrade"
+			x: 16d
+			y: -8d
+			description: [
+				"Instale a coleta avançada ou deixe a melhoria pronta para expedições. Configure uma lista de inclusão para minério e espólios raros."
+				"Teste o filtro largando um item aceito e outro que deve ficar no chão."
+			]
+			tasks: [
+				{
+					id: "7B938924A056F500"
+					type: "item"
+					item: "sophisticatedbackpacks:advanced_pickup_upgrade"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "71352D62F7080DD5"
+					type: "item"
+					item: "sophisticatedbackpacks:filter_upgrade"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "40212D8DD7732C28"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"71965EEDB6B00FDC"
+			]
+			optional: true
+		}
+		{
+			id: "768CFA8E7419CBA1"
+			title: "Oficina em viagem"
+			icon: "sophisticatedbackpacks:crafting_upgrade"
+			x: 22d
+			y: -8d
+			description: [
+				"Adicione a bancada à mochila e separe um espaço para materiais básicos. Compare a utilidade dela em viagem com a bancada fixa da base."
+			]
+			tasks: [
+				{
+					id: "347167E4338466A2"
+					type: "item"
+					item: "sophisticatedbackpacks:crafting_upgrade"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7A9559BEC1A0406E"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"17C93021A4EB01CA"
+			]
+			optional: true
+		}
+		{
+			id: "4EB20BB55311DDE3"
+			title: "Munição e blocos à mão"
+			icon: "sophisticatedbackpacks:refill_upgrade"
+			x: 22d
+			y: -12d
+			description: [
+				"Use a melhoria para abastecer um espaço definido com flechas, blocos ou comida. Tire um item da pilha para conferir se a mochila repõe o que você marcou."
+			]
+			tasks: [
+				{
+					id: "1CA9AEF3B3B7AFFF"
+					type: "item"
+					item: "sophisticatedbackpacks:refill_upgrade"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "59EE50B7A43D41B4"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"5F0241A182D24B61"
+			]
+			optional: true
+		}
+		{
+			id: "7D4D76B373B25C22"
+			title: "Depósito em outro cômodo"
+			icon: "toms_storage:ts.inventory_cable"
+			x: 12d
+			y: 13d
+			description: [
+				"Conecte um baú separado ao conector de inventário. Use cabo e conector de cabo, depois procure um item do baú em um terminal."
+			]
+			tasks: [
+				{
+					id: "71A609B75A64868D"
+					type: "item"
+					item: "toms_storage:ts.inventory_cable"
+					count: 6L
+					consume_items: false
+				}
+				{
+					id: "734CEADB3903CD2C"
+					type: "item"
+					item: "toms_storage:ts.inventory_cable_connector"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7667A1A38CE41E6D"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7321D608F38A8C2E"
+			]
+			optional: true
+		}
+		{
+			id: "788AFB8BD91A0269"
+			title: "Acesso sem fio"
+			icon: "toms_storage:ts.wireless_terminal"
+			x: 18d
+			y: 13d
+			description: [
+				"Vincule o terminal ao inventário central e teste a distância de acesso na base. Para rotas longas, confira o terminal avançado no JEI."
+			]
+			tasks: [
+				{
+					id: "1C75B5552B87B079"
+					type: "item"
+					item: "toms_storage:ts.wireless_terminal"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "69B3541823DDF644"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7D4D76B373B25C22"
+				"0296B9CB2259228E"
+			]
+			optional: true
+		}
+		{
+			id: "7CABDD23F0EE9762"
+			title: "Marco de retorno"
+			icon: "waystones:warp_scroll"
+			x: 20d
+			y: 7d
+			description: [
+				"Registre a Waystone da base e prepare um pergaminho. Use o teleporte num trajeto curto antes de depender dele numa masmorra."
+			]
+			tasks: [
+				{
+					id: "739AF33A6496DB1E"
+					type: "item"
+					item: "waystones:warp_scroll"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3AFC5C3A915ABC5C"
+					type: "item"
+					item: "minecraft:paper"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7764DA006066FA3A"
+			]
+			optional: true
+		}
+	]
+}

@@ -1,0 +1,812 @@
+{
+	id: "772B2D4794342CBA"
+	group: "7CF3FC8480127E2A"
+	filename: "classe_terra"
+	title: "Mago da terra"
+	tags: [
+		"jornada_terra"
+	]
+	icon: {
+		id: "spell_engine:spell_book"
+		tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/terra\"}}"
+	}
+	order_index: 13
+	quests: [
+		{
+			id: "5F83FDCC76F1165A"
+			title: "Primeiro ponto"
+			description: [
+				"Magia defensiva e posição firme. Combine os feitiços de proteção com a janela em que seu grupo tem de avançar."
+				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
+				"Rota de armas • Clay Wand → Terra Wand → Terra Staff → Netherite Terra Staff."
+				"Guarde o livro de Mago da terra nos Curios. O primeiro feitiço do livro é terra stone flesh."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/terra\"}}"
+			}
+			x: 0d
+			y: 0d
+			tasks: [
+				{
+					id: "75002A13FB2323D6"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "terra"
+					nodes: 1
+				}
+			]
+			rewards: [
+				{
+					id: "17E715CEEC878E99"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5E9CE2570BEF8CE1"
+			title: "Arma intermediária · Terra Wand"
+			description: [
+				"Na receita, separe Raw iron, Iron ingot. Veja as quantidades exatas no JEI."
+				"Magia defensiva e posição firme. Combine os feitiços de proteção com a janela em que seu grupo tem de avançar."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			icon: "elemental_wizards_rpg:wand_terra"
+			x: 8d
+			y: -4d
+			tasks: [
+				{
+					id: "78D315FF7E414FF6"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "terra"
+					nodes: 1
+				}
+				{
+					id: "39E9F0E757E05E12"
+					type: "item"
+					item: "elemental_wizards_rpg:wand_terra"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3240B2569D21CA7E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "173E7ADC506C1E13"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "77FCE8BBE7A445A3"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"16907D998FC41DF6"
+			]
+		}
+		{
+			id: "7F278EE14D197110"
+			title: "Aplique sua especialização"
+			description: [
+				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
+				"Conjure Stone Flesh antes de entrar no alcance do monstro. Compare o tempo de efeito com o momento de recuar."
+				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/terra\"}}"
+			}
+			x: 12d
+			y: 4d
+			tasks: [
+				{
+					id: "74504E78E9E9FF93"
+					type: "jornada:classe"
+					title: "Invista em 4 nós deste ramo"
+					class_key: "terra"
+					nodes: 4
+				}
+			]
+			rewards: [
+				{
+					id: "794A206F4C197CA1"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "19F57EC187179D91"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"71C73BD65FC31532"
+			]
+		}
+		{
+			id: "79975BA7D9057908"
+			title: "Domínio do ramo"
+			description: [
+				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
+				"Magia defensiva e posição firme. Combine os feitiços de proteção com a janela em que seu grupo tem de avançar."
+				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/terra\"}}"
+			}
+			x: 16d
+			y: 4d
+			tasks: [
+				{
+					id: "7FCBE6BC6DE91380"
+					type: "jornada:classe"
+					title: "Invista em 8 nós deste ramo"
+					class_key: "terra"
+					nodes: 8
+				}
+			]
+			rewards: [
+				{
+					id: "1855FBAD4519E93E"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "2C04F8E2BBA2D20B"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7F278EE14D197110"
+			]
+		}
+		{
+			id: "16907D998FC41DF6"
+			title: "Arma inicial · Clay Wand"
+			icon: "elemental_wizards_rpg:wand_clay"
+			x: 4d
+			y: -4d
+			description: [
+				"Na receita, separe Clay ball, Stick. Veja as quantidades exatas no JEI."
+				"Magia defensiva e posição firme. Combine os feitiços de proteção com a janela em que seu grupo tem de avançar."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "4E0E7AC94E13E3AD"
+					type: "jornada:classe"
+					class_key: "terra"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7400CC6C66087BE9"
+					type: "item"
+					item: "elemental_wizards_rpg:wand_clay"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3A4B86EBCD0ABE05"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"5F83FDCC76F1165A"
+			]
+		}
+		{
+			id: "7BBF176E63A89346"
+			title: "Arma intermediária · Terra Staff"
+			icon: "elemental_wizards_rpg:staff_terra"
+			x: 12d
+			y: -4d
+			description: [
+				"Na receita, separe Diamond, Gold ingot, Obsidian. Veja as quantidades exatas no JEI."
+				"Magia defensiva e posição firme. Combine os feitiços de proteção com a janela em que seu grupo tem de avançar."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "77180D3227C40F9E"
+					type: "jornada:classe"
+					class_key: "terra"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7DCD4BB1C645D97B"
+					type: "item"
+					item: "elemental_wizards_rpg:staff_terra"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "52F0D235A768FA2B"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"5E9CE2570BEF8CE1"
+			]
+		}
+		{
+			id: "75B1423EDCEED1DD"
+			title: "Arma final · Netherite Terra Staff"
+			icon: "elemental_wizards_rpg:staff_netherite_terra"
+			x: 16d
+			y: -4d
+			description: [
+				"Na bancada de ferraria, use Terra Staff, Netherite upgrade smithing template, Netherite ingot."
+				"Magia defensiva e posição firme. Combine os feitiços de proteção com a janela em que seu grupo tem de avançar."
+				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+			]
+			tasks: [
+				{
+					id: "4236F77BDDA8F58B"
+					type: "jornada:classe"
+					class_key: "terra"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "73B254338FEF5E5A"
+					type: "item"
+					item: "elemental_wizards_rpg:staff_netherite_terra"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "70303A1C31593D75"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7BBF176E63A89346"
+			]
+		}
+		{
+			id: "6B73C42902017742"
+			title: "Traje inicial · Elemental Apprentice Robe Top"
+			icon: "elemental_wizards_rpg:elemental_chest"
+			x: 4d
+			y: 0d
+			description: [
+				"Na receita, separe Elemental Essence. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Elemental Apprentice Hat · Elemental Apprentice Robe Top · Elemental Apprentice Robe Bottom · Elemental Apprentice Boots."
+			]
+			tasks: [
+				{
+					id: "6AAB3A13FF300A43"
+					type: "jornada:classe"
+					class_key: "terra"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "76F20F3153A2C739"
+					type: "item"
+					item: "elemental_wizards_rpg:elemental_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "11775547D89A35A5"
+					type: "item"
+					item: "elemental_wizards_rpg:elemental_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "525795B6B85CF20B"
+					type: "item"
+					item: "elemental_wizards_rpg:elemental_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "129749FABFD6A95A"
+					type: "item"
+					item: "elemental_wizards_rpg:elemental_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4DD3F78F9D990E74"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"5F83FDCC76F1165A"
+			]
+		}
+		{
+			id: "6E4759A5B28B8084"
+			title: "Traje de progressão · Terra Robe Top"
+			icon: "elemental_wizards_rpg:dripstone_chest"
+			x: 8d
+			y: 0d
+			description: [
+				"Na receita, separe Pointed dripstone, Dripstone block. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Terra Hat · Terra Robe Top · Terra Robe Bottom · Terra Boots."
+			]
+			tasks: [
+				{
+					id: "6E0D895063BBD272"
+					type: "jornada:classe"
+					class_key: "terra"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7A293E59D655ECB2"
+					type: "item"
+					item: "elemental_wizards_rpg:dripstone_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "693B0C5E03ACE999"
+					type: "item"
+					item: "elemental_wizards_rpg:dripstone_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "6934E1D9C36C92F2"
+					type: "item"
+					item: "elemental_wizards_rpg:dripstone_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "2838F892259861F6"
+					type: "item"
+					item: "elemental_wizards_rpg:dripstone_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6355F500C71B1E32"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"6B73C42902017742"
+			]
+		}
+		{
+			id: "2C8178D2DCB31AF7"
+			title: "Traje de progressão · Netherite Terra Robe Top"
+			icon: "elemental_wizards_rpg:netherite_dripstone_chest"
+			x: 12d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Terra Robe Top, Netherite upgrade smithing template, Netherite ingot."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Netherite Terra Hat · Netherite Terra Robe Top · Netherite Terra Robe Bottom · Netherite Terra Boots."
+			]
+			tasks: [
+				{
+					id: "7055E9561F1C8011"
+					type: "jornada:classe"
+					class_key: "terra"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "77A94550642FF86C"
+					type: "item"
+					item: "elemental_wizards_rpg:netherite_dripstone_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7C9E997BAD3841C0"
+					type: "item"
+					item: "elemental_wizards_rpg:netherite_dripstone_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "77CA3BB8011FB39A"
+					type: "item"
+					item: "elemental_wizards_rpg:netherite_dripstone_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "78FE9FEB64EDED83"
+					type: "item"
+					item: "elemental_wizards_rpg:netherite_dripstone_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5F70F339FA33EC89"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"6E4759A5B28B8084"
+			]
+		}
+		{
+			id: "7EEB145AB967ACA4"
+			title: "Traje final · Mountain Robe Top"
+			icon: "elemental_wizards_rpg:mountain_robe_chest"
+			x: 16d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Terra Robe Top, Modelo de Ferraria, Warden's Lost Crystal."
+				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
+				"Peças • Mountain Hat · Mountain Robe Top · Mountain Robe Bottom · Mountain Boots."
+			]
+			tasks: [
+				{
+					id: "239419EB51B71549"
+					type: "jornada:classe"
+					class_key: "terra"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "68B07264B643FE14"
+					type: "item"
+					item: "elemental_wizards_rpg:mountain_robe_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "29B699F97A3D512D"
+					type: "item"
+					item: "elemental_wizards_rpg:mountain_robe_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "572B6C29A0F6EE13"
+					type: "item"
+					item: "elemental_wizards_rpg:mountain_robe_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "71157763262138C9"
+					type: "item"
+					item: "elemental_wizards_rpg:mountain_robe_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6B42F738545D0044"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"2C8178D2DCB31AF7"
+			]
+		}
+		{
+			id: "4923132270F290C0"
+			title: "Prepare sua bolsa"
+			icon: "more_rpg_classes:terra_stone"
+			x: 4d
+			y: 4d
+			description: [
+				"Separe os itens para esta especialização • Earth Rune ×6 · Bolsa de Runas ×1."
+				"Use a bolsa para guardar reagentes. Confira a runa indicada em cada magia no livro."
+				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+			]
+			tasks: [
+				{
+					id: "1B9E32BCFC444C5D"
+					type: "jornada:classe"
+					class_key: "terra"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "762F9C96B8AB5DB2"
+					type: "item"
+					item: "more_rpg_classes:terra_stone"
+					count: 6L
+					consume_items: false
+				}
+				{
+					id: "6BD2E8D48067D54F"
+					type: "item"
+					item: "runes:small_rune_pouch"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "48E24648CC418B23"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"5F83FDCC76F1165A"
+			]
+		}
+		{
+			id: "71C73BD65FC31532"
+			title: "Primeiro feitiço em campo"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/terra\"}}"
+			}
+			x: 8d
+			y: 4d
+			description: [
+				"Conjure Stone Flesh antes de entrar no alcance do monstro. Compare o tempo de efeito com o momento de recuar."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+			]
+			tasks: [
+				{
+					id: "779CF419A782B000"
+					type: "jornada:classe"
+					class_key: "terra"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "74B3AA4E729EF458"
+					type: "advancement"
+					advancement: "jornada:treino/terra"
+					title: "Lance o feitiço inicial"
+				}
+			]
+			rewards: [
+				{
+					id: "7D28C552CFDBA5FA"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"4923132270F290C0"
+				"5E9CE2570BEF8CE1"
+			]
+		}
+		{
+			id: "660E2BF0BA307348"
+			title: "Arma secundária · Netherite Terra Wand"
+			icon: "elemental_wizards_rpg:wand_netherite_terra"
+			x: 12d
+			y: -8d
+			description: [
+				"Na bancada de ferraria, use Terra Wand, Netherite upgrade smithing template, Netherite ingot."
+				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+			]
+			tasks: [
+				{
+					id: "7471EC6E6415093F"
+					type: "jornada:classe"
+					class_key: "terra"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "78173BD7BFC6C3D3"
+					type: "item"
+					item: "elemental_wizards_rpg:wand_netherite_terra"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3E8B4EE79CA691B0"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"5E9CE2570BEF8CE1"
+			]
+			optional: true
+		}
+		{
+			id: "4E4AA03B8C00BA58"
+			title: "Joias e acessórios"
+			icon: "additional_rpg_jewelry:malachite_ring"
+			x: 8d
+			y: 8d
+			description: [
+				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
+				"Malachite Ring • Na receita, separe Gold ingot, Malachite. Veja as quantidades exatas no JEI."
+				"Dripstone Necklace • Na receita, separe String, Pointed dripstone. Veja as quantidades exatas no JEI."
+			]
+			tasks: [
+				{
+					id: "740444FAF0992CC6"
+					type: "jornada:classe"
+					class_key: "terra"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7448C87FE4CBA7C5"
+					type: "item"
+					item: "additional_rpg_jewelry:malachite_ring"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "60E5365A585A6BB6"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"4923132270F290C0"
+			]
+			optional: true
+		}
+		{
+			id: "00219C3791C1027C"
+			title: "Tesouros e variantes"
+			icon: "minecraft:amethyst_shard"
+			x: 16d
+			y: 8d
+			description: [
+				"Deep Obsidian Ring • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+			]
+			tasks: [
+				{
+					id: "75C156E69707092E"
+					type: "jornada:classe"
+					class_key: "terra"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7C64E327CE93819B"
+					type: "checkmark"
+					title: "Escolha uma alternativa depois de consultar o JEI"
+				}
+			]
+			rewards: [
+				{
+					id: "7E7155AC3A98312C"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"4E4AA03B8C00BA58"
+				"75B1423EDCEED1DD"
+			]
+			optional: true
+		}
+		{
+			id: "0F660BD255226CBA"
+			title: "Pronto para a expedição"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/terra\"}}"
+			}
+			x: 20d
+			y: 4d
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+			]
+			tasks: [
+				{
+					id: "79C2501C13A81E36"
+					type: "jornada:classe"
+					class_key: "terra"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+				}
+				{
+					id: "2836367D745A8C39"
+					type: "checkmark"
+					title: "Revise o equipamento e faça um teste de combate"
+				}
+			]
+			rewards: [
+				{
+					id: "1A9D768D76F18198"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "76A0CF3A82AAB483"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"75B1423EDCEED1DD"
+				"7EEB145AB967ACA4"
+				"79975BA7D9057908"
+			]
+			optional: true
+		}
+	]
+	default_quest_shape: "square"
+}

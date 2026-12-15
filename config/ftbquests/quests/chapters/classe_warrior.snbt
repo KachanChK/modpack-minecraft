@@ -1,0 +1,813 @@
+{
+	id: "31A605ADE09CE544"
+	group: "7CF3FC8480127E2A"
+	filename: "classe_warrior"
+	title: "Guerreiro"
+	tags: [
+		"jornada_warrior"
+	]
+	icon: {
+		id: "spell_engine:spell_book"
+		tag: "{spell_engine:{item_model:\"rogues:item/spell_book/warrior\"}}"
+	}
+	order_index: 0
+	quests: [
+		{
+			id: "3CD381D0F91A6D06"
+			title: "Primeiro ponto"
+			description: [
+				"Linha de frente e abertura de espaço. Aproveite a distância do machado duplo e a rotação dos golpes do Better Combat."
+				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
+				"Rota de armas • Machado duplo de pedra → Machado duplo de ferro → Machado duplo de diamante → Machado duplo de netherite."
+				"Guarde o livro de Guerreiro nos Curios. O primeiro feitiço do livro é throw."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"rogues:item/spell_book/warrior\"}}"
+			}
+			x: 0d
+			y: 0d
+			tasks: [
+				{
+					id: "1B858C0781363610"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "warrior"
+					nodes: 1
+				}
+			]
+			rewards: [
+				{
+					id: "6BDC453B56183356"
+					type: "item"
+					item: "minecraft:shield"
+					count: 1
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "1E2FBC81FBD3717F"
+			title: "Arma intermediária · Machado duplo de ferro"
+			description: [
+				"Na receita, separe Iron ingot, Stick. Veja as quantidades exatas no JEI."
+				"Linha de frente e abertura de espaço. Aproveite a distância do machado duplo e a rotação dos golpes do Better Combat."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			icon: "rogues:iron_double_axe"
+			x: 8d
+			y: -4d
+			tasks: [
+				{
+					id: "67C6FDFADDC13E13"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "warrior"
+					nodes: 1
+				}
+				{
+					id: "011E78E7D1896380"
+					type: "item"
+					item: "rogues:iron_double_axe"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5AE7C660CF94AC02"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7155D69A7FC0F1E1"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "76BB9A3401B0A411"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"5DE5F9E6360B2299"
+			]
+		}
+		{
+			id: "777447FAA75222DB"
+			title: "Aplique sua especialização"
+			description: [
+				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
+				"Use o arremesso com distância suficiente para recuperar a iniciativa. Experimente em inimigos comuns e retome a guarda enquanto o livro recarrega."
+				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"rogues:item/spell_book/warrior\"}}"
+			}
+			x: 12d
+			y: 4d
+			tasks: [
+				{
+					id: "737A6E6ECF3FF994"
+					type: "jornada:classe"
+					title: "Invista em 4 nós deste ramo"
+					class_key: "warrior"
+					nodes: 4
+				}
+			]
+			rewards: [
+				{
+					id: "18D26424F815E006"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "70F2D87411658D50"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"738CBFE0A4CFDD3C"
+			]
+		}
+		{
+			id: "7D31434EEA8DA046"
+			title: "Domínio do ramo"
+			description: [
+				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
+				"Linha de frente e abertura de espaço. Aproveite a distância do machado duplo e a rotação dos golpes do Better Combat."
+				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"rogues:item/spell_book/warrior\"}}"
+			}
+			x: 16d
+			y: 4d
+			tasks: [
+				{
+					id: "7951421C36C4EA4B"
+					type: "jornada:classe"
+					title: "Invista em 8 nós deste ramo"
+					class_key: "warrior"
+					nodes: 8
+				}
+			]
+			rewards: [
+				{
+					id: "6438A6E046AB1B44"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "429CAD3AB13E7C69"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"777447FAA75222DB"
+			]
+		}
+		{
+			id: "5DE5F9E6360B2299"
+			title: "Arma inicial · Machado duplo de pedra"
+			icon: "rogues:stone_double_axe"
+			x: 4d
+			y: -4d
+			description: [
+				"Na receita, separe Stick. Veja as quantidades exatas no JEI."
+				"Linha de frente e abertura de espaço. Aproveite a distância do machado duplo e a rotação dos golpes do Better Combat."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "74AD90B75BEF38A8"
+					type: "jornada:classe"
+					class_key: "warrior"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "67FE23596FBC52F4"
+					type: "item"
+					item: "rogues:stone_double_axe"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "752ECAEDD43B9CCD"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"3CD381D0F91A6D06"
+			]
+		}
+		{
+			id: "7702F605C868E439"
+			title: "Arma intermediária · Machado duplo de diamante"
+			icon: "rogues:diamond_double_axe"
+			x: 12d
+			y: -4d
+			description: [
+				"Na receita, separe Diamond, Stick. Veja as quantidades exatas no JEI."
+				"Linha de frente e abertura de espaço. Aproveite a distância do machado duplo e a rotação dos golpes do Better Combat."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "4B9198BB134156EA"
+					type: "jornada:classe"
+					class_key: "warrior"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "2A8F771CD0D5F60D"
+					type: "item"
+					item: "rogues:diamond_double_axe"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "2DF16DAB378CD905"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"1E2FBC81FBD3717F"
+			]
+		}
+		{
+			id: "761C52B36EB8484C"
+			title: "Arma final · Machado duplo de netherite"
+			icon: "rogues:netherite_double_axe"
+			x: 16d
+			y: -4d
+			description: [
+				"Na bancada de ferraria, use Machado duplo de diamante, Netherite upgrade smithing template, Netherite ingot."
+				"Linha de frente e abertura de espaço. Aproveite a distância do machado duplo e a rotação dos golpes do Better Combat."
+				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+			]
+			tasks: [
+				{
+					id: "08629FB8D827257E"
+					type: "jornada:classe"
+					class_key: "warrior"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7B416639F3D310FC"
+					type: "item"
+					item: "rogues:netherite_double_axe"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6FC28346F8F2D21B"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7702F605C868E439"
+			]
+		}
+		{
+			id: "3AB83FB72F05158C"
+			title: "Traje inicial · Peitoral de guerreiro"
+			icon: "rogues:warrior_armor_chest"
+			x: 4d
+			y: 0d
+			description: [
+				"Na receita, separe String, Iron ingot, Leather. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Capacete de guerreiro · Peitoral de guerreiro · Leggings de guerreiro · Botas de guerreiro."
+			]
+			tasks: [
+				{
+					id: "4037976C4E113C01"
+					type: "jornada:classe"
+					class_key: "warrior"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7A7FF0AB5039F6E5"
+					type: "item"
+					item: "rogues:warrior_armor_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7EB353E5375F4349"
+					type: "item"
+					item: "rogues:warrior_armor_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "778F15B6F7FE8ED6"
+					type: "item"
+					item: "rogues:warrior_armor_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7FD53F63E109616E"
+					type: "item"
+					item: "rogues:warrior_armor_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4BAC7F99C91F1C48"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"3CD381D0F91A6D06"
+			]
+		}
+		{
+			id: "739A506049438F7F"
+			title: "Traje de progressão · Peitoral de berserker"
+			icon: "rogues:berserker_armor_chest"
+			x: 8d
+			y: 0d
+			description: [
+				"Na receita, separe Chain, Leather, Netherite scrap. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Capacete de berserker · Peitoral de berserker · Leggings de berserker · Botas de berserker."
+			]
+			tasks: [
+				{
+					id: "71EAF5874C2A5590"
+					type: "jornada:classe"
+					class_key: "warrior"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "6C8887D0896E8B32"
+					type: "item"
+					item: "rogues:berserker_armor_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "1BAA8CA624743B96"
+					type: "item"
+					item: "rogues:berserker_armor_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "706A71421DC89A42"
+					type: "item"
+					item: "rogues:berserker_armor_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "702D0AA62F10C757"
+					type: "item"
+					item: "rogues:berserker_armor_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "320017C235EF2C19"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"3AB83FB72F05158C"
+			]
+		}
+		{
+			id: "1411DBC13D4A559E"
+			title: "Traje de progressão · Peitoral de berserker de netherite"
+			icon: "rogues:netherite_berserker_armor_chest"
+			x: 12d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Peitoral de berserker, Netherite upgrade smithing template, Netherite ingot."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Capacete de berserker de netherite · Peitoral de berserker de netherite · Leggings de berserker de netherite · Botas de berserker de netherite."
+			]
+			tasks: [
+				{
+					id: "71D22A9F99D496AA"
+					type: "jornada:classe"
+					class_key: "warrior"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7A7F04C179D07910"
+					type: "item"
+					item: "rogues:netherite_berserker_armor_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7253509EF331DD73"
+					type: "item"
+					item: "rogues:netherite_berserker_armor_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7CCF0DE3CA5AA0D9"
+					type: "item"
+					item: "rogues:netherite_berserker_armor_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "790207959F322988"
+					type: "item"
+					item: "rogues:netherite_berserker_armor_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "701817B952B22761"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"739A506049438F7F"
+			]
+		}
+		{
+			id: "411DEAD3F56DBFE5"
+			title: "Traje final · Peitoral do Destruidor"
+			icon: "armory_rpgs:destroyer_armor_chest"
+			x: 16d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Peitoral de berserker de netherite, Modelo de Ferraria, Cristal Perdido do Campeão."
+				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
+				"Peças • Grande Elmo do Destruidor · Peitoral do Destruidor · Grevas do Destruidor · Botas do Destruidor."
+			]
+			tasks: [
+				{
+					id: "408782583B419B55"
+					type: "jornada:classe"
+					class_key: "warrior"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7F7EA8D885074A47"
+					type: "item"
+					item: "armory_rpgs:destroyer_armor_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "4E143F4DF08314C2"
+					type: "item"
+					item: "armory_rpgs:destroyer_armor_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7D2138C9BD169707"
+					type: "item"
+					item: "armory_rpgs:destroyer_armor_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "366AB9653D4CD6A6"
+					type: "item"
+					item: "armory_rpgs:destroyer_armor_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "743ABC1F6E1C8530"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"1411DBC13D4A559E"
+			]
+		}
+		{
+			id: "7678E8A969B5AFDB"
+			title: "Prepare sua bolsa"
+			icon: "minecraft:shield"
+			x: 4d
+			y: 4d
+			description: [
+				"Separe os itens para esta especialização • Shield ×1 · Cooked beef ×4."
+				"Leve o consumível ou equipamento indicado e organize um espaço livre para trocar de arma durante a luta."
+				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+			]
+			tasks: [
+				{
+					id: "7B3A8927B1EB995D"
+					type: "jornada:classe"
+					class_key: "warrior"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7CE020195B627626"
+					type: "item"
+					item: "minecraft:shield"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "44B907EAD289AC8C"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "32F4837EEB28786F"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"3CD381D0F91A6D06"
+			]
+		}
+		{
+			id: "738CBFE0A4CFDD3C"
+			title: "Primeiro feitiço em campo"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"rogues:item/spell_book/warrior\"}}"
+			}
+			x: 8d
+			y: 4d
+			description: [
+				"Use o arremesso com distância suficiente para recuperar a iniciativa. Experimente em inimigos comuns e retome a guarda enquanto o livro recarrega."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+			]
+			tasks: [
+				{
+					id: "25F23C725714359A"
+					type: "jornada:classe"
+					class_key: "warrior"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "2843BE118C08CE19"
+					type: "advancement"
+					advancement: "jornada:treino/warrior"
+					title: "Lance o feitiço inicial"
+				}
+			]
+			rewards: [
+				{
+					id: "717476CCCF3EB99F"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7678E8A969B5AFDB"
+				"1E2FBC81FBD3717F"
+			]
+		}
+		{
+			id: "7016DB03F54DDA40"
+			title: "Arma secundária · Glaive de ferro"
+			icon: "rogues:iron_glaive"
+			x: 12d
+			y: -8d
+			description: [
+				"Na receita, separe Iron ingot, Stick. Veja as quantidades exatas no JEI."
+				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+			]
+			tasks: [
+				{
+					id: "74912B3D593CAEAD"
+					type: "jornada:classe"
+					class_key: "warrior"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "792434FE3BB08850"
+					type: "item"
+					item: "rogues:iron_glaive"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "344491BA548C94A8"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"1E2FBC81FBD3717F"
+			]
+			optional: true
+		}
+		{
+			id: "1C1DE21F78BD99F3"
+			title: "Joias e acessórios"
+			icon: "jewelry:ruby_ring"
+			x: 8d
+			y: 8d
+			description: [
+				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
+				"Anel de rubi • Na receita, separe Rubi, Gold ingot. Veja as quantidades exatas no JEI."
+				"Colar de rubi • Na receita, separe Rubi, Gold ingot, String. Veja as quantidades exatas no JEI."
+			]
+			tasks: [
+				{
+					id: "61EDC0D0AC3B83B6"
+					type: "jornada:classe"
+					class_key: "warrior"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "5C44C93D1A3AB48F"
+					type: "item"
+					item: "jewelry:ruby_ring"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "706448C3F83140D2"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7678E8A969B5AFDB"
+			]
+			optional: true
+		}
+		{
+			id: "7B24342430ACE38F"
+			title: "Tesouros e variantes"
+			icon: "minecraft:amethyst_shard"
+			x: 16d
+			y: 8d
+			description: [
+				"Açougueiro de Lâmina Dupla • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Peitoral do Assalto • Na bancada de ferraria, use Peitoral de berserker, Modelo de Ferraria, Cristal Esquecido do Campeão."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+			]
+			tasks: [
+				{
+					id: "034457AA29339F4F"
+					type: "jornada:classe"
+					class_key: "warrior"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "786F7383D67458D7"
+					type: "checkmark"
+					title: "Escolha uma alternativa depois de consultar o JEI"
+				}
+			]
+			rewards: [
+				{
+					id: "5A781E37437EC6B4"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"1C1DE21F78BD99F3"
+				"761C52B36EB8484C"
+			]
+			optional: true
+		}
+		{
+			id: "332E376F3BF12BBC"
+			title: "Pronto para a expedição"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"rogues:item/spell_book/warrior\"}}"
+			}
+			x: 20d
+			y: 4d
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+			]
+			tasks: [
+				{
+					id: "5F886AE1A9043D6C"
+					type: "jornada:classe"
+					class_key: "warrior"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+				}
+				{
+					id: "7B132954C728FA59"
+					type: "checkmark"
+					title: "Revise o equipamento e faça um teste de combate"
+				}
+			]
+			rewards: [
+				{
+					id: "1D74D8FDD9D8D307"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "58208DC6142CFC7C"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"761C52B36EB8484C"
+				"411DEAD3F56DBFE5"
+				"7D31434EEA8DA046"
+			]
+			optional: true
+		}
+	]
+	default_quest_shape: "square"
+}

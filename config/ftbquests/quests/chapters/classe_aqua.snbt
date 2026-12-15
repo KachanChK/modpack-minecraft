@@ -1,0 +1,812 @@
+{
+	id: "0EEC591CE2A95CE8"
+	group: "7CF3FC8480127E2A"
+	filename: "classe_aqua"
+	title: "Mago da água"
+	tags: [
+		"jornada_aqua"
+	]
+	icon: {
+		id: "spell_engine:spell_book"
+		tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/aqua\"}}"
+	}
+	order_index: 12
+	quests: [
+		{
+			id: "70E405AA99BE0B3F"
+			title: "Primeiro ponto"
+			description: [
+				"Pressão com feixes da água. Faça o primeiro teste em terreno com linha de visão e leve uma saída para terra firme."
+				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
+				"Rota de armas • Kelp Wand → Aqua Wand → Aqua Staff → Netherite Aqua Staff."
+				"Guarde o livro de Mago da água nos Curios. O primeiro feitiço do livro é aqua bubble beam."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/aqua\"}}"
+			}
+			x: 0d
+			y: 0d
+			tasks: [
+				{
+					id: "74AE9CBFCCE6DEEB"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "aqua"
+					nodes: 1
+				}
+			]
+			rewards: [
+				{
+					id: "5EFFB58539314800"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "7D71C3F09D4844AB"
+			title: "Arma intermediária · Aqua Wand"
+			description: [
+				"Na receita, separe Glow ink sac, Gold ingot. Veja as quantidades exatas no JEI."
+				"Pressão com feixes da água. Faça o primeiro teste em terreno com linha de visão e leve uma saída para terra firme."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			icon: "elemental_wizards_rpg:wand_aqua"
+			x: 8d
+			y: -4d
+			tasks: [
+				{
+					id: "47AF115F0DADB84A"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "aqua"
+					nodes: 1
+				}
+				{
+					id: "6E3D65727B646E1C"
+					type: "item"
+					item: "elemental_wizards_rpg:wand_aqua"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7A1445510F32C24B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7012DA1F42128CAC"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "7F9FEDD672E51BB8"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7C2C34EAFFE7C7B4"
+			]
+		}
+		{
+			id: "670368EAC4DBF143"
+			title: "Aplique sua especialização"
+			description: [
+				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
+				"Use Bubble Beam contra um alvo visível. Ajuste a direção durante o feixe e veja até que distância consegue acompanhá-lo."
+				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/aqua\"}}"
+			}
+			x: 12d
+			y: 4d
+			tasks: [
+				{
+					id: "7DFB2EF4D1493A52"
+					type: "jornada:classe"
+					title: "Invista em 4 nós deste ramo"
+					class_key: "aqua"
+					nodes: 4
+				}
+			]
+			rewards: [
+				{
+					id: "73C8DDCDE3007167"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "7CA44ED96149B6BB"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7A39C352D5112B84"
+			]
+		}
+		{
+			id: "69FCCEFC2FB378D5"
+			title: "Domínio do ramo"
+			description: [
+				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
+				"Pressão com feixes da água. Faça o primeiro teste em terreno com linha de visão e leve uma saída para terra firme."
+				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/aqua\"}}"
+			}
+			x: 16d
+			y: 4d
+			tasks: [
+				{
+					id: "7DBD56074EF50567"
+					type: "jornada:classe"
+					title: "Invista em 8 nós deste ramo"
+					class_key: "aqua"
+					nodes: 8
+				}
+			]
+			rewards: [
+				{
+					id: "7A7ED0EB3A3BB5C3"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "00DA3D22F05D0B7A"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"670368EAC4DBF143"
+			]
+		}
+		{
+			id: "7C2C34EAFFE7C7B4"
+			title: "Arma inicial · Kelp Wand"
+			icon: "elemental_wizards_rpg:wand_kelp"
+			x: 4d
+			y: -4d
+			description: [
+				"Na receita, separe Kelp, Stick. Veja as quantidades exatas no JEI."
+				"Pressão com feixes da água. Faça o primeiro teste em terreno com linha de visão e leve uma saída para terra firme."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "277D653565B2DDCC"
+					type: "jornada:classe"
+					class_key: "aqua"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7DEFC9495024A907"
+					type: "item"
+					item: "elemental_wizards_rpg:wand_kelp"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3606CB060FEC5555"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"70E405AA99BE0B3F"
+			]
+		}
+		{
+			id: "7F96EF19274B7357"
+			title: "Arma intermediária · Aqua Staff"
+			icon: "elemental_wizards_rpg:staff_aqua"
+			x: 12d
+			y: -4d
+			description: [
+				"Na receita, separe Prismarine crystals, Gold ingot. Veja as quantidades exatas no JEI."
+				"Pressão com feixes da água. Faça o primeiro teste em terreno com linha de visão e leve uma saída para terra firme."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "72BEEBA9B0F8197C"
+					type: "jornada:classe"
+					class_key: "aqua"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7CBD9B2C70ED0B7C"
+					type: "item"
+					item: "elemental_wizards_rpg:staff_aqua"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "75E026D9818CFCC1"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7D71C3F09D4844AB"
+			]
+		}
+		{
+			id: "75EBB24E577A177D"
+			title: "Arma final · Netherite Aqua Staff"
+			icon: "elemental_wizards_rpg:staff_netherite_aqua"
+			x: 16d
+			y: -4d
+			description: [
+				"Na bancada de ferraria, use Aqua Staff, Netherite upgrade smithing template, Netherite ingot."
+				"Pressão com feixes da água. Faça o primeiro teste em terreno com linha de visão e leve uma saída para terra firme."
+				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+			]
+			tasks: [
+				{
+					id: "6CCAB3325A69D0FD"
+					type: "jornada:classe"
+					class_key: "aqua"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7D7565BC1502DCB6"
+					type: "item"
+					item: "elemental_wizards_rpg:staff_netherite_aqua"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7B3B1E6134772FE7"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7F96EF19274B7357"
+			]
+		}
+		{
+			id: "64AE4FF8532A1A90"
+			title: "Traje inicial · Elemental Apprentice Robe Top"
+			icon: "elemental_wizards_rpg:elemental_chest"
+			x: 4d
+			y: 0d
+			description: [
+				"Na receita, separe Elemental Essence. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Elemental Apprentice Hat · Elemental Apprentice Robe Top · Elemental Apprentice Robe Bottom · Elemental Apprentice Boots."
+			]
+			tasks: [
+				{
+					id: "204976E7B649D81C"
+					type: "jornada:classe"
+					class_key: "aqua"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "2BBB4DC92638E42A"
+					type: "item"
+					item: "elemental_wizards_rpg:elemental_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "70163C970BF67465"
+					type: "item"
+					item: "elemental_wizards_rpg:elemental_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "717EF0FBCB845742"
+					type: "item"
+					item: "elemental_wizards_rpg:elemental_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7C8D782E0FE73683"
+					type: "item"
+					item: "elemental_wizards_rpg:elemental_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "69165E30CFBD2EA1"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"70E405AA99BE0B3F"
+			]
+		}
+		{
+			id: "0EE452D30AB2CC5F"
+			title: "Traje de progressão · Aqua Robe Top"
+			icon: "elemental_wizards_rpg:kelp_chest"
+			x: 8d
+			y: 0d
+			description: [
+				"Na receita, separe Kelp, Prismarine crystals. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Aqua Hat · Aqua Robe Top · Aqua Robe Bottom · Aqua Boots."
+			]
+			tasks: [
+				{
+					id: "7AC097591B51CD7F"
+					type: "jornada:classe"
+					class_key: "aqua"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "5D7E9865EEC69F36"
+					type: "item"
+					item: "elemental_wizards_rpg:kelp_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "3BD3785393DDEF15"
+					type: "item"
+					item: "elemental_wizards_rpg:kelp_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7D3AD9DB4437076F"
+					type: "item"
+					item: "elemental_wizards_rpg:kelp_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "762C44697ABA946C"
+					type: "item"
+					item: "elemental_wizards_rpg:kelp_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7BBEE70D13A05AA9"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"64AE4FF8532A1A90"
+			]
+		}
+		{
+			id: "02E1C6BD9A61BCB6"
+			title: "Traje de progressão · Netherite Aqua Robe Top"
+			icon: "elemental_wizards_rpg:netherite_kelp_chest"
+			x: 12d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Aqua Robe Top, Netherite upgrade smithing template, Netherite ingot."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Netherite Aqua Hat · Netherite Aqua Robe Top · Netherite Aqua Robe Bottom · Netherite Aqua Boots."
+			]
+			tasks: [
+				{
+					id: "759CD2D3521FA85E"
+					type: "jornada:classe"
+					class_key: "aqua"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "77950613417CE411"
+					type: "item"
+					item: "elemental_wizards_rpg:netherite_kelp_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "6BFC05F1BA8039A0"
+					type: "item"
+					item: "elemental_wizards_rpg:netherite_kelp_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "73270AAE1FF3CFD0"
+					type: "item"
+					item: "elemental_wizards_rpg:netherite_kelp_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "30E5E2863EC14DCC"
+					type: "item"
+					item: "elemental_wizards_rpg:netherite_kelp_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6F57688970C4B6B7"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"0EE452D30AB2CC5F"
+			]
+		}
+		{
+			id: "764E3170AFEB14AE"
+			title: "Traje final · Ocean Robe Top"
+			icon: "elemental_wizards_rpg:ocean_robe_chest"
+			x: 16d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Netherite Aqua Robe Top, Modelo de Ferraria, Warden's Lost Crystal."
+				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
+				"Peças • Ocean Hat · Ocean Robe Top · Ocean Robe Bottom · Ocean Boots."
+			]
+			tasks: [
+				{
+					id: "77D1ED56D0C5BF0A"
+					type: "jornada:classe"
+					class_key: "aqua"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "477B298DA4B40A16"
+					type: "item"
+					item: "elemental_wizards_rpg:ocean_robe_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "04766F846C0B7C53"
+					type: "item"
+					item: "elemental_wizards_rpg:ocean_robe_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "15E4BD87F256F888"
+					type: "item"
+					item: "elemental_wizards_rpg:ocean_robe_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "32B776CEF7FB2133"
+					type: "item"
+					item: "elemental_wizards_rpg:ocean_robe_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "78A6FC36559B8F02"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"02E1C6BD9A61BCB6"
+			]
+		}
+		{
+			id: "7D3966BC6F1AE6C1"
+			title: "Prepare sua bolsa"
+			icon: "more_rpg_classes:aqua_stone"
+			x: 4d
+			y: 4d
+			description: [
+				"Separe os itens para esta especialização • Water Rune ×6 · Bolsa de Runas ×1."
+				"Use a bolsa para guardar reagentes. Confira a runa indicada em cada magia no livro."
+				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+			]
+			tasks: [
+				{
+					id: "00A85BE7688C2BB4"
+					type: "jornada:classe"
+					class_key: "aqua"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "749517632BDD969F"
+					type: "item"
+					item: "more_rpg_classes:aqua_stone"
+					count: 6L
+					consume_items: false
+				}
+				{
+					id: "7D6D2E0632F4774B"
+					type: "item"
+					item: "runes:small_rune_pouch"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "47642F8386C4DF78"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"70E405AA99BE0B3F"
+			]
+		}
+		{
+			id: "7A39C352D5112B84"
+			title: "Primeiro feitiço em campo"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/aqua\"}}"
+			}
+			x: 8d
+			y: 4d
+			description: [
+				"Use Bubble Beam contra um alvo visível. Ajuste a direção durante o feixe e veja até que distância consegue acompanhá-lo."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+			]
+			tasks: [
+				{
+					id: "787A850D78B63B96"
+					type: "jornada:classe"
+					class_key: "aqua"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "75D9A8EBD0B599AF"
+					type: "advancement"
+					advancement: "jornada:treino/aqua"
+					title: "Lance o feitiço inicial"
+				}
+			]
+			rewards: [
+				{
+					id: "085D9F5B42A04D30"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7D3966BC6F1AE6C1"
+				"7D71C3F09D4844AB"
+			]
+		}
+		{
+			id: "74C0CEE2830BFBA4"
+			title: "Arma secundária · Netherite Aqua Wand"
+			icon: "elemental_wizards_rpg:wand_netherite_aqua"
+			x: 12d
+			y: -8d
+			description: [
+				"Na bancada de ferraria, use Aqua Wand, Netherite upgrade smithing template, Netherite ingot."
+				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+			]
+			tasks: [
+				{
+					id: "7782B12CB0F1FB7B"
+					type: "jornada:classe"
+					class_key: "aqua"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "73B814C8C044CDCB"
+					type: "item"
+					item: "elemental_wizards_rpg:wand_netherite_aqua"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "78C1257BFC93F7BC"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7D71C3F09D4844AB"
+			]
+			optional: true
+		}
+		{
+			id: "40D9F9A0F7E0E2F0"
+			title: "Joias e acessórios"
+			icon: "additional_rpg_jewelry:aquamarine_ring"
+			x: 8d
+			y: 8d
+			description: [
+				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
+				"Aquamarine Ring • Na receita, separe Gold ingot, Aquamarine. Veja as quantidades exatas no JEI."
+				"Aquamarine Necklace • Na receita, separe String, Gold ingot, Aquamarine. Veja as quantidades exatas no JEI."
+			]
+			tasks: [
+				{
+					id: "7B041040FA333196"
+					type: "jornada:classe"
+					class_key: "aqua"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "6F5982BAE7A434EE"
+					type: "item"
+					item: "additional_rpg_jewelry:aquamarine_ring"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "26958793FB1E3784"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7D3966BC6F1AE6C1"
+			]
+			optional: true
+		}
+		{
+			id: "7B5570DE582B4078"
+			title: "Tesouros e variantes"
+			icon: "minecraft:amethyst_shard"
+			x: 16d
+			y: 8d
+			description: [
+				"Poseidon's Ring • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+			]
+			tasks: [
+				{
+					id: "738C5691982133D5"
+					type: "jornada:classe"
+					class_key: "aqua"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7F8591D9814ACA8D"
+					type: "checkmark"
+					title: "Escolha uma alternativa depois de consultar o JEI"
+				}
+			]
+			rewards: [
+				{
+					id: "7B4A74DFC67CF711"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"40D9F9A0F7E0E2F0"
+				"75EBB24E577A177D"
+			]
+			optional: true
+		}
+		{
+			id: "2B70DD8C0C4FEED3"
+			title: "Pronto para a expedição"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/aqua\"}}"
+			}
+			x: 20d
+			y: 4d
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+			]
+			tasks: [
+				{
+					id: "7F2A4440D57B984E"
+					type: "jornada:classe"
+					class_key: "aqua"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+				}
+				{
+					id: "7C1406B09DF9A65C"
+					type: "checkmark"
+					title: "Revise o equipamento e faça um teste de combate"
+				}
+			]
+			rewards: [
+				{
+					id: "78B3C8E88234A7A9"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "3831E40649A5ECF6"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"75EBB24E577A177D"
+				"764E3170AFEB14AE"
+				"69FCCEFC2FB378D5"
+			]
+			optional: true
+		}
+	]
+	default_quest_shape: "square"
+}

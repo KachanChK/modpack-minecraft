@@ -1,0 +1,250 @@
+{
+	id: "10B684DF5EEDD2AA"
+	group: "540701BB24D58A69"
+	filename: "02_rpg"
+	title: "Guia de classes e magia"
+	icon: "minecraft:enchanted_book"
+	order_index: 1
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6556640FF3467C90"
+			title: "Mesa de vinculação"
+			description: [
+				"Confira a receita de Spell Binding Table no JEI. Coloque seu livro na mesa e adicione magias do repertório usando os reagentes e níveis exibidos."
+				"A bancada comum fabrica os 20 livros básicos. Cada livro já tem uma magia inicial. O primeiro ponto no ramo também entrega um exemplar."
+				"Objetivo de inventário • Spell binding. Deixe o livro registrar o item antes de usar ou guardar o material."
+			]
+			icon: "spell_engine:spell_binding"
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"76A3CA36399C6D2B"
+			]
+			tasks: [
+				{
+					id: "23F9A8BDD06DEBCA"
+					type: "item"
+					item: "spell_engine:spell_binding"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "63A512B48AF2DF0A"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "72B1C149367C2B66"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+			]
+			optional: true
+		}
+		{
+			id: "647458E251F1AD67"
+			title: "Abra a árvore"
+			description: [
+				"Abra Classes · 2 caminhos pelo atalho de Pufferfish Skills. Passe o mouse sobre os quadrados centrais para ver a classe de cada caminho."
+				"Você já tem um ponto disponível. Investir é opcional. Para decidir depois, deixe o ponto guardado."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Mostre o item no JEI com o atalho de receitas. Abra o livro de magias e teste em campo com a arma e os reagentes indicados."
+				"Os pontos de classe vêm principalmente da experiência de combate. A campanha tem somente três pontos extras, distribuídos entre o Labirinto, o dragão do End e os colossos."
+			]
+			icon: "minecraft:experience_bottle"
+			x: 5.40d
+			y: -1.15d
+			dependencies: [
+				"76A3CA36399C6D2B"
+			]
+			tasks: [
+				{
+					id: "5CE27691AC737846"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "50B3FD4DBCB2C657"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "344816FF791197F3"
+					type: "item"
+					item: "minecraft:paper"
+					count: 8
+					team_reward: false
+				}
+			]
+			optional: true
+		}
+		{
+			id: "4A80DE0BF5746778"
+			title: "Oficina de runas"
+			description: [
+				"Fabrique o altar de runas e consulte o JEI para produzir as runas usadas pelas magias que exigem reagentes."
+				"Na receita, separe Gold ingot. Veja as quantidades exatas no JEI."
+				"Mostre o item no JEI com o atalho de receitas. Abra o livro de magias e teste em campo com a arma e os reagentes indicados."
+			]
+			icon: "runes:crafting_altar"
+			x: 5.40d
+			y: 1.15d
+			optional: true
+			dependencies: [
+				"6556640FF3467C90"
+			]
+			tasks: [
+				{
+					id: "6C8CA00030DF903D"
+					type: "item"
+					item: "runes:crafting_altar"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6A7196862AC8D93E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "798CC3683E973467"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "40B650F4CB0B9FCD"
+			title: "Bolsa de runas"
+			description: [
+				"Obtenha uma bolsa pequena, equipe no slot correto e armazene as runas de que sua especialização precisa."
+				"Objetivo de inventário • Bolsa de Runas. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Mostre o item no JEI com o atalho de receitas. Abra o livro de magias e teste em campo com a arma e os reagentes indicados."
+			]
+			icon: "runes:small_rune_pouch"
+			x: 10.80d
+			y: -2.30d
+			optional: true
+			dependencies: [
+				"4A80DE0BF5746778"
+			]
+			tasks: [
+				{
+					id: "064284853532F0AC"
+					type: "item"
+					item: "runes:small_rune_pouch"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "283B957746FED019"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3999E9EFD964BC9E"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "1E064D4A83FFFDC6"
+			title: "Domine uma nova habilidade"
+			description: [
+				"Abra os Curios no inventário e use os dois espaços de Livro de magias. Você pode equipar livros de qualquer classe."
+				"Com dois equipados, pressione N para alternar. A barra segue o livro indicado no HUD. O atalho pode ser trocado em Opções → Controles → Jornada do Teste."
+				"Use uma arma compatível e leve os reagentes do feitiço. Para alternar durante um combate, termine a conjuração atual primeiro."
+				"Consulte o custo de cada magia no livro. Leve as runas indicadas e teste em local seguro. Algumas magias exigem segurar ou soltar o atalho no momento certo."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Na sua página de classe, a missão de conjuração usa o primeiro feitiço do livro. Tenha a arma recomendada na mão, equipe o livro e registre o lançamento."
+			]
+			icon: "minecraft:enchanted_book"
+			x: 10.80d
+			y: 0.00d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"6556640FF3467C90"
+				"647458E251F1AD67"
+			]
+			tasks: [
+				{
+					id: "0936F9DEB38AD86A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6B0C44B8D0F16DA9"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "3FD7833EF39ECE42"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+			]
+			optional: true
+		}
+		{
+			id: "48FC7015E0626068"
+			title: "Reavaliar a build"
+			description: [
+				"O Orbe do Esquecimento redefine os pontos da árvore conforme a função do mod. Os espaços de classe já escolhidos continuam reservados. Para voltar a investir, escolha os quadrados dos mesmos ramos."
+				"Objetivo de inventário • Orbe do Esquecimento. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Mostre o item no JEI com o atalho de receitas. Abra o livro de magias e teste em campo com a arma e os reagentes indicados."
+			]
+			icon: "skill_tree_rpgs:orb_of_oblivion"
+			x: 10.80d
+			y: 2.30d
+			optional: true
+			dependencies: [
+				"647458E251F1AD67"
+			]
+			tasks: [
+				{
+					id: "64ABAA04D98853A9"
+					type: "item"
+					item: "skill_tree_rpgs:orb_of_oblivion"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "603E35A6F8AC1390"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "02FF640CBB7DB546"
+					type: "item"
+					item: "minecraft:paper"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+	]
+}
+

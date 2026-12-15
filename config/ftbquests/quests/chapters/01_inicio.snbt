@@ -1,0 +1,387 @@
+{
+	id: "430E2F965BC33EA5"
+	group: "540701BB24D58A69"
+	filename: "01_inicio"
+	title: "01 · O despertar"
+	icon: "minecraft:campfire"
+	order_index: 0
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "76A3CA36399C6D2B"
+			title: "Bem-vindo, aventureiro"
+			description: [
+				"Abra o livro pelo ícone de missões no inventário. Comece por Oficina improvisada, acampamento e ferro. Clique nas missões verdes para resgatar as recompensas."
+				"As setas mostram o que libera a próxima missão. Abra a lista de dependências de uma missão bloqueada para ver o que falta."
+				"Com amigos, criem uma equipe pelo FTB Teams antes de avançar. A campanha acompanha a equipe. Cada jogador escolhe os seus caminhos na árvore."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"A aba Campanha · Expedições agora inclui a trilha dos dragões. Você pode começar a criação quando o grupo quiser; os outros capítulos abrem pelos próprios marcos."
+			]
+			icon: "minecraft:campfire"
+			x: 0.00d
+			y: 0.00d
+			shape: "gear"
+			size: 1.4d
+			tasks: [
+				{
+					id: "169936E9B3CDD099"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1803820E9AD1959C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "7B9A0AB9A0863824"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "472A9DDC2160379F"
+			title: "Como funcionam as classes"
+			description: [
+				"Quando quiser explorar as classes, abra Opções → Controles e procure Pufferfish Skills. Use a tecla indicada e escolha a aba Classes · 2 caminhos."
+				"Você começa com um ponto de classe. Inspecione os quadrados centrais da árvore e clique no primeiro nó do ramo desejado para receber seu livro."
+				"Ganhe novos pontos em combate e escolha uma segunda classe quando quiser. Ao abrir dois ramos, os demais ficam bloqueados. O Orbe permite redistribuir pontos dentro das classes já escolhidas."
+				"Confira as páginas no grupo Classes. Os nomes ficam visíveis e as páginas abrem conforme você investe no primeiro quadrado do ramo."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+			]
+			icon: "minecraft:enchanted_book"
+			x: 5.40d
+			y: -1.15d
+			dependencies: [
+				"76A3CA36399C6D2B"
+			]
+			tasks: [
+				{
+					id: "0B57B14E895C66CF"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5FF5F9F5B19344E6"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "0CC7D38910AE84B7"
+					type: "item"
+					item: "minecraft:bread"
+					count: 3
+					team_reward: false
+				}
+			]
+			optional: true
+		}
+		{
+			id: "55B2813226226D0F"
+			title: "Oficina improvisada"
+			description: [
+				"Fabrique uma bancada de trabalho. Use JEI para consultar receitas clicando no item ou com a tecla de receita configurada."
+				"Objetivo de inventário • Crafting table. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"O livro salva cada tarefa concluída. Se estiverem em equipe, combinem quem traz material e quem vai cumprir o objetivo de combate."
+			]
+			icon: "minecraft:crafting_table"
+			x: 5.40d
+			y: 1.15d
+			dependencies: [
+				"76A3CA36399C6D2B"
+			]
+			tasks: [
+				{
+					id: "7638036D31C3E3BE"
+					type: "item"
+					item: "minecraft:crafting_table"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "72C68E1D843EC6A7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3BC98D3A0F569FEA"
+					type: "item"
+					item: "minecraft:torch"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "6B0A3628F7F0C79C"
+			title: "Prepare o acampamento"
+			description: [
+				"Faça uma fornalha e 8 tochas. Monte um abrigo iluminado antes da primeira noite e use uma cama da cor que preferir para marcar seu ponto de retorno."
+				"Separe os itens • Furnace · Torch. Mostre cada um ao livro antes de reutilizar os materiais."
+				"O livro salva cada tarefa concluída. Se estiverem em equipe, combinem quem traz material e quem vai cumprir o objetivo de combate."
+			]
+			icon: "minecraft:torch"
+			x: 10.80d
+			y: -1.15d
+			dependencies: [
+				"55B2813226226D0F"
+			]
+			tasks: [
+				{
+					id: "30DCC996F9800E3C"
+					type: "item"
+					item: "minecraft:furnace"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "2DC69EFFEC614C9B"
+					type: "item"
+					item: "minecraft:torch"
+					count: 8L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "550FA2954EACC46F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4BB6D058C8F105F2"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0B9CA3A1F5179C69"
+			title: "Metal do aprendiz"
+			description: [
+				"Minere e funda ferro. Reserve parte para escudo, ferramentas e armas de sua classe."
+				"Objetivo de inventário • Iron ingot. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"O livro salva cada tarefa concluída. Se estiverem em equipe, combinem quem traz material e quem vai cumprir o objetivo de combate."
+			]
+			icon: "minecraft:iron_ingot"
+			x: 10.80d
+			y: 1.15d
+			dependencies: [
+				"55B2813226226D0F"
+			]
+			tasks: [
+				{
+					id: "121059E2A0B6D7E7"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "18AB084D7C72E972"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "38AE9F0CD62BC0FD"
+					type: "item"
+					item: "minecraft:coal"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "1A11F06EBF99F924"
+			title: "Prepare-se para lutar"
+			description: [
+				"Faça um escudo e um balde de água. Prepare comida e use qualquer arma com que se sinta confortável. Procure a tecla de esquiva do Combat Roll nos controles."
+				"Separe os itens • Shield · Water bucket. Mostre cada um ao livro antes de reutilizar os materiais."
+				"O livro salva cada tarefa concluída. Se estiverem em equipe, combinem quem traz material e quem vai cumprir o objetivo de combate."
+			]
+			icon: "minecraft:shield"
+			x: 16.20d
+			y: 0.00d
+			dependencies: [
+				"0B9CA3A1F5179C69"
+				"6B0A3628F7F0C79C"
+			]
+			tasks: [
+				{
+					id: "54D28AFED2C7B18B"
+					type: "item"
+					item: "minecraft:shield"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "782BFD1F3F4CAE65"
+					type: "item"
+					item: "minecraft:water_bucket"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "21254497F01D7DB8"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "71CAFC0E68D7B64F"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "22AFF0C7BD29D327"
+					type: "item"
+					item: "minecraft:torch"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5643844F27A8ABDD"
+			title: "Primeiros contratos"
+			description: [
+				"Derrote zumbis e esqueletos. Em grupo, protejam quem ataca à distância e tragam comida para recuperar vida. Você pode avançar sem gastar nenhum ponto de classe."
+				"Cada derrota conta para a equipe enquanto o contrato estiver ativo. Confira os alvos e o contador no livro antes de trocar de região."
+				"O livro salva cada tarefa concluída. Se estiverem em equipe, combinem quem traz material e quem vai cumprir o objetivo de combate."
+			]
+			icon: "minecraft:iron_sword"
+			x: 21.60d
+			y: 0.00d
+			dependencies: [
+				"1A11F06EBF99F924"
+			]
+			tasks: [
+				{
+					id: "55032C4D3108E658"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 5L
+				}
+				{
+					id: "23710A7DC32A6EC1"
+					type: "kill"
+					entity: "minecraft:skeleton"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "772B31267215BDE2"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "7B0F5D2E218C6DA0"
+					type: "item"
+					item: "minecraft:bread"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0EBAEE14DCFFF42E"
+			title: "A primeira descoberta"
+			description: [
+				"Encontre três diamantes para uma picareta ou para encantar equipamento. A guilda aceita que vocês explorem enquanto procuram o minério."
+				"Objetivo de inventário • Diamond. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"O livro salva cada tarefa concluída. Se estiverem em equipe, combinem quem traz material e quem vai cumprir o objetivo de combate."
+			]
+			icon: "minecraft:diamond"
+			x: 27.00d
+			y: 0.00d
+			dependencies: [
+				"1A11F06EBF99F924"
+			]
+			tasks: [
+				{
+					id: "6C3BF2444A8794CD"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 3L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7CD8060AB47A5A00"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "40E7B19723704EB1"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 4
+					team_reward: false
+				}
+			]
+			optional: true
+		}
+		{
+			id: "1D94C7CF16BEAD50"
+			title: "Aventureiros reunidos"
+			description: [
+				"Comece pelo contrato do guardião de Mowzie e pelo Labirinto em Expedições. Abra As chamas do Nether e Titãs da destruição quando estiver pronto. As três frentes levam à caçada do Cataclysm."
+				"Tecnologia, cultivo, decoração e forja ficam no grupo Trilhas opcionais. Avance nelas no ritmo da equipe."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Se quiser variar as aventuras, alterne uma sessão de chefes com uma expedição de cartografia, uma construção ou a criação de dragões."
+			]
+			icon: "minecraft:compass"
+			x: 32.40d
+			y: 0.00d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"5643844F27A8ABDD"
+			]
+			tasks: [
+				{
+					id: "26FAFAF39334375A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7B11CFD5B82BFA48"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "777C4BECF862A2EA"
+					type: "item"
+					item: "minecraft:compass"
+					count: 1
+					team_reward: false
+				}
+				{
+					id: "57F95761375C2081"
+					type: "item"
+					item: "minecraft:paper"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+	]
+}

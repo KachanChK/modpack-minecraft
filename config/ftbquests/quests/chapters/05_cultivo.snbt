@@ -1,0 +1,655 @@
+{
+	id: "5AA82BA94D1FE822"
+	group: "34642A07A0346BD1"
+	filename: "05_cultivo"
+	title: "Fazenda de essências"
+	icon: "mysticalagriculture:inferium_essence"
+	order_index: 4
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3EE408EE095A8ECE"
+			title: "A primeira essência"
+			description: [
+				"Minere Inferium ou consiga suas essências por drops. Preserve reservas e consulte as receitas de cultivo."
+				"Objetivo de inventário • Essência de Inferium. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Mantenha uma reserva de essência e teste uma semente de cada vez. Cultivos de nível alto podem exigir solo e insumos correspondentes."
+			]
+			icon: "mysticalagriculture:inferium_essence"
+			x: 0.00d
+			y: -1.15d
+			dependencies: [
+				"0B9CA3A1F5179C69"
+			]
+			tasks: [
+				{
+					id: "0CB6B37725D617E4"
+					type: "item"
+					item: "mysticalagriculture:inferium_essence"
+					count: 8L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "638E43DE4288E209"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "72CBDCECEDDF4A3C"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "1EA443EEF49307D1"
+			title: "Fragmentos de prosperidade"
+			description: [
+				"Minere Prosperity Ore e reúna os fragmentos usados em sementes e componentes."
+				"Objetivo de inventário • Fragmento de Prosperidade. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Mantenha uma reserva de essência e teste uma semente de cada vez. Cultivos de nível alto podem exigir solo e insumos correspondentes."
+			]
+			icon: "mysticalagriculture:prosperity_shard"
+			x: 0.00d
+			y: 1.15d
+			dependencies: [
+				"0B9CA3A1F5179C69"
+			]
+			tasks: [
+				{
+					id: "76F1B2D07A9BEE94"
+					type: "item"
+					item: "mysticalagriculture:prosperity_shard"
+					count: 8L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1DBD437C2FDC509A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "72B2F505260E35A6"
+					type: "item"
+					item: "minecraft:coal"
+					count: 5
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "25F8E0AC3997F8A1"
+			title: "Solo encantado"
+			description: [
+				"Fabrique Inferium Farmland para melhorar o cultivo de essências."
+				"Na receita, separe Essência de Inferium, Dirt. Veja as quantidades exatas no JEI."
+				"Mantenha uma reserva de essência e teste uma semente de cada vez. Cultivos de nível alto podem exigir solo e insumos correspondentes."
+			]
+			icon: "mysticalagriculture:inferium_farmland"
+			x: 5.40d
+			y: -2.30d
+			dependencies: [
+				"3EE408EE095A8ECE"
+			]
+			tasks: [
+				{
+					id: "7DD51A51A3E39748"
+					type: "item"
+					item: "mysticalagriculture:inferium_farmland"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "56A79E97BA201CBA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7AF35BB487D087FA"
+					type: "item"
+					item: "minecraft:gold_nugget"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "2C8E060F10C69F0B"
+			title: "Ritual de infusão"
+			description: [
+				"Monte a Infusion Altar e os oito pedestais ao redor, conforme o JEI e o guia do mod."
+				"Na receita, separe Stone, Red wool. Veja as quantidades exatas no JEI."
+				"Mantenha uma reserva de essência e teste uma semente de cada vez. Cultivos de nível alto podem exigir solo e insumos correspondentes."
+			]
+			icon: "mysticalagriculture:infusion_altar"
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"3EE408EE095A8ECE"
+				"1EA443EEF49307D1"
+			]
+			tasks: [
+				{
+					id: "1B70DE35752434C9"
+					type: "item"
+					item: "mysticalagriculture:infusion_altar"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1097203253595662"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "5AE6BF6AA488FED4"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "02753610DC8613CD"
+			title: "Círculo de infusão"
+			description: [
+				"Produza os oito pedestais. Posicione-os ao redor do altar e utilize os ingredientes especificados pela receita."
+				"Na receita, separe Stone, Red wool. Veja as quantidades exatas no JEI."
+				"Mantenha uma reserva de essência e teste uma semente de cada vez. Cultivos de nível alto podem exigir solo e insumos correspondentes."
+			]
+			icon: "mysticalagriculture:infusion_pedestal"
+			x: 10.80d
+			y: -1.15d
+			dependencies: [
+				"2C8E060F10C69F0B"
+			]
+			tasks: [
+				{
+					id: "6AFFD694D3060426"
+					type: "item"
+					item: "mysticalagriculture:infusion_pedestal"
+					count: 8L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4A2694E50C1B20B3"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "5B206A859281AD56"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "6A1A38EF1610428C"
+			title: "Cristal de infusão"
+			description: [
+				"Fabrique o cristal para converter essências em tiers superiores."
+				"Na receita, separe Fragmento de Prosperidade, Essência de Inferium. Veja as quantidades exatas no JEI."
+				"Mantenha uma reserva de essência e teste uma semente de cada vez. Cultivos de nível alto podem exigir solo e insumos correspondentes."
+			]
+			icon: "mysticalagriculture:infusion_crystal"
+			x: 5.40d
+			y: 2.30d
+			dependencies: [
+				"3EE408EE095A8ECE"
+			]
+			tasks: [
+				{
+					id: "224ABF4DC750D6A8"
+					type: "item"
+					item: "mysticalagriculture:infusion_crystal"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "57786D2D806D8CCF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "42FA99E76013E98A"
+					type: "item"
+					item: "minecraft:coal"
+					count: 5
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "6ABBED6B8D06FBF6"
+			title: "Essência Prudentium"
+			description: [
+				"Converta as essências do tier anterior usando o cristal. Faça uma reserva para sementes e equipamentos; JEI mostra a cadeia de fabricação."
+				"Na receita, separe Prudentium block. Veja as quantidades exatas no JEI."
+				"Mantenha uma reserva de essência e teste uma semente de cada vez. Cultivos de nível alto podem exigir solo e insumos correspondentes."
+			]
+			icon: "mysticalagriculture:prudentium_essence"
+			x: 10.80d
+			y: 1.15d
+			dependencies: [
+				"6A1A38EF1610428C"
+			]
+			tasks: [
+				{
+					id: "120B9E9415D36F04"
+					type: "item"
+					item: "mysticalagriculture:prudentium_essence"
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7597EE42D72164F5"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "43E79B0F67A6B8D1"
+					type: "item"
+					item: "minecraft:gold_nugget"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "22AF67CEB76BE2DC"
+			title: "Essência Tertium"
+			description: [
+				"Converta as essências do tier anterior usando o cristal. Faça uma reserva para sementes e equipamentos; JEI mostra a cadeia de fabricação."
+				"Na receita, separe Tertium block. Veja as quantidades exatas no JEI."
+				"Mantenha uma reserva de essência e teste uma semente de cada vez. Cultivos de nível alto podem exigir solo e insumos correspondentes."
+			]
+			icon: "mysticalagriculture:tertium_essence"
+			x: 16.20d
+			y: 0.00d
+			dependencies: [
+				"6ABBED6B8D06FBF6"
+			]
+			tasks: [
+				{
+					id: "01849AC17EA7D510"
+					type: "item"
+					item: "mysticalagriculture:tertium_essence"
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "399E903544F283F7"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "5BDC87EC33368941"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "62BA160F5BC99F8D"
+			title: "Essência Imperium"
+			description: [
+				"Converta as essências do tier anterior usando o cristal. Faça uma reserva para sementes e equipamentos; JEI mostra a cadeia de fabricação."
+				"Na receita, separe Essência de Tertium. Veja as quantidades exatas no JEI."
+				"Mantenha uma reserva de essência e teste uma semente de cada vez. Cultivos de nível alto podem exigir solo e insumos correspondentes."
+			]
+			icon: "mysticalagriculture:imperium_essence"
+			x: 21.60d
+			y: -1.15d
+			dependencies: [
+				"22AF67CEB76BE2DC"
+			]
+			tasks: [
+				{
+					id: "7F8042B3803C5A8B"
+					type: "item"
+					item: "mysticalagriculture:imperium_essence"
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "307884338A92AB9D"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "783F8EFE30C28391"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0B6B7CED54FF4364"
+			title: "Essência Supremium"
+			description: [
+				"Converta as essências do tier anterior usando o cristal. Faça uma reserva para sementes e equipamentos; JEI mostra a cadeia de fabricação."
+				"Na receita, separe Supremium block. Veja as quantidades exatas no JEI."
+				"Mantenha uma reserva de essência e teste uma semente de cada vez. Cultivos de nível alto podem exigir solo e insumos correspondentes."
+			]
+			icon: "mysticalagriculture:supremium_essence"
+			x: 27.00d
+			y: 0.00d
+			dependencies: [
+				"62BA160F5BC99F8D"
+			]
+			tasks: [
+				{
+					id: "34B3AD210A88E378"
+					type: "item"
+					item: "mysticalagriculture:supremium_essence"
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "668BCC2347EACE74"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "74CCE2966EB7741E"
+					type: "item"
+					item: "minecraft:coal"
+					count: 5
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0BDA8788F1B5FFFB"
+			title: "Plantação de ferro"
+			description: [
+				"Produza uma semente de ferro na Infusion Altar. Plante e colha as essências para abastecer a guilda."
+				"Objetivo de inventário • Iron seeds. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Mantenha uma reserva de essência e teste uma semente de cada vez. Cultivos de nível alto podem exigir solo e insumos correspondentes."
+			]
+			icon: "mysticalagriculture:iron_seeds"
+			x: 21.60d
+			y: 1.15d
+			dependencies: [
+				"02753610DC8613CD"
+				"22AF67CEB76BE2DC"
+			]
+			tasks: [
+				{
+					id: "49352D1E041B736E"
+					type: "item"
+					item: "mysticalagriculture:iron_seeds"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1042E90E30C6C8A8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "21BF18E781E12E71"
+					type: "item"
+					item: "minecraft:gold_nugget"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "54AC69F1A36D42E4"
+			title: "Plantação de diamantes"
+			description: [
+				"Produza uma semente de diamante com a essência de tier indicada no JEI. O plantio transforma sua fazenda em fonte de recursos de longo prazo."
+				"Objetivo de inventário • Diamond seeds. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Mantenha uma reserva de essência e teste uma semente de cada vez. Cultivos de nível alto podem exigir solo e insumos correspondentes."
+			]
+			icon: "mysticalagriculture:diamond_seeds"
+			x: 32.40d
+			y: -1.15d
+			dependencies: [
+				"02753610DC8613CD"
+				"0B6B7CED54FF4364"
+			]
+			tasks: [
+				{
+					id: "4AF461D4EB4A3BA1"
+					type: "item"
+					item: "mysticalagriculture:diamond_seeds"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "537BC517DBCBC57E"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "32F03525CDE775DE"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "7662DDF12E90AD8A"
+			title: "Cristal definitivo"
+			description: [
+				"Construa o Master Infusion Crystal e organize a produção de essências sem depender de cristais consumíveis."
+				"Na receita, separe Fragmento de Prosperidade, Essência de Supremium, Gema de Supremium. Veja as quantidades exatas no JEI."
+				"Mantenha uma reserva de essência e teste uma semente de cada vez. Cultivos de nível alto podem exigir solo e insumos correspondentes."
+			]
+			icon: "mysticalagriculture:master_infusion_crystal"
+			x: 32.40d
+			y: 1.15d
+			optional: true
+			dependencies: [
+				"0B6B7CED54FF4364"
+			]
+			tasks: [
+				{
+					id: "3940B45D8FDE0AB6"
+					type: "item"
+					item: "mysticalagriculture:master_infusion_crystal"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "40D932CA71855776"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "7F4E8E920223ADE2"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "61C01CD80C12F08E"
+			title: "Cultive a própria essência"
+			icon: "mysticalagriculture:inferium_seeds"
+			x: 8d
+			y: -11d
+			description: [
+				"Plante sementes de Inferium em solo apropriado e reserve parte da primeira colheita. Guarde as sementes perto da essência para ampliar a plantação."
+			]
+			tasks: [
+				{
+					id: "70354284D8DF45E8"
+					type: "item"
+					item: "mysticalagriculture:inferium_seeds"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "71319B9F686DF6DC"
+					type: "item"
+					item: "mysticalagriculture:inferium_essence"
+					count: 12L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6A3B2A3723853D5D"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"25F8E0AC3997F8A1"
+			]
+			optional: true
+		}
+		{
+			id: "77C10B1B8796B021"
+			title: "Regador de campo"
+			icon: "mysticalagriculture:inferium_watering_can"
+			x: 14d
+			y: -11d
+			description: [
+				"Abasteça o regador conforme a receita e experimente a área em um canteiro pequeno. Mantenha um corredor para colher sem pisar nas plantas."
+			]
+			tasks: [
+				{
+					id: "729557346F9CA377"
+					type: "item"
+					item: "mysticalagriculture:inferium_watering_can"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "380F2BD46FFF37F0"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 8
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"61C01CD80C12F08E"
+			]
+			optional: true
+		}
+		{
+			id: "1E8DFD9E46E40E35"
+			title: "Uma fileira rápida"
+			icon: "mysticalagriculture:inferium_growth_accelerator"
+			x: 20d
+			y: -11d
+			description: [
+				"Coloque um acelerador diretamente na coluna abaixo do canteiro. Compare o tempo de crescimento de duas plantas iguais antes de ampliar."
+			]
+			tasks: [
+				{
+					id: "7C9FAB6064BF8470"
+					type: "item"
+					item: "mysticalagriculture:inferium_growth_accelerator"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7B0C55158F124A07"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"77C10B1B8796B021"
+				"6ABBED6B8D06FBF6"
+			]
+			optional: true
+		}
+		{
+			id: "72F97AE75649FDB2"
+			title: "Colheita para expedições"
+			icon: "mysticalagriculture:gold_seeds"
+			x: 27d
+			y: 9d
+			description: [
+				"Escolha um cultivo de metal para apoiar a forja e reserve outro canteiro para ingredientes de viagem. Use o altar com os oito pedestais."
+			]
+			tasks: [
+				{
+					id: "788E70E8D956A018"
+					type: "item"
+					item: "mysticalagriculture:gold_seeds"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7F53E881CCEC4CCB"
+					type: "item"
+					item: "mysticalagriculture:redstone_seeds"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "75F26D06FB916DF2"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 10
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"02753610DC8613CD"
+				"22AF67CEB76BE2DC"
+			]
+			optional: true
+		}
+	]
+}

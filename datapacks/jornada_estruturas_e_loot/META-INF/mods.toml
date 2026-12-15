@@ -1,0 +1,51 @@
+modLoader = "lowcodefml"
+loaderVersion = "[47,48)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "jornada_estruturas_e_loot"
+version = "1.0.0"
+displayName = "Jornada Medieval - Estruturas e Loot"
+description = "Carrega o loot de exploracao da Jornada Medieval em todos os mundos do modpack."
+
+[[dependencies.jornada_estruturas_e_loot]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.20.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.jornada_estruturas_e_loot]]
+modId = "spell_engine"
+mandatory = true
+versionRange = "[1.10.10,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.jornada_estruturas_e_loot]]
+modId = "mr_dungeons_andtaverns"
+mandatory = true
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.jornada_estruturas_e_loot]]
+modId = "t_and_t"
+mandatory = true
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.jornada_estruturas_e_loot]]
+modId = "relics"
+mandatory = true
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.jornada_estruturas_e_loot]]
+modId = "ringsofascension"
+mandatory = true
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"

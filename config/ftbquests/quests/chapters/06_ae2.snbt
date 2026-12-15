@@ -1,0 +1,784 @@
+{
+	id: "0DE63E7AEEAEB2E1"
+	group: "34642A07A0346BD1"
+	filename: "06_ae2"
+	title: "Automação e armazém ME"
+	icon: "ae2:controller"
+	order_index: 5
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6747F41F8411C21B"
+			title: "Cristais de Certus"
+			description: [
+				"Encontre Certus Quartz. Recolha cristais e consulte o guia do AE2 para obter blocos em crescimento."
+				"Na receita, separe Quartz pillar. Veja as quantidades exatas no JEI."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:certus_quartz_crystal"
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"1D94C7CF16BEAD50"
+			]
+			tasks: [
+				{
+					id: "355338A3E67A3191"
+					type: "item"
+					item: "ae2:certus_quartz_crystal"
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "75A10E2CDDD843A5"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "00CC8A9918A603BD"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5F91AF230613D55E"
+			title: "Carregador de cristais"
+			description: [
+				"Obtenha o Charger. Conecte uma fonte de energia ou encaixe um Wooden Crank e use-o manualmente para carregar Certus Quartz. Consulte GuideME."
+				"Objetivo de inventário • Charger. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:charger"
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"6747F41F8411C21B"
+			]
+			tasks: [
+				{
+					id: "5EF93C6FE3FFF8C0"
+					type: "item"
+					item: "ae2:charger"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "43A3EF8B0369AB62"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "743E10935EB2BC0A"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "79B2ACFB7F4054FC"
+			title: "Energia manual"
+			description: [
+				"Fabrique um Wooden Crank, encaixe no Charger e gire-o para carregar os primeiros cristais sem uma rede de energia."
+				"Objetivo de inventário • Crank. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:crank"
+			x: 10.80d
+			y: -1.15d
+			optional: true
+			dependencies: [
+				"5F91AF230613D55E"
+			]
+			tasks: [
+				{
+					id: "3F387F17645FA0E3"
+					type: "item"
+					item: "ae2:crank"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "215E86175033EF0A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7F446BF1B70D988A"
+					type: "item"
+					item: "minecraft:glass"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "63224888F9F68F77"
+			title: "Certus carregado"
+			description: [
+				"Obtenha Charged Certus Quartz Crystal. Use-o na produção de Fluix."
+				"Objetivo de inventário • Cristal Carregado de Quartzo Certus. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:charged_certus_quartz_crystal"
+			x: 10.80d
+			y: 1.15d
+			dependencies: [
+				"5F91AF230613D55E"
+			]
+			tasks: [
+				{
+					id: "15F6F3E3D9EA778F"
+					type: "item"
+					item: "ae2:charged_certus_quartz_crystal"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "30119DEB4675C41F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7BE54B08D0BB82ED"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 5
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "7AE347C8CEA41A90"
+			title: "O cristal de Fluix"
+			description: [
+				"Produza cristais de Fluix com os ingredientes e método do guia/JEI."
+				"Na receita, separe Cristal Carregado de Quartzo Certus, Redstone, Quartz. Veja as quantidades exatas no JEI."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:fluix_crystal"
+			x: 16.20d
+			y: 0.00d
+			dependencies: [
+				"63224888F9F68F77"
+			]
+			tasks: [
+				{
+					id: "34BE282536BD4B74"
+					type: "item"
+					item: "ae2:fluix_crystal"
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3372E87F4724364C"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "62761E3360DD51AF"
+					type: "item"
+					item: "ae2:certus_quartz_crystal"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0D9FBD676B2FD546"
+			title: "Circuitos de precisão"
+			description: [
+				"Fabrique o Inscriber e procure as prensas nos meteoritos. Prepare os processadores."
+				"Na receita, separe Sticky piston. Veja as quantidades exatas no JEI."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:inscriber"
+			x: 21.60d
+			y: -1.15d
+			dependencies: [
+				"7AE347C8CEA41A90"
+			]
+			tasks: [
+				{
+					id: "7BDE7CD4767DD163"
+					type: "item"
+					item: "ae2:inscriber"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "29BCA0EC9474FEFA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "79F73804721C1A4C"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "250A1CFD05A72F05"
+			title: "Três processadores"
+			description: [
+				"Produza processadores Logic, Calculation e Engineering usando as prensas no Inscriber."
+				"Separe os itens • Processador Lógico · Processador de Cálculo · Processador de Engenharia. Mostre cada um ao livro antes de reutilizar os materiais."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:logic_processor"
+			x: 27.00d
+			y: -1.15d
+			dependencies: [
+				"0D9FBD676B2FD546"
+			]
+			tasks: [
+				{
+					id: "762C6DC4AD2289FE"
+					type: "item"
+					item: "ae2:logic_processor"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "614916B085B5FC20"
+					type: "item"
+					item: "ae2:calculation_processor"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "29CB915D61F03507"
+					type: "item"
+					item: "ae2:engineering_processor"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1B4156F974BB2604"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "7FDE6DB70E3DC357"
+					type: "item"
+					item: "minecraft:glass"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "4A5C046938A3EAE9"
+			title: "Alimentação da rede"
+			description: [
+				"Fabrique um Energy Acceptor. Ele converte energia externa e é ingrediente para o Vibration Chamber, que fornece energia AE própria com combustível."
+				"Na receita, separe Aceitador de Energia. Veja as quantidades exatas no JEI."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:energy_acceptor"
+			x: 21.60d
+			y: 1.15d
+			dependencies: [
+				"7AE347C8CEA41A90"
+			]
+			tasks: [
+				{
+					id: "294983FA0D186610"
+					type: "item"
+					item: "ae2:energy_acceptor"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "17E2357F73F4C4C2"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "2BEC0C742C6983AA"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 5
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "49B0B1ED4EB5B6EE"
+			title: "Gerador de energia da rede"
+			description: [
+				"Construa uma Vibration Chamber e alimente-a com combustível de fornalha. Conecte a geração à rede ME; não é necessário instalar outro mod de energia."
+				"Na receita, separe Furnace, Energy acceptor. Veja as quantidades exatas no JEI."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:vibration_chamber"
+			x: 27.00d
+			y: 1.15d
+			dependencies: [
+				"4A5C046938A3EAE9"
+			]
+			tasks: [
+				{
+					id: "08D2A88049C0EEB1"
+					type: "item"
+					item: "ae2:vibration_chamber"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "02F3BB467E9F8C30"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0D18F75E2492E22F"
+					type: "item"
+					item: "ae2:certus_quartz_crystal"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5F85B7687373AA1E"
+			title: "O núcleo do armazenamento"
+			description: [
+				"Fabrique o ME Drive e prepare uma célula de armazenamento."
+				"Na receita, separe Processador de Engenharia, Cabo ME Fluix. Veja as quantidades exatas no JEI."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:drive"
+			x: 32.40d
+			y: 0.00d
+			dependencies: [
+				"250A1CFD05A72F05"
+			]
+			tasks: [
+				{
+					id: "0809242B93C91ADA"
+					type: "item"
+					item: "ae2:drive"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "19B7C265B06BC3D5"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "300F2C92AF744DB7"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5C6D4EFFCB5B213B"
+			title: "Memória digital"
+			description: [
+				"Crie uma célula de 1k e configure seu armazenamento."
+				"Na receita, separe Quartz glass, Componente de Armazenamento de 1k. Veja as quantidades exatas no JEI."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:item_storage_cell_1k"
+			x: 37.80d
+			y: 0.00d
+			dependencies: [
+				"5F85B7687373AA1E"
+			]
+			tasks: [
+				{
+					id: "4FE3414F7B52BD65"
+					type: "item"
+					item: "ae2:item_storage_cell_1k"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "02368549F6FB0459"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "7483FBA37E285E34"
+					type: "item"
+					item: "minecraft:glass"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0DFA1B5A955F62DD"
+			title: "Terminal ME"
+			description: [
+				"Fabrique o Crafting Terminal e conecte uma rede utilizando cabos, energia e o ME Drive."
+				"Na receita, separe Terminal, Crafting table, Processador de Cálculo. Veja as quantidades exatas no JEI."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:crafting_terminal"
+			x: 43.20d
+			y: 0.00d
+			dependencies: [
+				"5C6D4EFFCB5B213B"
+				"49B0B1ED4EB5B6EE"
+			]
+			tasks: [
+				{
+					id: "3E0138696AF75166"
+					type: "item"
+					item: "ae2:crafting_terminal"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5C24CDA10514B7EF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "70F5DB33EBC4B4E8"
+					type: "item"
+					item: "ae2:certus_quartz_crystal"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "7A13F95034B312E4"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "52C81D98D6A511DD"
+			title: "Rede de grande porte"
+			description: [
+				"Obtenha um ME Controller para redes maiores e organize os canais."
+				"Na receita, separe Smooth sky stone block, Cristal de Fluix, Processador de Engenharia. Veja as quantidades exatas no JEI."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:controller"
+			x: 48.60d
+			y: -1.15d
+			optional: true
+			dependencies: [
+				"0DFA1B5A955F62DD"
+			]
+			tasks: [
+				{
+					id: "3DBBE23225AEAE9E"
+					type: "item"
+					item: "ae2:controller"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "2184FEBBF6A47D26"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "209A56C7FADD9BA3"
+					type: "item"
+					item: "ae2:certus_quartz_crystal"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "259A2862155189A3"
+			title: "Autofabricação"
+			description: [
+				"Fabrique Pattern Provider, Molecular Assembler e padrão vazio. Configure uma receita automática de teste."
+				"Separe os itens • Pattern provider · Molecular assembler · Padrão em Branco. Mostre cada um ao livro antes de reutilizar os materiais."
+				"Faça a primeira ligação numa bancada de teste. Se faltar energia ou canal, separe a rede por função e observe os cabos inteligentes."
+			]
+			icon: "ae2:molecular_assembler"
+			x: 48.60d
+			y: 1.15d
+			optional: true
+			dependencies: [
+				"0DFA1B5A955F62DD"
+			]
+			tasks: [
+				{
+					id: "1D3496E1FC672070"
+					type: "item"
+					item: "ae2:pattern_provider"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "0AA3917BFD0AF743"
+					type: "item"
+					item: "ae2:molecular_assembler"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "573A494D145773B9"
+					type: "item"
+					item: "ae2:blank_pattern"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0184E9BC47D403DB"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "4664D86D662C88B9"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "7CC5C4FB30A2CA5E"
+			title: "Mapeie o meteorito"
+			icon: "ae2:meteorite_compass"
+			x: 4d
+			y: -9d
+			description: [
+				"Use a bússola do AE2 para procurar um meteorito. Procure o centro e guarde os quatro moldes, depois teste o Inscriber com um circuito simples."
+			]
+			tasks: [
+				{
+					id: "652781B5739D82FC"
+					type: "item"
+					item: "ae2:meteorite_compass"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "76301632D9C0B2B6"
+					type: "advancement"
+					advancement: "ae2:main/presses"
+					title: "Encontre os moldes de circuito"
+				}
+			]
+			rewards: [
+				{
+					id: "2CADAA921F66F708"
+					type: "item"
+					item: "minecraft:torch"
+					count: 10
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"6747F41F8411C21B"
+			]
+			optional: true
+		}
+		{
+			id: "76EB8B66E5250CC2"
+			title: "Energia de reserva"
+			icon: "ae2:energy_cell"
+			x: 16d
+			y: -11d
+			description: [
+				"Instale uma célula para amortecer picos. Desligue a entrada por alguns instantes e confira se a rede retém energia suficiente para o terminal."
+			]
+			tasks: [
+				{
+					id: "489061F3F51DE262"
+					type: "item"
+					item: "ae2:energy_cell"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7562A52105004543"
+					type: "item"
+					item: "ae2:fluix_glass_cable"
+					count: 8L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "000D279AD4B7C6DE"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"4A5C046938A3EAE9"
+			]
+			optional: true
+		}
+		{
+			id: "71DE46218D2831F2"
+			title: "Um baú faz parte da rede"
+			icon: "ae2:storage_bus"
+			x: 24d
+			y: -11d
+			description: [
+				"Instale um barramento de armazenamento na face de um baú ou gaveta compatível. Defina a prioridade e teste inserir e recuperar um item."
+			]
+			tasks: [
+				{
+					id: "10AAA4F5ADCA9B8B"
+					type: "item"
+					item: "ae2:storage_bus"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "4B3B7D38292DC541"
+					type: "advancement"
+					advancement: "ae2:main/storage_bus"
+					title: "Ligue um inventário externo ao ME"
+				}
+			]
+			rewards: [
+				{
+					id: "7CA1F4E96F3E06D6"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"76EB8B66E5250CC2"
+			]
+			optional: true
+		}
+		{
+			id: "7D48CFA6D96DA941"
+			title: "Grave a primeira receita"
+			icon: "ae2:pattern_encoding_terminal"
+			x: 34d
+			y: 8d
+			description: [
+				"Use um terminal de padrões para gravar uma receita com ingredientes comuns. Ligue o provedor ao Molecular Assembler e monte uma CPU de fabricação."
+			]
+			tasks: [
+				{
+					id: "7E3A91233B1C925B"
+					type: "item"
+					item: "ae2:pattern_encoding_terminal"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "53A861AAC05B3803"
+					type: "item"
+					item: "ae2:1k_crafting_storage"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0475677D645A1131"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"259A2862155189A3"
+				"7CC5C4FB30A2CA5E"
+			]
+			optional: true
+		}
+		{
+			id: "734014E9EF667815"
+			title: "Serviço de artesanato da guilda"
+			icon: "ae2:crafting_pattern"
+			x: 39d
+			y: 8d
+			description: [
+				"Peça duas unidades do item gravado e veja se a rede identifica todos os ingredientes. Teste importar itens de um baú por um barramento."
+			]
+			tasks: [
+				{
+					id: "55CF48FCC4BA5ABB"
+					type: "item"
+					item: "ae2:crafting_pattern"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7F2A71A14183285F"
+					type: "item"
+					item: "ae2:import_bus"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "68EB71366CE3885A"
+					type: "checkmark"
+					title: "Faça uma encomenda de teste"
+				}
+			]
+			rewards: [
+				{
+					id: "3DFB7BAA0305B0EF"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7D48CFA6D96DA941"
+				"71DE46218D2831F2"
+			]
+			optional: true
+		}
+	]
+}

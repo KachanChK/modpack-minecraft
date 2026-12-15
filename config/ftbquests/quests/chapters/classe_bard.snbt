@@ -1,0 +1,774 @@
+{
+	id: "7FF4EBFDB94A9D86"
+	group: "7CF3FC8480127E2A"
+	filename: "classe_bard"
+	title: "Bardo"
+	tags: [
+		"jornada_bard"
+	]
+	icon: {
+		id: "spell_engine:spell_book"
+		tag: "{spell_engine:{item_model:\"bards_rpg:item/spell_book/bard\"}}"
+	}
+	order_index: 16
+	quests: [
+		{
+			id: "7704C4AE03B7BC0E"
+			title: "Primeiro ponto"
+			description: [
+				"Canções em apoio à equipe. Circule perto dos aliados e leve uma opção de combate quando o grupo se espalhar."
+				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
+				"Rota de armas • Wooden Lute → Diamond Lute → Netherite Lute."
+				"Guarde o livro de Bardo nos Curios. O primeiro feitiço do livro é magical ballad."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"bards_rpg:item/spell_book/bard\"}}"
+			}
+			x: 0d
+			y: 0d
+			tasks: [
+				{
+					id: "3F677CD2A577B938"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "bard"
+					nodes: 1
+				}
+			]
+			rewards: [
+				{
+					id: "0CAEEA67019816C7"
+					type: "item"
+					item: "minecraft:string"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "04693240C351D8D3"
+			title: "Arma inicial · Wooden Lute"
+			description: [
+				"Na receita, separe Stick, String, Birch planks. Veja as quantidades exatas no JEI."
+				"Canções em apoio à equipe. Circule perto dos aliados e leve uma opção de combate quando o grupo se espalhar."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			icon: "bards_rpg:wooden_lute"
+			x: 4d
+			y: -4d
+			tasks: [
+				{
+					id: "6AE79A9CFF1B4D95"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "bard"
+					nodes: 1
+				}
+				{
+					id: "22F5E6B75CF76118"
+					type: "item"
+					item: "bards_rpg:wooden_lute"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "47FBC12E71F1B864"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7E1312F9BB5250DD"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "7FBF14C9430260FE"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7704C4AE03B7BC0E"
+			]
+		}
+		{
+			id: "707876B06C55D977"
+			title: "Aplique sua especialização"
+			description: [
+				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
+				"Conjure Magical Ballad perto do grupo. Teste cantar entre ataques e mantenha distância suficiente para a animação terminar."
+				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"bards_rpg:item/spell_book/bard\"}}"
+			}
+			x: 12d
+			y: 4d
+			tasks: [
+				{
+					id: "24891FDFFA3AE013"
+					type: "jornada:classe"
+					title: "Invista em 4 nós deste ramo"
+					class_key: "bard"
+					nodes: 4
+				}
+			]
+			rewards: [
+				{
+					id: "3502BEBE45255333"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "31E18C1B3D9FA55F"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"769BEA5878884489"
+			]
+		}
+		{
+			id: "2A18F748C6CE6D7C"
+			title: "Domínio do ramo"
+			description: [
+				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
+				"Canções em apoio à equipe. Circule perto dos aliados e leve uma opção de combate quando o grupo se espalhar."
+				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"bards_rpg:item/spell_book/bard\"}}"
+			}
+			x: 16d
+			y: 4d
+			tasks: [
+				{
+					id: "757555D6E03F33FF"
+					type: "jornada:classe"
+					title: "Invista em 8 nós deste ramo"
+					class_key: "bard"
+					nodes: 8
+				}
+			]
+			rewards: [
+				{
+					id: "7021D2F233BE2371"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "7A39B4DE38931310"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"707876B06C55D977"
+			]
+		}
+		{
+			id: "758841869E499D43"
+			title: "Arma intermediária · Diamond Lute"
+			icon: "bards_rpg:diamond_lute"
+			x: 8d
+			y: -4d
+			description: [
+				"Na receita, separe Gold ingot, Diamond, String. Veja as quantidades exatas no JEI."
+				"Canções em apoio à equipe. Circule perto dos aliados e leve uma opção de combate quando o grupo se espalhar."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "765873026A51B3C9"
+					type: "jornada:classe"
+					class_key: "bard"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7C7BDAA9193DAD5C"
+					type: "item"
+					item: "bards_rpg:diamond_lute"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "701D916AABDD2D13"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"04693240C351D8D3"
+			]
+		}
+		{
+			id: "5FE27925A68E7A14"
+			title: "Arma final · Netherite Lute"
+			icon: "bards_rpg:netherite_lute"
+			x: 12d
+			y: -4d
+			description: [
+				"Na bancada de ferraria, use Diamond Lute, Netherite upgrade smithing template, Netherite ingot."
+				"Canções em apoio à equipe. Circule perto dos aliados e leve uma opção de combate quando o grupo se espalhar."
+				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+			]
+			tasks: [
+				{
+					id: "784CF0B5EB6211CB"
+					type: "jornada:classe"
+					class_key: "bard"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "742AAF0A27CD7E64"
+					type: "item"
+					item: "bards_rpg:netherite_lute"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "782443C3C4C4DAE9"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"758841869E499D43"
+			]
+		}
+		{
+			id: "72AE315777E7F493"
+			title: "Traje inicial · Entertainer Garb"
+			icon: "bards_rpg:entertainer_garb_chest"
+			x: 4d
+			y: 0d
+			description: [
+				"Na receita, separe Leather, Purple dye. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Entertainer Hat · Entertainer Garb · Entertainer Trousers · Entertainer Boots."
+			]
+			tasks: [
+				{
+					id: "4E64FEE8C01B939D"
+					type: "jornada:classe"
+					class_key: "bard"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "76C1B444DD390684"
+					type: "item"
+					item: "bards_rpg:entertainer_garb_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7976F3484637C22E"
+					type: "item"
+					item: "bards_rpg:entertainer_garb_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "4AE3501C9A96AA87"
+					type: "item"
+					item: "bards_rpg:entertainer_garb_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "555B598371C9F560"
+					type: "item"
+					item: "bards_rpg:entertainer_garb_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "71F3B8CBE403113F"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7704C4AE03B7BC0E"
+			]
+		}
+		{
+			id: "71350D92C6BB2856"
+			title: "Traje de progressão · Troubadour Garb"
+			icon: "bards_rpg:troubadour_garb_chest"
+			x: 8d
+			y: 0d
+			description: [
+				"Na receita, separe Rabbit hide, Gold ingot. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Troubadour Hat · Troubadour Garb · Troubadour Trousers · Troubadour Boots."
+			]
+			tasks: [
+				{
+					id: "2C40A1D74A2C5592"
+					type: "jornada:classe"
+					class_key: "bard"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "30C6A511E29B7137"
+					type: "item"
+					item: "bards_rpg:troubadour_garb_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7DDE7BDE6285DDBC"
+					type: "item"
+					item: "bards_rpg:troubadour_garb_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "6BFCD7AC2F11AE49"
+					type: "item"
+					item: "bards_rpg:troubadour_garb_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "3BF1F9942972D4FA"
+					type: "item"
+					item: "bards_rpg:troubadour_garb_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4C7AF510CB526AC5"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"72AE315777E7F493"
+			]
+		}
+		{
+			id: "74D9F9F1220133AF"
+			title: "Traje de progressão · Netherite Troubadour Garb"
+			icon: "bards_rpg:netherite_troubadour_garb_chest"
+			x: 12d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Troubadour Garb, Netherite upgrade smithing template, Netherite ingot."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Netherite Troubadour Hat · Netherite Troubadour Garb · Netherite Troubadour Trousers · Netherite Troubadour Boots."
+			]
+			tasks: [
+				{
+					id: "7EC24218FAA250EA"
+					type: "jornada:classe"
+					class_key: "bard"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "75B086AE33D4338E"
+					type: "item"
+					item: "bards_rpg:netherite_troubadour_garb_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7D2CA9C4EF88B74E"
+					type: "item"
+					item: "bards_rpg:netherite_troubadour_garb_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "1723C7C5EED179D1"
+					type: "item"
+					item: "bards_rpg:netherite_troubadour_garb_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7D7E1D480B18C363"
+					type: "item"
+					item: "bards_rpg:netherite_troubadour_garb_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3262AEA137678E80"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"71350D92C6BB2856"
+			]
+		}
+		{
+			id: "7896602E7DDF1886"
+			title: "Traje final · Storyteller Tunic"
+			icon: "bards_rpg:storyteller_garb_chest"
+			x: 16d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Troubadour Garb, Modelo de Ferraria, Virtuoso's Lost Crystal."
+				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
+				"Peças • Storyteller Hat · Storyteller Tunic · Storyteller Trousers · Storyteller Boots."
+			]
+			tasks: [
+				{
+					id: "713626EF707F0876"
+					type: "jornada:classe"
+					class_key: "bard"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7E3BB72AF8F36997"
+					type: "item"
+					item: "bards_rpg:storyteller_garb_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "08FFEEADC9A6233D"
+					type: "item"
+					item: "bards_rpg:storyteller_garb_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "1EE5FEE1B429344E"
+					type: "item"
+					item: "bards_rpg:storyteller_garb_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "70707BD9E0D5DB2E"
+					type: "item"
+					item: "bards_rpg:storyteller_garb_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7BA2405C4814E2FC"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"74D9F9F1220133AF"
+			]
+		}
+		{
+			id: "13B5C32EDCEE0AA3"
+			title: "Prepare sua bolsa"
+			icon: "bards_rpg:music_stand"
+			x: 4d
+			y: 4d
+			description: [
+				"Separe os itens para esta especialização • Music stand ×1 · Bolsa de Runas ×1."
+				"Use a bolsa para guardar reagentes. Confira a runa indicada em cada magia no livro."
+				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+			]
+			tasks: [
+				{
+					id: "7C2DD2E2A612BA10"
+					type: "jornada:classe"
+					class_key: "bard"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "1AC4475A6A220724"
+					type: "item"
+					item: "bards_rpg:music_stand"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "46BB628FF01A3E63"
+					type: "item"
+					item: "runes:small_rune_pouch"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7A4E0203188A9594"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7704C4AE03B7BC0E"
+			]
+		}
+		{
+			id: "769BEA5878884489"
+			title: "Primeiro feitiço em campo"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"bards_rpg:item/spell_book/bard\"}}"
+			}
+			x: 8d
+			y: 4d
+			description: [
+				"Conjure Magical Ballad perto do grupo. Teste cantar entre ataques e mantenha distância suficiente para a animação terminar."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+			]
+			tasks: [
+				{
+					id: "2360F3AFCD17B463"
+					type: "jornada:classe"
+					class_key: "bard"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "2DE6781909214042"
+					type: "advancement"
+					advancement: "jornada:treino/bard"
+					title: "Lance o feitiço inicial"
+				}
+			]
+			rewards: [
+				{
+					id: "5744146A29B6A7C5"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"13B5C32EDCEE0AA3"
+				"04693240C351D8D3"
+			]
+		}
+		{
+			id: "7B17F63AA9AE18A1"
+			title: "Arma secundária · Harp Crossbow"
+			icon: "bards_rpg:harp_crossbow"
+			x: 12d
+			y: -8d
+			description: [
+				"Na receita, separe Tripwire hook, Stick, String. Veja as quantidades exatas no JEI."
+				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+			]
+			tasks: [
+				{
+					id: "70F4F8B9B2E313B7"
+					type: "jornada:classe"
+					class_key: "bard"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "1C2F93E9833E240C"
+					type: "item"
+					item: "bards_rpg:harp_crossbow"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "79F828AE62662AE1"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"04693240C351D8D3"
+			]
+			optional: true
+		}
+		{
+			id: "08A436C791CC6A5C"
+			title: "Joias e acessórios"
+			icon: "jewelry:gold_ring"
+			x: 8d
+			y: 8d
+			description: [
+				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
+				"Anel de ouro • Na receita, separe Gold ingot. Veja as quantidades exatas no JEI."
+				"Pendente da perspicácia • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+			]
+			tasks: [
+				{
+					id: "50277C4396C59473"
+					type: "jornada:classe"
+					class_key: "bard"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "78D3C680CA5BA8CE"
+					type: "item"
+					item: "jewelry:gold_ring"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "72B1EC41AFFBC7B8"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"13B5C32EDCEE0AA3"
+			]
+			optional: true
+		}
+		{
+			id: "73753D85EDD6E18F"
+			title: "Tesouros e variantes"
+			icon: "bards_rpg:netherite_lyre"
+			x: 16d
+			y: 8d
+			description: [
+				"Netherite Lyre • Na bancada de ferraria, use Diamond Lyre, Netherite upgrade smithing template, Netherite ingot."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+			]
+			tasks: [
+				{
+					id: "7E4A04B79C9A6535"
+					type: "jornada:classe"
+					class_key: "bard"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "0554FA473F091622"
+					type: "item"
+					item: "bards_rpg:netherite_lyre"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4EDCF739B841EF81"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"08A436C791CC6A5C"
+				"5FE27925A68E7A14"
+			]
+			optional: true
+		}
+		{
+			id: "51A41E575C9F8A06"
+			title: "Pronto para a expedição"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"bards_rpg:item/spell_book/bard\"}}"
+			}
+			x: 20d
+			y: 4d
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+			]
+			tasks: [
+				{
+					id: "57724F540E5E872C"
+					type: "jornada:classe"
+					class_key: "bard"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+				}
+				{
+					id: "78B1DE6490E85691"
+					type: "checkmark"
+					title: "Revise o equipamento e faça um teste de combate"
+				}
+			]
+			rewards: [
+				{
+					id: "53C1C7A8EBB46217"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "3C04B882146238EB"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"5FE27925A68E7A14"
+				"7896602E7DDF1886"
+				"2A18F748C6CE6D7C"
+			]
+			optional: true
+		}
+	]
+	default_quest_shape: "square"
+}

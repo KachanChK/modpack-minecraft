@@ -1,0 +1,141 @@
+{
+	id: "1D5223AFBBD975C4"
+	group: "21860DA5E29697B5"
+	filename: "16_final"
+	title: "O fim da campanha"
+	icon: "minecraft:nether_star"
+	order_index: 15
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7D4BF9B3BA88879D"
+			title: "A guilda dos campeões"
+			description: [
+				"Derrote os colossos do Cataclysm, os quatro titãs de Bosses of Mass Destruction e o dragão do End. Conclua também o Templo da Dualidade."
+				"As conquistas de Twilight Forest, Mowzie, Alex’s Caves e Saint’s Dragons continuam disponíveis como desafios da equipe."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Saint’s Dragons fica entre as expedições principais e se desenvolve numa linha paralela, com domesticação e forja próprias."
+			]
+			icon: "minecraft:nether_star"
+			x: 0.00d
+			y: -1.15d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"455B5770E8B1BFE4"
+				"620A2A00F78C219D"
+				"536B30A2F45FDC21"
+				"2A9F44C6E4557423"
+			]
+			tasks: [
+				{
+					id: "3B878F8A307589BE"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3D3F1BB7A00BB6F2"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "78A94C6E50FD1E5B"
+					type: "item"
+					item: "minecraft:dragon_breath"
+					count: 8
+				}
+				{
+					id: "41BED25A0982EBC9"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 16
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5E5B8CCF4C57BB3F"
+			title: "O mestre fabricante"
+			description: [
+				"Conclua as rotas de fundição, cultivo e armazenamento digital. Um especialista pode completar os objetivos para sua equipe; não é necessário que cada aventureiro faça tudo."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Use a lista de pré-requisitos no livro para localizar o próximo objetivo aberto. Cada encerramento registra os feitos da equipe."
+			]
+			icon: "minecraft:anvil"
+			x: 0.00d
+			y: 1.15d
+			shape: "gear"
+			size: 1.4d
+			optional: true
+			dependencies: [
+				"4A80B3C6C38DAD87"
+				"54AC69F1A36D42E4"
+				"0DFA1B5A955F62DD"
+			]
+			tasks: [
+				{
+					id: "007A96C5F5096C85"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "520EF88D7389199F"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "7135AB1F0893CF98"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "4C7B7BFA6A7346FF"
+			title: "Lendas e colecionadores"
+			description: [
+				"Complete a campanha, a prova do Sculptor e o desafio Draconian Swarm. Este é um desafio adicional para o grupo que desejar jogar além da história."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Use a lista de pré-requisitos no livro para localizar o próximo objetivo aberto. Cada encerramento registra os feitos da equipe."
+			]
+			icon: "minecraft:dragon_egg"
+			x: 5.40d
+			y: 0.00d
+			shape: "gear"
+			size: 1.4d
+			optional: true
+			dependencies: [
+				"7D4BF9B3BA88879D"
+				"6D87D314081246B4"
+			]
+			tasks: [
+				{
+					id: "2C0272991894E345"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "083A434B8CD658A7"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7939711A43BA1F87"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 10
+					team_reward: false
+				}
+			]
+		}
+	]
+	hide_quest_details_until_startable: true
+	progression_mode: "linear"
+}

@@ -1,0 +1,584 @@
+{
+	id: "548BEFE56B911410"
+	group: "069A96D0362429FB"
+	filename: "07_contratos"
+	title: "Contratos · Mowzie e Born in Chaos"
+	icon: "minecraft:crossbow"
+	order_index: 6
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "56097B9FF394249C"
+			title: "A noite do caos"
+			description: [
+				"Derrote zumbis decadentes de Born in Chaos. Vá em grupo e mantenha o abrigo iluminado."
+				"Cada derrota conta para a equipe enquanto o contrato estiver ativo. Confira os alvos e o contador no livro antes de trocar de região."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "minecraft:book"
+			x: 0.00d
+			y: -5.75d
+			dependencies: [
+				"5643844F27A8ABDD"
+			]
+			tasks: [
+				{
+					id: "7067A989A8798DC4"
+					type: "kill"
+					entity: "born_in_chaos_v1:decaying_zombie"
+					value: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "0808C1291A5CEA81"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "6C375993E880173C"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 5
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "19F879C2234ECE17"
+			title: "A caçada sombria"
+			description: [
+				"Derrote um Dread Hound. Use distância e apoio do grupo contra inimigos velozes."
+				"Cada derrota conta para a equipe enquanto o contrato estiver ativo. Confira os alvos e o contador no livro antes de trocar de região."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "minecraft:book"
+			x: 5.40d
+			y: -4.60d
+			dependencies: [
+				"56097B9FF394249C"
+			]
+			tasks: [
+				{
+					id: "74EF093E22BE85DE"
+					type: "kill"
+					entity: "born_in_chaos_v1:dread_hound"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "15530E11595577AA"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "7EE09922E284443F"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "1092658C1E37E552"
+			title: "Metal sombrio"
+			description: [
+				"Obtenha Dark Metal Ingot; procure materiais e consulte as receitas do Born in Chaos no JEI."
+				"Objetivo de inventário • Dark Metal Ingot. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "born_in_chaos_v1:dark_metal_ingot"
+			x: 10.80d
+			y: -2.30d
+			optional: true
+			dependencies: [
+				"19F879C2234ECE17"
+			]
+			tasks: [
+				{
+					id: "089E87EC15B79FB1"
+					type: "item"
+					item: "born_in_chaos_v1:dark_metal_ingot"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3E85C0A3163B89DA"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "7EC902353E60D72D"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "320E252B8798C229"
+			title: "O pesadelo"
+			description: [
+				"Derrote um Nightmare Stalker. Prepare equipamento resistente e um plano de retirada."
+				"Cada derrota conta para a equipe enquanto o contrato estiver ativo. Confira os alvos e o contador no livro antes de trocar de região."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "minecraft:book"
+			x: 10.80d
+			y: 0.00d
+			optional: true
+			dependencies: [
+				"19F879C2234ECE17"
+			]
+			tasks: [
+				{
+					id: "04667CE2153BECE2"
+					type: "kill"
+					entity: "born_in_chaos_v1:nightmare_stalker"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "48A8BDD7BB50392F"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "12435EB746AC64C4"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5EE38678CC6C0CA5"
+			title: "Armas dos invasores"
+			description: [
+				"Obtenha o Cleaver of Beheading do Savage and Ravage. Explore a rota de invasores e consulte a origem no JEI."
+				"Objetivo de inventário • Cleaver of Beheading. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "savage_and_ravage:cleaver_of_beheading"
+			x: 0.00d
+			y: -3.45d
+			optional: true
+			dependencies: [
+				"5643844F27A8ABDD"
+			]
+			tasks: [
+				{
+					id: "3AEB06F19BCF8C4A"
+					type: "item"
+					item: "savage_and_ravage:cleaver_of_beheading"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "00478FDFE81E2A86"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "7CB00C3697EA087F"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 5
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "34B31C00C33712A0"
+			title: "Flora hostil"
+			description: [
+				"Derrote uma Foliaath nas regiões de selva; fique atento às armadilhas vivas."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "mowziesmobs:foliaath_seed"
+			x: 0.00d
+			y: -1.15d
+			dependencies: [
+				"5643844F27A8ABDD"
+			]
+			tasks: [
+				{
+					id: "0821108B63DB8DBC"
+					type: "advancement"
+					advancement: "mowziesmobs:kill_foliaath"
+				}
+			]
+			rewards: [
+				{
+					id: "0706357B1D2705C5"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "736177A653286518"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "397CE7F85E735B18"
+			title: "O guardião de ferro"
+			description: [
+				"Derrote o Ferrous Wroughtnaut. Procure brechas na defesa após seus ataques; seu grupo precisa coordenar distrações e dano."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "mowziesmobs:wrought_helmet"
+			x: 0.00d
+			y: 1.15d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"1D94C7CF16BEAD50"
+			]
+			tasks: [
+				{
+					id: "5B88AA8D6BE24CC4"
+					type: "advancement"
+					advancement: "mowziesmobs:kill_ferrous_wroughtnaut"
+				}
+			]
+			rewards: [
+				{
+					id: "645A4553FFF99352"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "66D5B39D0106111D"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "5F5BACE90016A08B"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "273CD2402633B86C"
+			title: "Predador venenoso"
+			description: [
+				"Derrote a Naga de Mowzie’s Mobs. Não confunda com a Naga da Twilight Forest. Prepare antídotos e ataque à distância."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "mowziesmobs:naga_fang"
+			x: 5.40d
+			y: -2.30d
+			optional: true
+			dependencies: [
+				"397CE7F85E735B18"
+			]
+			tasks: [
+				{
+					id: "1A16A37E21B4F73D"
+					type: "advancement"
+					advancement: "mowziesmobs:kill_naga"
+				}
+			]
+			rewards: [
+				{
+					id: "5ED9D9F4E6BC17C9"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "74D7BCD3CA38E3C2"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "41247578EA028B9F"
+			title: "O gigante do gelo"
+			description: [
+				"Derrote Frostmaw em regiões frias; leve cura e aproveite as janelas de ataque entre seus golpes."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "mowziesmobs:ice_crystal"
+			x: 5.40d
+			y: 0.00d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"397CE7F85E735B18"
+			]
+			tasks: [
+				{
+					id: "2CB596ACA0402498"
+					type: "advancement"
+					advancement: "mowziesmobs:kill_frostmaw"
+				}
+			]
+			rewards: [
+				{
+					id: "5D8985399E459152"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3962327055E34623"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 5
+					team_reward: false
+				}
+			]
+			optional: true
+		}
+		{
+			id: "15B6B3F108A93308"
+			title: "O chefe solar"
+			description: [
+				"Derrote Umvuthi, o chefe das savanas. Coordene sua equipe e os alvos secundários."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "mowziesmobs:sol_visage"
+			x: 5.40d
+			y: 2.30d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"397CE7F85E735B18"
+			]
+			tasks: [
+				{
+					id: "31F9259197DF82D3"
+					type: "advancement"
+					advancement: "mowziesmobs:kill_umvuthi"
+				}
+			]
+			rewards: [
+				{
+					id: "33CE122D5C0F9FEC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "61349D9E57333A37"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+			optional: true
+		}
+		{
+			id: "6D87D314081246B4"
+			title: "Prova do escultor"
+			description: [
+				"Conclua o desafio do Sculptor, usando mobilidade e atenção ao percurso. Esta é uma atividade opcional do Mowzie’s Mobs."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "mowziesmobs:earthrend_gauntlet"
+			x: 0.00d
+			y: 3.45d
+			optional: true
+			dependencies: [
+				"1D94C7CF16BEAD50"
+			]
+			tasks: [
+				{
+					id: "70A4C5E890B92A30"
+					type: "advancement"
+					advancement: "mowziesmobs:sculptor_challenge"
+				}
+			]
+			rewards: [
+				{
+					id: "15090909A2FB6D45"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "7DE69605BFA14AED"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "24503692D99CF01D"
+			title: "Estudo dos artefatos"
+			description: [
+				"Fabrique a Researching Table de Relics. Consulte os tooltips e pesquise um artefato encontrado em exploração."
+				"Objetivo de inventário • Researching table. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "relics:researching_table"
+			x: 0.00d
+			y: 5.75d
+			dependencies: [
+				"3CFC04107E3AE97C"
+			]
+			tasks: [
+				{
+					id: "6F9A7407E635888E"
+					type: "item"
+					item: "relics:researching_table"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6D318550E285CAAA"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "0BF6BCEF3C1C0F77"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5FBF82D166DC372E"
+			title: "Acessório único"
+			description: [
+				"Encontre um Relic ou um Ring of Ascension em exploração. Equipe no slot Curios e leia a descrição; confirme manualmente. Escolha apenas o acessório adequado à sua função."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "relics:researching_table"
+			x: 5.40d
+			y: 4.60d
+			dependencies: [
+				"24503692D99CF01D"
+			]
+			tasks: [
+				{
+					id: "4D38505DE8FB9FA0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0D1F3CF931D55FD0"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "5A577F74FD267D48"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 5
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "10470D4105ECDCC3"
+			title: "O poder da relíquia"
+			description: [
+				"Utilize uma relíquia no seu contexto de gameplay e confira sua experiência/atributos. Não é necessário equipar um artefato específico nem competir por loot com amigos."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Marque uma rota de retirada no mapa e deixe a equipe dividir cobertura e combate. Confirme o registro antes de ir à próxima área."
+			]
+			icon: "minecraft:experience_bottle"
+			x: 10.80d
+			y: 2.30d
+			optional: true
+			dependencies: [
+				"5FBF82D166DC372E"
+			]
+			tasks: [
+				{
+					id: "5A9D2B8D01ABFA76"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3E5C60FE906A8408"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "3248BC5AA9DB3B2F"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "7A1F2B8E2735F2C7"
+			title: "Treino fora da estrada"
+			icon: "born_in_chaos_v1:dark_metal_ingot"
+			x: 22d
+			y: -9d
+			description: [
+				"Complete a caçada nos arredores de uma base iluminada. Registre o Metal Sombrio e compare as opções de armadura e as armas de Born in Chaos com o equipamento da classe."
+			]
+			tasks: [
+				{
+					id: "721BCFF728A76FE7"
+					type: "item"
+					item: "born_in_chaos_v1:dark_metal_ingot"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "73D205C3A02204B1"
+					type: "checkmark"
+					title: "Inspecione duas receitas de Metal Sombrio no JEI"
+				}
+			]
+			rewards: [
+				{
+					id: "1691C093A9882441"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"19F879C2234ECE17"
+			]
+			optional: true
+		}
+	]
+	hide_quest_details_until_startable: true
+	progression_mode: "linear"
+}

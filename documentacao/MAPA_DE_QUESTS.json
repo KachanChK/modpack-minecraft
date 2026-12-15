@@ -1,0 +1,3371 @@
+{
+  "welcome": {
+    "chapter": "01 · O despertar",
+    "quest": "Bem-vindo, aventureiro",
+    "id": "76A3CA36399C6D2B",
+    "dependencies": [],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "class": {
+    "chapter": "01 · O despertar",
+    "quest": "Escolha sua classe",
+    "id": "472A9DDC2160379F",
+    "dependencies": [
+      "welcome"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "craft": {
+    "chapter": "01 · O despertar",
+    "quest": "Oficina improvisada",
+    "id": "55B2813226226D0F",
+    "dependencies": [
+      "welcome"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "minecraft:crafting_table",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "shelter": {
+    "chapter": "01 · O despertar",
+    "quest": "Prepare o acampamento",
+    "id": "6B0A3628F7F0C79C",
+    "dependencies": [
+      "craft"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "minecraft:white_bed",
+        "count": 1,
+        "consume_items": false
+      },
+      {
+        "type": "item",
+        "item": "minecraft:furnace",
+        "count": 1,
+        "consume_items": false
+      },
+      {
+        "type": "item",
+        "item": "minecraft:torch",
+        "count": 16,
+        "consume_items": false
+      }
+    ]
+  },
+  "iron": {
+    "chapter": "01 · O despertar",
+    "quest": "Metal do aprendiz",
+    "id": "0B9CA3A1F5179C69",
+    "dependencies": [
+      "craft"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "minecraft:iron_ingot",
+        "count": 12,
+        "consume_items": false
+      }
+    ]
+  },
+  "gear": {
+    "chapter": "01 · O despertar",
+    "quest": "Prepare-se para lutar",
+    "id": "1A11F06EBF99F924",
+    "dependencies": [
+      "iron",
+      "shelter"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "minecraft:shield",
+        "count": 1,
+        "consume_items": false
+      },
+      {
+        "type": "item",
+        "item": "minecraft:iron_chestplate",
+        "count": 1,
+        "consume_items": false
+      },
+      {
+        "type": "item",
+        "item": "minecraft:cooked_beef",
+        "count": 8,
+        "consume_items": false
+      }
+    ]
+  },
+  "training": {
+    "chapter": "01 · O despertar",
+    "quest": "Primeiros contratos",
+    "id": "5643844F27A8ABDD",
+    "dependencies": [
+      "gear",
+      "class"
+    ],
+    "tasks": [
+      {
+        "type": "kill",
+        "entity": "minecraft:zombie",
+        "value": 5
+      },
+      {
+        "type": "kill",
+        "entity": "minecraft:skeleton",
+        "value": 3
+      }
+    ]
+  },
+  "diamond": {
+    "chapter": "01 · O despertar",
+    "quest": "A primeira descoberta",
+    "id": "0EBAEE14DCFFF42E",
+    "dependencies": [
+      "training"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "minecraft:diamond",
+        "count": 3,
+        "consume_items": false
+      }
+    ]
+  },
+  "start_ready": {
+    "chapter": "01 · O despertar",
+    "quest": "Aventureiros reunidos",
+    "id": "1D94C7CF16BEAD50",
+    "dependencies": [
+      "training",
+      "diamond"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "binding": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Mesa de vinculação",
+    "id": "6556640FF3467C90",
+    "dependencies": [
+      "class"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "spell_engine:spell_binding",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "skilltree": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "A árvore de habilidades",
+    "id": "647458E251F1AD67",
+    "dependencies": [
+      "binding"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "rune_altar": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Oficina de runas",
+    "id": "4A80DE0BF5746778",
+    "dependencies": [
+      "binding"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "runes:crafting_altar",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "rune_pouch": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Bolsa de runas",
+    "id": "40B650F4CB0B9FCD",
+    "dependencies": [
+      "rune_altar"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "runes:small_rune_pouch",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "practice": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Domine uma nova habilidade",
+    "id": "1E064D4A83FFFDC6",
+    "dependencies": [
+      "binding",
+      "skilltree"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "class_warrior": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Guerreiro · treinamento",
+    "id": "1E2FBC81FBD3717F",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "rogues:iron_double_axe",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_rogue": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Assassino · treinamento",
+    "id": "407BC9774124D453",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "rogues:iron_dagger",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_archer": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Arqueiro · treinamento",
+    "id": "3E0EEBF288294B40",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "archers:composite_longbow",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_paladin": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Paladino · treinamento",
+    "id": "14DDA25656C165A3",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "paladins:iron_claymore",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_priest": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Sacerdote · treinamento",
+    "id": "4900BE778A04E1EC",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "paladins:acolyte_wand",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_arcane": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Mago arcano · treinamento",
+    "id": "7C24739AD8026C48",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "wizards:wand_arcane",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_fire": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Piromante · treinamento",
+    "id": "798A0ED3FAECA47C",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "wizards:wand_fire",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_frost": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Criomante · treinamento",
+    "id": "77C6B5B65C34F3F8",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "wizards:wand_frost",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_berserker": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Berserker · treinamento",
+    "id": "4A8C78454A3339B0",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "berserker_rpg:iron_berserker_axe",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_deadeye": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Atirador de elite · treinamento",
+    "id": "60462E9C882E7C44",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "archers:rapid_crossbow",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_tundra": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Caçador da tundra · treinamento",
+    "id": "608EC331DB6F8ECF",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "archers:composite_longbow",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_wararcher": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Arqueiro de guerra · treinamento",
+    "id": "120966AF2C4D754E",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "archers:heavy_crossbow",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_aqua": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Mago da água · treinamento",
+    "id": "7D71C3F09D4844AB",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "elemental_wizards_rpg:wand_aqua",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_terra": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Mago da terra · treinamento",
+    "id": "5E9CE2570BEF8CE1",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "elemental_wizards_rpg:wand_terra",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_wind": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Mago do vento · treinamento",
+    "id": "5CFBC5D21AD1F3F7",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "elemental_wizards_rpg:wand_wind",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_force": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Mestre da força · treinamento",
+    "id": "315690D646481EC6",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "forcemaster_rpg:iron_knuckle",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_bard": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Bardo · treinamento",
+    "id": "04693240C351D8D3",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "bards_rpg:wooden_lute",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_witcher_fencing": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Witcher — esgrima · treinamento",
+    "id": "63830B66537B7B33",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "witcher_rpg:iron_witcher_sword",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "class_witcher_signs": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Witcher — sinais · treinamento",
+    "id": "537DCF57CA94760A",
+    "dependencies": [
+      "practice"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "witcher_rpg:iron_witcher_sword",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "respec": {
+    "chapter": "02 · Escolas de combate",
+    "quest": "Reavaliar a build",
+    "id": "48FC7015E0626068",
+    "dependencies": [
+      "skilltree"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "skill_tree_rpgs:orb_of_oblivion",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "backpack": {
+    "chapter": "03 · A guilda e sua base",
+    "quest": "Mochila do viajante",
+    "id": "22B24B91E954BD64",
+    "dependencies": [
+      "gear"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "sophisticatedbackpacks:backpack",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "backpack_iron": {
+    "chapter": "03 · A guilda e sua base",
+    "quest": "Inventário expandido",
+    "id": "2A54A1BF1B5B2BAF",
+    "dependencies": [
+      "backpack"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "sophisticatedbackpacks:iron_backpack",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "bp_upgrade": {
+    "chapter": "03 · A guilda e sua base",
+    "quest": "Melhorias da mochila",
+    "id": "5FFE270A129E7D17",
+    "dependencies": [
+      "backpack"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "sophisticatedbackpacks:upgrade_base",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "bp_pickup": {
+    "chapter": "03 · A guilda e sua base",
+    "quest": "Coleta automática",
+    "id": "71965EEDB6B00FDC",
+    "dependencies": [
+      "bp_upgrade"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "sophisticatedbackpacks:pickup_upgrade",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "bp_feeding": {
+    "chapter": "03 · A guilda e sua base",
+    "quest": "Abastecimento automático",
+    "id": "5F0241A182D24B61",
+    "dependencies": [
+      "bp_upgrade"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "sophisticatedbackpacks:feeding_upgrade",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "bp_diamond": {
+    "chapter": "03 · A guilda e sua base",
+    "quest": "Mochila de expedição",
+    "id": "48CF27FC9BEE5076",
+    "dependencies": [
+      "backpack_iron"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "sophisticatedbackpacks:diamond_backpack",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "waystone": {
+    "chapter": "03 · A guilda e sua base",
+    "quest": "Rotas comerciais",
+    "id": "7764DA006066FA3A",
+    "dependencies": [
+      "start_ready"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "waystones:waystone",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "warp": {
+    "chapter": "03 · A guilda e sua base",
+    "quest": "Viagem planejada",
+    "id": "500708D35970DDBF",
+    "dependencies": [
+      "waystone"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "waystones:warp_stone",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "lootr": {
+    "chapter": "03 · A guilda e sua base",
+    "quest": "Tesouro para todos",
+    "id": "3CFC04107E3AE97C",
+    "dependencies": [
+      "start_ready"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "lootr:1chest"
+      }
+    ]
+  },
+  "inventory": {
+    "chapter": "03 · A guilda e sua base",
+    "quest": "Organização da equipe",
+    "id": "2CC32ECDBFC0A534",
+    "dependencies": [
+      "backpack"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "tom_connector": {
+    "chapter": "03 · A guilda e sua base",
+    "quest": "Conectando baús",
+    "id": "7321D608F38A8C2E",
+    "dependencies": [
+      "iron"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "toms_storage:ts.inventory_connector",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "tom_terminal": {
+    "chapter": "03 · A guilda e sua base",
+    "quest": "Armazém compartilhado",
+    "id": "0296B9CB2259228E",
+    "dependencies": [
+      "tom_connector"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "toms_storage:ts.storage_terminal",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "tom_crafting": {
+    "chapter": "03 · A guilda e sua base",
+    "quest": "Oficina central",
+    "id": "695DEC6DC919417A",
+    "dependencies": [
+      "tom_terminal"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "toms_storage:ts.crafting_terminal",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "tinker_station": {
+    "chapter": "04 · O mestre ferreiro",
+    "quest": "Estação do ferreiro",
+    "id": "2BFF7249FADFFD2C",
+    "dependencies": [
+      "iron"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "tconstruct:tinker_station",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "part_builder": {
+    "chapter": "04 · O mestre ferreiro",
+    "quest": "Peças personalizadas",
+    "id": "5F2E7B9B4FF19F94",
+    "dependencies": [
+      "tinker_station"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "tconstruct:part_builder",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "tinker_pick": {
+    "chapter": "04 · O mestre ferreiro",
+    "quest": "Ferramenta sob medida",
+    "id": "268CCAAD33BCB6E6",
+    "dependencies": [
+      "part_builder"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "tconstruct:pickaxe",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "grout": {
+    "chapter": "04 · O mestre ferreiro",
+    "quest": "Materiais refratários",
+    "id": "73A73F88690F7F6C",
+    "dependencies": [
+      "part_builder"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "tconstruct:grout",
+        "count": 16,
+        "consume_items": false
+      }
+    ]
+  },
+  "melter": {
+    "chapter": "04 · O mestre ferreiro",
+    "quest": "Primeira fundição",
+    "id": "0E3276AC181BA54B",
+    "dependencies": [
+      "grout"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "tconstruct:seared_melter",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "smeltery": {
+    "chapter": "04 · O mestre ferreiro",
+    "quest": "Fundição avançada",
+    "id": "39BEA6FB69E21DDC",
+    "dependencies": [
+      "melter"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "tconstruct:smeltery_controller",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "anvil": {
+    "chapter": "04 · O mestre ferreiro",
+    "quest": "Bigorna do mestre",
+    "id": "3F44B534C367A4C7",
+    "dependencies": [
+      "smeltery"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "tconstruct:tinkers_anvil",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "cobalt": {
+    "chapter": "04 · O mestre ferreiro",
+    "quest": "A liga do Nether",
+    "id": "77650D78F80A36D1",
+    "dependencies": [
+      "smeltery",
+      "nether"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "tconstruct:cobalt_ingot",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "manyullyn": {
+    "chapter": "04 · O mestre ferreiro",
+    "quest": "O mestre das ligas",
+    "id": "4A80B3C6C38DAD87",
+    "dependencies": [
+      "cobalt"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "tconstruct:manyullyn_ingot",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "simply_iron": {
+    "chapter": "04 · O mestre ferreiro",
+    "quest": "Armas de estilos diferentes",
+    "id": "4872DB5FD5286C55",
+    "dependencies": [
+      "iron"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "simplyswords:iron_claymore",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "simply_diamond": {
+    "chapter": "04 · O mestre ferreiro",
+    "quest": "Arma de elite",
+    "id": "3DCC2D9EE88F1CAB",
+    "dependencies": [
+      "simply_iron",
+      "diamond"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "simplyswords:diamond_longsword",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "simply_netherite": {
+    "chapter": "04 · O mestre ferreiro",
+    "quest": "Forja lendária",
+    "id": "5157E411C80A81D7",
+    "dependencies": [
+      "simply_diamond",
+      "nether"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "simplyswords:netherite_longsword",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "inferium": {
+    "chapter": "05 · Artes da essência",
+    "quest": "A primeira essência",
+    "id": "3EE408EE095A8ECE",
+    "dependencies": [
+      "iron"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "mysticalagriculture:inferium_essence",
+        "count": 8,
+        "consume_items": false
+      }
+    ]
+  },
+  "prosperity": {
+    "chapter": "05 · Artes da essência",
+    "quest": "Fragmentos de prosperidade",
+    "id": "1EA443EEF49307D1",
+    "dependencies": [
+      "iron"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "mysticalagriculture:prosperity_shard",
+        "count": 8,
+        "consume_items": false
+      }
+    ]
+  },
+  "farmland": {
+    "chapter": "05 · Artes da essência",
+    "quest": "Solo encantado",
+    "id": "25F8E0AC3997F8A1",
+    "dependencies": [
+      "inferium"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "mysticalagriculture:inferium_farmland",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "infusion": {
+    "chapter": "05 · Artes da essência",
+    "quest": "Ritual de infusão",
+    "id": "2C8E060F10C69F0B",
+    "dependencies": [
+      "inferium",
+      "prosperity"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "mysticalagriculture:infusion_altar",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "pedestals": {
+    "chapter": "05 · Artes da essência",
+    "quest": "Círculo de infusão",
+    "id": "02753610DC8613CD",
+    "dependencies": [
+      "infusion"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "mysticalagriculture:infusion_pedestal",
+        "count": 8,
+        "consume_items": false
+      }
+    ]
+  },
+  "crystal": {
+    "chapter": "05 · Artes da essência",
+    "quest": "Cristal de infusão",
+    "id": "6A1A38EF1610428C",
+    "dependencies": [
+      "inferium"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "mysticalagriculture:infusion_crystal",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "prudentium": {
+    "chapter": "05 · Artes da essência",
+    "quest": "Essência Prudentium",
+    "id": "6ABBED6B8D06FBF6",
+    "dependencies": [
+      "crystal"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "mysticalagriculture:prudentium_essence",
+        "count": 4,
+        "consume_items": false
+      }
+    ]
+  },
+  "tertium": {
+    "chapter": "05 · Artes da essência",
+    "quest": "Essência Tertium",
+    "id": "22AF67CEB76BE2DC",
+    "dependencies": [
+      "prudentium"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "mysticalagriculture:tertium_essence",
+        "count": 4,
+        "consume_items": false
+      }
+    ]
+  },
+  "imperium": {
+    "chapter": "05 · Artes da essência",
+    "quest": "Essência Imperium",
+    "id": "62BA160F5BC99F8D",
+    "dependencies": [
+      "tertium"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "mysticalagriculture:imperium_essence",
+        "count": 4,
+        "consume_items": false
+      }
+    ]
+  },
+  "supremium": {
+    "chapter": "05 · Artes da essência",
+    "quest": "Essência Supremium",
+    "id": "0B6B7CED54FF4364",
+    "dependencies": [
+      "imperium"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "mysticalagriculture:supremium_essence",
+        "count": 4,
+        "consume_items": false
+      }
+    ]
+  },
+  "ironseed": {
+    "chapter": "05 · Artes da essência",
+    "quest": "Plantação de ferro",
+    "id": "0BDA8788F1B5FFFB",
+    "dependencies": [
+      "pedestals",
+      "tertium"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "mysticalagriculture:iron_seeds",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "diamondseed": {
+    "chapter": "05 · Artes da essência",
+    "quest": "Plantação de diamantes",
+    "id": "54AC69F1A36D42E4",
+    "dependencies": [
+      "pedestals",
+      "supremium"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "mysticalagriculture:diamond_seeds",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "mastercrystal": {
+    "chapter": "05 · Artes da essência",
+    "quest": "Cristal definitivo",
+    "id": "7662DDF12E90AD8A",
+    "dependencies": [
+      "supremium"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "mysticalagriculture:master_infusion_crystal",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "certus": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "Cristais de Certus",
+    "id": "6747F41F8411C21B",
+    "dependencies": [
+      "diamond"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:certus_quartz_crystal",
+        "count": 4,
+        "consume_items": false
+      }
+    ]
+  },
+  "charger": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "Carregador de cristais",
+    "id": "5F91AF230613D55E",
+    "dependencies": [
+      "certus"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:charger",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "crank": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "Energia manual",
+    "id": "79B2ACFB7F4054FC",
+    "dependencies": [
+      "charger"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:crank",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "charged": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "Certus carregado",
+    "id": "63224888F9F68F77",
+    "dependencies": [
+      "charger"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:charged_certus_quartz_crystal",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "fluix": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "O cristal de Fluix",
+    "id": "7AE347C8CEA41A90",
+    "dependencies": [
+      "charged"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:fluix_crystal",
+        "count": 4,
+        "consume_items": false
+      }
+    ]
+  },
+  "inscriber": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "Circuitos de precisão",
+    "id": "0D9FBD676B2FD546",
+    "dependencies": [
+      "fluix"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:inscriber",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "processors": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "Três processadores",
+    "id": "250A1CFD05A72F05",
+    "dependencies": [
+      "inscriber"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:logic_processor",
+        "count": 1,
+        "consume_items": false
+      },
+      {
+        "type": "item",
+        "item": "ae2:calculation_processor",
+        "count": 1,
+        "consume_items": false
+      },
+      {
+        "type": "item",
+        "item": "ae2:engineering_processor",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "ae_energy": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "Alimentação da rede",
+    "id": "4A5C046938A3EAE9",
+    "dependencies": [
+      "fluix"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:energy_acceptor",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "ae_vibration": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "Gerador de energia da rede",
+    "id": "49B0B1ED4EB5B6EE",
+    "dependencies": [
+      "ae_energy"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:vibration_chamber",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "ae_drive": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "O núcleo do armazenamento",
+    "id": "5F85B7687373AA1E",
+    "dependencies": [
+      "processors"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:drive",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "ae_cell": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "Memória digital",
+    "id": "5C6D4EFFCB5B213B",
+    "dependencies": [
+      "ae_drive"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:item_storage_cell_1k",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "ae_terminal": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "Terminal ME",
+    "id": "0DFA1B5A955F62DD",
+    "dependencies": [
+      "ae_cell",
+      "ae_vibration"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:crafting_terminal",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "controller": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "Rede de grande porte",
+    "id": "52C81D98D6A511DD",
+    "dependencies": [
+      "ae_terminal"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:controller",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "autocraft": {
+    "chapter": "06 · Engenharia arcana",
+    "quest": "Autofabricação",
+    "id": "259A2862155189A3",
+    "dependencies": [
+      "ae_terminal"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "ae2:pattern_provider",
+        "count": 1,
+        "consume_items": false
+      },
+      {
+        "type": "item",
+        "item": "ae2:molecular_assembler",
+        "count": 1,
+        "consume_items": false
+      },
+      {
+        "type": "item",
+        "item": "ae2:blank_pattern",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "born_zombie": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "A noite do caos",
+    "id": "56097B9FF394249C",
+    "dependencies": [
+      "training"
+    ],
+    "tasks": [
+      {
+        "type": "kill",
+        "entity": "born_in_chaos_v1:decaying_zombie",
+        "value": 4
+      }
+    ]
+  },
+  "born_dread": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "A caçada sombria",
+    "id": "19F879C2234ECE17",
+    "dependencies": [
+      "born_zombie"
+    ],
+    "tasks": [
+      {
+        "type": "kill",
+        "entity": "born_in_chaos_v1:dread_hound",
+        "value": 1
+      }
+    ]
+  },
+  "dark_metal": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "Metal sombrio",
+    "id": "1092658C1E37E552",
+    "dependencies": [
+      "born_dread"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "born_in_chaos_v1:dark_metal_ingot",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "born_nightmare": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "O pesadelo",
+    "id": "320E252B8798C229",
+    "dependencies": [
+      "born_dread"
+    ],
+    "tasks": [
+      {
+        "type": "kill",
+        "entity": "born_in_chaos_v1:nightmare_stalker",
+        "value": 1
+      }
+    ]
+  },
+  "savage_cleaver": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "Armas dos invasores",
+    "id": "5EE38678CC6C0CA5",
+    "dependencies": [
+      "training"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "savage_and_ravage:cleaver_of_beheading",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "foliaath": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "Flora hostil",
+    "id": "34B31C00C33712A0",
+    "dependencies": [
+      "training"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "mowziesmobs:kill_foliaath"
+      }
+    ]
+  },
+  "wrought": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "O guardião de ferro",
+    "id": "397CE7F85E735B18",
+    "dependencies": [
+      "start_ready"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "mowziesmobs:kill_ferrous_wroughtnaut"
+      }
+    ]
+  },
+  "naga_mow": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "Predador venenoso",
+    "id": "273CD2402633B86C",
+    "dependencies": [
+      "wrought"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "mowziesmobs:kill_naga"
+      }
+    ]
+  },
+  "frostmaw": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "O gigante do gelo",
+    "id": "41247578EA028B9F",
+    "dependencies": [
+      "wrought"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "mowziesmobs:kill_frostmaw"
+      }
+    ]
+  },
+  "umvuthi": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "O chefe solar",
+    "id": "15B6B3F108A93308",
+    "dependencies": [
+      "wrought"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "mowziesmobs:kill_umvuthi"
+      }
+    ]
+  },
+  "sculptor": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "Prova do escultor",
+    "id": "6D87D314081246B4",
+    "dependencies": [
+      "start_ready"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "mowziesmobs:sculptor_challenge"
+      }
+    ]
+  },
+  "relic_table": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "Estudo dos artefatos",
+    "id": "24503692D99CF01D",
+    "dependencies": [
+      "lootr"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "relics:researching_table",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "relic_equip": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "Acessório único",
+    "id": "5FBF82D166DC372E",
+    "dependencies": [
+      "relic_table"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "relic_training": {
+    "chapter": "07 · Contratos de aventureiro",
+    "quest": "O poder da relíquia",
+    "id": "10470D4105ECDCC3",
+    "dependencies": [
+      "relic_equip"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "dnl_find": {
+    "chapter": "08 · As masmorras perdidas",
+    "quest": "Labirinto esquecido",
+    "id": "3BAD8033C1A6AE22",
+    "dependencies": [
+      "start_ready"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "dungeonnowloading:story/labyrinth/find_labyrinth"
+      }
+    ]
+  },
+  "dnl_skull": {
+    "chapter": "08 · As masmorras perdidas",
+    "quest": "Chave do caos",
+    "id": "6CEBF88E84361408",
+    "dependencies": [
+      "dnl_find"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "dungeonnowloading:skull_of_chaos",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "dnl_awake": {
+    "chapter": "08 · As masmorras perdidas",
+    "quest": "Desperte o caos",
+    "id": "644F295EF8DBB601",
+    "dependencies": [
+      "dnl_skull"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "dungeonnowloading:story/labyrinth/awaken_chaos_spawner"
+      }
+    ]
+  },
+  "dnl_clear": {
+    "chapter": "08 · As masmorras perdidas",
+    "quest": "O Labirinto conquistado",
+    "id": "513E63E5558F0E81",
+    "dependencies": [
+      "dnl_awake"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "dungeonnowloading:story/labyrinth/obtain_chaotic_hexahedron"
+      }
+    ]
+  },
+  "jungle": {
+    "chapter": "08 · As masmorras perdidas",
+    "quest": "Pirâmide na selva",
+    "id": "22161D551B73F7B8",
+    "dependencies": [
+      "start_ready"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "dungeonnowloading:story/temple_of_duality/find_jungle_pyramid"
+      }
+    ]
+  },
+  "temple": {
+    "chapter": "08 · As masmorras perdidas",
+    "quest": "Templo da dualidade",
+    "id": "5D6AB5309ACF9530",
+    "dependencies": [
+      "dnl_clear"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "dungeonnowloading:story/temple_of_duality/find_temple_of_duality"
+      }
+    ]
+  },
+  "idol": {
+    "chapter": "08 · As masmorras perdidas",
+    "quest": "Ídolo de redstone",
+    "id": "244C3BE0ABB32068",
+    "dependencies": [
+      "temple"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "dungeonnowloading:redstone_idol",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "fair_awake": {
+    "chapter": "08 · As masmorras perdidas",
+    "quest": "Desperte os Fairkeepers",
+    "id": "5CF88167CF3F97D4",
+    "dependencies": [
+      "idol"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "dungeonnowloading:story/temple_of_duality/awaken_fairkeepers"
+      }
+    ]
+  },
+  "fair_clear": {
+    "chapter": "08 · As masmorras perdidas",
+    "quest": "Dualidade conquistada",
+    "id": "2A9F44C6E4557423",
+    "dependencies": [
+      "fair_awake"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "dungeonnowloading:story/temple_of_duality/obtain_combustion_cell"
+      },
+      {
+        "type": "advancement",
+        "advancement": "dungeonnowloading:story/temple_of_duality/obtain_catalyzed_redstone"
+      }
+    ]
+  },
+  "twilight": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "Portal do crepúsculo",
+    "id": "5911C653C34DE06E",
+    "dependencies": [
+      "diamond"
+    ],
+    "tasks": [
+      {
+        "type": "dimension",
+        "dim": "twilightforest:twilight_forest"
+      }
+    ]
+  },
+  "tf_map": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "Mapa mágico",
+    "id": "0FC02672A09D0C90",
+    "dependencies": [
+      "twilight"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "twilightforest:magic_map",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "tf_naga": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "A serpente da floresta",
+    "id": "4CC757A44A11AD61",
+    "dependencies": [
+      "twilight"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "twilightforest:progress_naga"
+      }
+    ]
+  },
+  "tf_lich": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "A torre do Lich",
+    "id": "0D6D92D9BD552FF3",
+    "dependencies": [
+      "tf_naga"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "twilightforest:progress_lich"
+      }
+    ]
+  },
+  "tf_lab": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "O labirinto do Minoshroom",
+    "id": "5E089FDF3E5F5FCA",
+    "dependencies": [
+      "tf_lich"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "twilightforest:progress_labyrinth"
+      }
+    ]
+  },
+  "tf_hydra": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "A hidra do pântano",
+    "id": "05FF804636DF69F2",
+    "dependencies": [
+      "tf_lab"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "twilightforest:progress_hydra"
+      }
+    ]
+  },
+  "tf_pedestal": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "A floresta escura",
+    "id": "55AE2E15B59671D3",
+    "dependencies": [
+      "tf_lich"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "twilightforest:progress_trophy_pedestal"
+      }
+    ]
+  },
+  "tf_knights": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "Cavaleiros fantasmas",
+    "id": "5A9364F4C1F2F1C6",
+    "dependencies": [
+      "tf_pedestal"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "twilightforest:progress_knights"
+      }
+    ]
+  },
+  "tf_urghast": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "O terrível Ur-Ghast",
+    "id": "4B30ED4E5DA15F96",
+    "dependencies": [
+      "tf_knights"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "twilightforest:progress_ur_ghast"
+      }
+    ]
+  },
+  "tf_yeti": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "O covil do Yeti",
+    "id": "4E7552CF8733E4AB",
+    "dependencies": [
+      "tf_lich"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "twilightforest:progress_yeti"
+      }
+    ]
+  },
+  "tf_queen": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "A rainha da neve",
+    "id": "60B6F80AD0B016E5",
+    "dependencies": [
+      "tf_yeti"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "twilightforest:progress_glacier"
+      }
+    ]
+  },
+  "tf_merge": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "Os três caminhos reunidos",
+    "id": "78D25F94F1E5B435",
+    "dependencies": [
+      "tf_hydra",
+      "tf_urghast",
+      "tf_queen"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "twilightforest:progress_merge"
+      }
+    ]
+  },
+  "tf_lamp": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "A lâmpada das cinzas",
+    "id": "553BA279E2587EC5",
+    "dependencies": [
+      "tf_merge"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "twilightforest:progress_troll"
+      }
+    ]
+  },
+  "tf_end": {
+    "chapter": "09 · O reino do crepúsculo",
+    "quest": "O último planalto",
+    "id": "548B09A0CD28B296",
+    "dependencies": [
+      "tf_lamp"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "twilightforest:progression_end"
+      }
+    ]
+  },
+  "obsidian": {
+    "chapter": "10 · As chamas do Nether",
+    "quest": "A pedra entre mundos",
+    "id": "20E7ED3C2061FDB6",
+    "dependencies": [
+      "diamond"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "minecraft:obsidian",
+        "count": 10,
+        "consume_items": false
+      }
+    ]
+  },
+  "nether": {
+    "chapter": "10 · As chamas do Nether",
+    "quest": "Entre no Nether",
+    "id": "0E8C0A176D9F5D72",
+    "dependencies": [
+      "obsidian"
+    ],
+    "tasks": [
+      {
+        "type": "dimension",
+        "dim": "minecraft:the_nether"
+      }
+    ]
+  },
+  "blaze": {
+    "chapter": "10 · As chamas do Nether",
+    "quest": "Chamas da fortaleza",
+    "id": "69C992F7B6303E7A",
+    "dependencies": [
+      "nether"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "minecraft:blaze_rod",
+        "count": 6,
+        "consume_items": false
+      }
+    ]
+  },
+  "wart": {
+    "chapter": "10 · As chamas do Nether",
+    "quest": "Alquimia básica",
+    "id": "63EBFA04B05A3452",
+    "dependencies": [
+      "blaze"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "minecraft:nether_wart",
+        "count": 4,
+        "consume_items": false
+      }
+    ]
+  },
+  "skulls": {
+    "chapter": "10 · As chamas do Nether",
+    "quest": "Crânios do Wither",
+    "id": "4C720AB8005BD96E",
+    "dependencies": [
+      "blaze"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "minecraft:wither_skeleton_skull",
+        "count": 3,
+        "consume_items": false
+      }
+    ]
+  },
+  "wither": {
+    "chapter": "10 · As chamas do Nether",
+    "quest": "O Wither",
+    "id": "3D44B0B670379FED",
+    "dependencies": [
+      "skulls"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "minecraft:nether/kill_wither"
+      }
+    ]
+  },
+  "gauntlet": {
+    "chapter": "10 · As chamas do Nether",
+    "quest": "A manopla das profundezas",
+    "id": "3C809896067FA19B",
+    "dependencies": [
+      "nether"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "bosses_of_mass_destruction:nether/gauntlet_defeat"
+      }
+    ]
+  },
+  "soulstar": {
+    "chapter": "11 · Titãs da destruição",
+    "quest": "Estrelas de alma",
+    "id": "7142142ED654154C",
+    "dependencies": [
+      "start_ready"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "bosses_of_mass_destruction:soul_star",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "night_lich": {
+    "chapter": "11 · Titãs da destruição",
+    "quest": "Night Lich",
+    "id": "699709978664E97C",
+    "dependencies": [
+      "soulstar"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "bosses_of_mass_destruction:adventure/night_lich_defeat"
+      }
+    ]
+  },
+  "void_blossom": {
+    "chapter": "11 · Titãs da destruição",
+    "quest": "Void Blossom",
+    "id": "4F6C017428829C8D",
+    "dependencies": [
+      "start_ready"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "bosses_of_mass_destruction:adventure/void_blossom_defeat"
+      }
+    ]
+  },
+  "ancient_anima": {
+    "chapter": "11 · Titãs da destruição",
+    "quest": "Anima antiga",
+    "id": "641ED9B3281046BC",
+    "dependencies": [
+      "night_lich"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "bosses_of_mass_destruction:ancient_anima",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "voidthorn": {
+    "chapter": "11 · Titãs da destruição",
+    "quest": "Espinho do vazio",
+    "id": "7EA597A5EDA68F0E",
+    "dependencies": [
+      "void_blossom"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "bosses_of_mass_destruction:void_thorn",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "blazing_eye": {
+    "chapter": "11 · Titãs da destruição",
+    "quest": "O olho flamejante",
+    "id": "5E0AAC4C64523A1E",
+    "dependencies": [
+      "gauntlet"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "bosses_of_mass_destruction:blazing_eye",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "obsidilith": {
+    "chapter": "11 · Titãs da destruição",
+    "quest": "Obsidilith",
+    "id": "3E95C5721FFF4F1D",
+    "dependencies": [
+      "end_enter"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "bosses_of_mass_destruction:end/obsidilith_defeat"
+      }
+    ]
+  },
+  "bomd_end": {
+    "chapter": "11 · Titãs da destruição",
+    "quest": "Os quatro titãs abatidos",
+    "id": "536B30A2F45FDC21",
+    "dependencies": [
+      "night_lich",
+      "void_blossom",
+      "gauntlet",
+      "obsidilith"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "eyes_start": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "O caminho ao End",
+    "id": "52DA87C5D59027CB",
+    "dependencies": [
+      "start_ready"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "eye_old": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho antigo",
+    "id": "4193C7EE42CE3231",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/old_eye"
+      }
+    ]
+  },
+  "eye_lost": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho perdido",
+    "id": "4507B3D3EABA377A",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/lost_eye"
+      }
+    ]
+  },
+  "eye_rogue": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho do aventureiro",
+    "id": "2995BC44340BB026",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/rogue_eye"
+      }
+    ]
+  },
+  "eye_black": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho negro",
+    "id": "3F2B8F746A5AA78D",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/black_eye"
+      }
+    ]
+  },
+  "eye_cold": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho frio",
+    "id": "29D1A392667E2727",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/cold_eye"
+      }
+    ]
+  },
+  "eye_corrupted": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho corrompido",
+    "id": "382C3539251CDC5A",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/corrupted_eye"
+      }
+    ]
+  },
+  "eye_magical": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho mágico",
+    "id": "124FDBDC98FF94E1",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/magical_eye"
+      }
+    ]
+  },
+  "eye_guardian": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho do guardião",
+    "id": "1D89E53D0DE76557",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/guardian_eye"
+      }
+    ]
+  },
+  "eye_nether": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho do Nether",
+    "id": "7E630FAEE5033E9D",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/nether_eye"
+      }
+    ]
+  },
+  "eye_cursed": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho amaldiçoado",
+    "id": "1A7044DC67546EE0",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/cursed_eye"
+      }
+    ]
+  },
+  "eye_wither": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho do Wither",
+    "id": "6A072C9F0CF7316B",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/wither_eye"
+      }
+    ]
+  },
+  "eye_exotic": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho exótico",
+    "id": "5D14E14D4056FF9F",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/exotic_eye"
+      }
+    ]
+  },
+  "eye_witch": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho da bruxa",
+    "id": "450BBB031C142507",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/witch_eye"
+      }
+    ]
+  },
+  "eye_undead": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho dos mortos-vivos",
+    "id": "7C989C40ADD423FC",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/undead_eye"
+      }
+    ]
+  },
+  "eye_evil": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho maligno",
+    "id": "4DF18C8FE13733B6",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/evil_eye"
+      }
+    ]
+  },
+  "eye_cryptic": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Olho críptico",
+    "id": "7BFBDB1C82673311",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "endrem:main/cryptic_eye"
+      }
+    ]
+  },
+  "end_enter": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "O portal dos destinos",
+    "id": "114EF788BC44FAC4",
+    "dependencies": [
+      "eyes_start"
+    ],
+    "tasks": [
+      {
+        "type": "dimension",
+        "dim": "minecraft:the_end"
+      }
+    ]
+  },
+  "dragon": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "A queda do dragão",
+    "id": "620A2A00F78C219D",
+    "dependencies": [
+      "end_enter"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "minecraft:end/kill_dragon"
+      }
+    ]
+  },
+  "elytra": {
+    "chapter": "12 · Os olhos do destino",
+    "quest": "Asas do explorador",
+    "id": "2F84B62C7AB30BBD",
+    "dependencies": [
+      "dragon"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "minecraft:elytra",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "codex": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Compêndio das cavernas",
+    "id": "4046051E8A3BAC67",
+    "dependencies": [
+      "start_ready"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "alexscaves:cave_codex",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "tablet": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Pistas subterrâneas",
+    "id": "33FA101B9BA1482B",
+    "dependencies": [
+      "codex"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "alexscaves:cave_tablet",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "spelunk": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Mesa de espeleologia",
+    "id": "06BDC845D117D7F6",
+    "dependencies": [
+      "tablet"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "alexscaves:spelunkery_table",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "cavemap": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Mapa das profundezas",
+    "id": "01670D3BE66B2070",
+    "dependencies": [
+      "spelunk"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "alexscaves:alexscaves/cave_map"
+      }
+    ]
+  },
+  "cave_magnetic_caves": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Magnetic Caves",
+    "id": "4F28E742CD478D94",
+    "dependencies": [
+      "cavemap"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "alexscaves:alexscaves/discover_magnetic_caves"
+      }
+    ]
+  },
+  "cave_primordial_caves": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Primordial Caves",
+    "id": "177B455EDC851EB1",
+    "dependencies": [
+      "cavemap"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "alexscaves:alexscaves/discover_primordial_caves"
+      }
+    ]
+  },
+  "cave_toxic_caves": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Toxic Caves",
+    "id": "35F1006DC238E1CA",
+    "dependencies": [
+      "cavemap"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "alexscaves:alexscaves/discover_toxic_caves"
+      }
+    ]
+  },
+  "cave_abyssal_chasm": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Abyssal Chasm",
+    "id": "0F8DDF3639AC723F",
+    "dependencies": [
+      "cavemap"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "alexscaves:alexscaves/discover_abyssal_chasm"
+      }
+    ]
+  },
+  "cave_forlorn_hollows": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Forlorn Hollows",
+    "id": "6CBC9E49CCC3E238",
+    "dependencies": [
+      "cavemap"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "alexscaves:alexscaves/discover_forlorn_hollows"
+      }
+    ]
+  },
+  "cave_candy_cavity": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Candy Cavity",
+    "id": "0F9338F8B08CE213",
+    "dependencies": [
+      "cavemap"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "alexscaves:alexscaves/discover_candy_cavity"
+      }
+    ]
+  },
+  "magnetron": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Magnetron",
+    "id": "2A05644D29360653",
+    "dependencies": [
+      "cave_magnetic_caves"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "alexscaves:alexscaves/defeat_magnetron"
+      }
+    ]
+  },
+  "lux": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Luxtructosaurus",
+    "id": "04ECB13018E97B69",
+    "dependencies": [
+      "cave_primordial_caves"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "alexscaves:alexscaves/defeat_luxtructosaurus"
+      }
+    ]
+  },
+  "hazmat": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Proteção contra radiação",
+    "id": "72FAD2F2252A892A",
+    "dependencies": [
+      "cavemap"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "alexscaves:hazmat_mask",
+        "count": 1,
+        "consume_items": false
+      },
+      {
+        "type": "item",
+        "item": "alexscaves:hazmat_chestplate",
+        "count": 1,
+        "consume_items": false
+      },
+      {
+        "type": "item",
+        "item": "alexscaves:hazmat_leggings",
+        "count": 1,
+        "consume_items": false
+      },
+      {
+        "type": "item",
+        "item": "alexscaves:hazmat_boots",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "submarine": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Expedição submarina",
+    "id": "2D5C2E2702B1D120",
+    "dependencies": [
+      "cave_abyssal_chasm"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "alexscaves:submarine",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "forsaken": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "O Forsaken",
+    "id": "0F4E1A8DE4C4E24F",
+    "dependencies": [
+      "cave_forlorn_hollows"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "alexscaves:alexscaves/defeat_forsaken"
+      }
+    ]
+  },
+  "gumworm": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Desafio açucarado",
+    "id": "6196898F06433389",
+    "dependencies": [
+      "cave_candy_cavity"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "alexscaves:alexscaves/defeat_gum_worm"
+      }
+    ]
+  },
+  "caves_explored": {
+    "chapter": "13 · Os seis mundos subterrâneos",
+    "quest": "Cartógrafo subterrâneo",
+    "id": "5024D587AEA1E36D",
+    "dependencies": [
+      "cave_magnetic_caves",
+      "cave_primordial_caves",
+      "cave_toxic_caves",
+      "cave_abyssal_chasm",
+      "cave_forlorn_hollows",
+      "cave_candy_cavity",
+      "lux",
+      "forsaken"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "dragons_encounter": {
+    "chapter": "14 · Os cavaleiros de dragão",
+    "quest": "O primeiro dragão",
+    "id": "1F680EC347944733",
+    "dependencies": [
+      "start_ready"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "saintsdragons:encounter_dragon"
+      }
+    ]
+  },
+  "dragon_meal": {
+    "chapter": "14 · Os cavaleiros de dragão",
+    "quest": "Alimentação do companheiro",
+    "id": "26AA9BBAF69C1176",
+    "dependencies": [
+      "dragons_encounter"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "saintsdragons:hearty_dragon_meal",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "dragon_tame": {
+    "chapter": "14 · Os cavaleiros de dragão",
+    "quest": "O pacto com a montaria",
+    "id": "50BF09B315FDBF1F",
+    "dependencies": [
+      "dragon_meal"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "tame_cinder": {
+    "chapter": "14 · Os cavaleiros de dragão",
+    "quest": "Companheiro Cindervane",
+    "id": "7534B2C316F41705",
+    "dependencies": [
+      "dragon_tame"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "saintsdragons:tame_cindervane"
+      }
+    ]
+  },
+  "tame_raevyx": {
+    "chapter": "14 · Os cavaleiros de dragão",
+    "quest": "Companheiro Raevyx",
+    "id": "47D432AAAB32BC93",
+    "dependencies": [
+      "dragon_tame"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "saintsdragons:tame_raevyx"
+      }
+    ]
+  },
+  "tame_ignivorus": {
+    "chapter": "14 · Os cavaleiros de dragão",
+    "quest": "Companheiro Ignivorus",
+    "id": "17366B72281CC1A3",
+    "dependencies": [
+      "dragon_tame"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "saintsdragons:tame_ignivorus"
+      }
+    ]
+  },
+  "dragon_scales": {
+    "chapter": "14 · Os cavaleiros de dragão",
+    "quest": "Escamas de dragão",
+    "id": "40CAFE3E3E7357E4",
+    "dependencies": [
+      "dragons_encounter"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "saintsdragons:acquire_dragon_scale"
+      }
+    ]
+  },
+  "dragon_swarm": {
+    "chapter": "14 · Os cavaleiros de dragão",
+    "quest": "A ameaça draconiana",
+    "id": "32939CBCB1221C5E",
+    "dependencies": [
+      "dragon_tame"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "saintsdragons:vanquish_draconian_swarm"
+      }
+    ]
+  },
+  "cat_ready": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Prepare a caçada aos colossos",
+    "id": "7A9CD0FCA6C93912",
+    "dependencies": [
+      "dnl_clear",
+      "tf_lich",
+      "wrought",
+      "night_lich",
+      "practice",
+      "nether"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "cat_eye_remnant": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Localizador · Ancient Remnant",
+    "id": "5BD01D0F2F623064",
+    "dependencies": [
+      "cat_ready"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "cataclysm:desert_eye",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "cat_find_remnant": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Encontre · Ancient Remnant",
+    "id": "15429BBAD78627D4",
+    "dependencies": [
+      "cat_ready"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:find_cursed_pyramid"
+      }
+    ]
+  },
+  "cat_remnant": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Derrote Ancient Remnant",
+    "id": "6F8D349AA4866FB2",
+    "dependencies": [
+      "cat_find_remnant"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:kill_remnant"
+      }
+    ]
+  },
+  "cat_eye_maledictus": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Localizador · Maledictus",
+    "id": "65A8B07E4E586227",
+    "dependencies": [
+      "cat_ready",
+      "cat_remnant",
+      "cat_monstrosity"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "cataclysm:cursed_eye",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "cat_find_maledictus": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Encontre · Maledictus",
+    "id": "57381D2773B4B269",
+    "dependencies": [
+      "cat_ready",
+      "cat_remnant",
+      "cat_monstrosity"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:find_frosted_prison"
+      }
+    ]
+  },
+  "cat_maledictus": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Derrote Maledictus",
+    "id": "71E2ED345776C1E4",
+    "dependencies": [
+      "cat_find_maledictus"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:kill_maledictus"
+      }
+    ]
+  },
+  "cat_eye_monstrosity": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Localizador · Netherite Monstrosity",
+    "id": "78F73497FF3F1F57",
+    "dependencies": [
+      "cat_ready",
+      "nether"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "cataclysm:monstrous_eye",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "cat_find_monstrosity": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Encontre · Netherite Monstrosity",
+    "id": "1DED5CD8C282BF8C",
+    "dependencies": [
+      "cat_ready",
+      "nether"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:find_soul_black_smith"
+      }
+    ]
+  },
+  "cat_monstrosity": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Derrote Netherite Monstrosity",
+    "id": "44D766BDF44E7013",
+    "dependencies": [
+      "cat_find_monstrosity"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:kill_monstrosity"
+      }
+    ]
+  },
+  "cat_eye_ignis": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Localizador · Ignis",
+    "id": "6192E14172BDB5D2",
+    "dependencies": [
+      "cat_ready",
+      "nether",
+      "cat_monstrosity"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "cataclysm:flame_eye",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "cat_find_ignis": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Encontre · Ignis",
+    "id": "3E2E474044682659",
+    "dependencies": [
+      "cat_ready",
+      "nether",
+      "cat_monstrosity"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:find_burning_arena"
+      }
+    ]
+  },
+  "cat_ignis": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Derrote Ignis",
+    "id": "48403230E6E29EA3",
+    "dependencies": [
+      "cat_find_ignis"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:kill_ignis"
+      }
+    ]
+  },
+  "cat_eye_harbinger": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Localizador · The Harbinger",
+    "id": "4951103BEBDECF25",
+    "dependencies": [
+      "cat_ready"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "cataclysm:mech_eye",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "cat_find_harbinger": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Encontre · The Harbinger",
+    "id": "3ED2F571D03A0B2E",
+    "dependencies": [
+      "cat_ready"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:find_ancient_factory"
+      }
+    ]
+  },
+  "cat_harbinger": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Derrote The Harbinger",
+    "id": "3C011C1BB1428D64",
+    "dependencies": [
+      "cat_find_harbinger"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:kill_harbinger"
+      }
+    ]
+  },
+  "cat_eye_leviathan": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Localizador · The Leviathan",
+    "id": "13A7F8FAE29AD4C9",
+    "dependencies": [
+      "cat_ready",
+      "cat_harbinger",
+      "cat_remnant"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "cataclysm:abyss_eye",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "cat_find_leviathan": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Encontre · The Leviathan",
+    "id": "146925E8A9A37D46",
+    "dependencies": [
+      "cat_ready",
+      "cat_harbinger",
+      "cat_remnant"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:find_sunken_city"
+      }
+    ]
+  },
+  "cat_leviathan": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Derrote The Leviathan",
+    "id": "776860E9581D5E81",
+    "dependencies": [
+      "cat_find_leviathan"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:kill_leviathan"
+      }
+    ]
+  },
+  "cat_eye_scylla": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Localizador · Scylla",
+    "id": "27AF7245052697EE",
+    "dependencies": [
+      "cat_ready",
+      "cat_leviathan",
+      "cat_ignis",
+      "dragon"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "cataclysm:storm_eye",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "cat_find_scylla": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Encontre · Scylla",
+    "id": "44B3D85E136400FC",
+    "dependencies": [
+      "cat_ready",
+      "cat_leviathan",
+      "cat_ignis",
+      "dragon"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:find_acropolis"
+      }
+    ]
+  },
+  "cat_scylla": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Derrote Scylla",
+    "id": "556683DBFD48B3EA",
+    "dependencies": [
+      "cat_find_scylla"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:kill_scylla"
+      }
+    ]
+  },
+  "cat_eye_ender_guardian": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Localizador · Ender Guardian",
+    "id": "1E5071FC872CB99F",
+    "dependencies": [
+      "cat_ready",
+      "dragon"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "cataclysm:void_eye",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "cat_find_ender_guardian": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Encontre · Ender Guardian",
+    "id": "678AB6DA65918875",
+    "dependencies": [
+      "cat_ready",
+      "dragon"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:find_ruined_citadel"
+      }
+    ]
+  },
+  "cat_ender_guardian": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Derrote Ender Guardian",
+    "id": "6E571E46130FE816",
+    "dependencies": [
+      "cat_find_ender_guardian"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:kill_ender_guardian"
+      }
+    ]
+  },
+  "cat_golem": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "O guardião menor",
+    "id": "258D3EC7A3A564B5",
+    "dependencies": [
+      "cat_find_ender_guardian"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:kill_ender_golem"
+      }
+    ]
+  },
+  "cat_revenant": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "A sentinela incandescente",
+    "id": "3F3BEB93B793C29D",
+    "dependencies": [
+      "cat_find_ignis"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:kill_revenant"
+      }
+    ]
+  },
+  "cat_clawdian": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Clawdian",
+    "id": "728F69E737873E0B",
+    "dependencies": [
+      "cat_ready"
+    ],
+    "tasks": [
+      {
+        "type": "advancement",
+        "advancement": "cataclysm:kill_clawdian"
+      }
+    ]
+  },
+  "cat_fusion": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Forja dos colossos",
+    "id": "23E64DE42A2DF7B1",
+    "dependencies": [
+      "cat_ready"
+    ],
+    "tasks": [
+      {
+        "type": "item",
+        "item": "cataclysm:mechanical_fusion_anvil",
+        "count": 1,
+        "consume_items": false
+      }
+    ]
+  },
+  "cat_end": {
+    "chapter": "15 · O despertar do Cataclysm",
+    "quest": "Colossos derrotados",
+    "id": "455B5770E8B1BFE4",
+    "dependencies": [
+      "cat_remnant",
+      "cat_maledictus",
+      "cat_monstrosity",
+      "cat_ignis",
+      "cat_harbinger",
+      "cat_leviathan",
+      "cat_scylla",
+      "cat_ender_guardian"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "champion": {
+    "chapter": "16 · A lenda da guilda",
+    "quest": "A guilda dos campeões",
+    "id": "7D4BF9B3BA88879D",
+    "dependencies": [
+      "dragon",
+      "tf_end",
+      "bomd_end",
+      "fair_clear",
+      "cat_end",
+      "caves_explored",
+      "frostmaw",
+      "umvuthi",
+      "wither"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "master_crafter": {
+    "chapter": "16 · A lenda da guilda",
+    "quest": "O mestre fabricante",
+    "id": "5E5B8CCF4C57BB3F",
+    "dependencies": [
+      "manyullyn",
+      "diamondseed",
+      "ae_terminal"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  },
+  "completionist": {
+    "chapter": "16 · A lenda da guilda",
+    "quest": "Lendas e colecionadores",
+    "id": "4C7B7BFA6A7346FF",
+    "dependencies": [
+      "champion",
+      "sculptor",
+      "dragon_swarm"
+    ],
+    "tasks": [
+      {
+        "type": "checkmark"
+      }
+    ]
+  }
+}

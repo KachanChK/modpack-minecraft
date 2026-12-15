@@ -1,0 +1,605 @@
+{
+	id: "46C2BC3FFD5A6F4E"
+	group: "069A96D0362429FB"
+	filename: "09_twilight"
+	title: "Twilight Forest"
+	icon: "twilightforest:naga_trophy"
+	order_index: 8
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5911C653C34DE06E"
+			title: "Portal do crepúsculo"
+			description: [
+				"Faça um quadrado 2×2 de água cercado por vegetação natural e lance um diamante. Entre na Twilight Forest e marque a saída."
+				"O objetivo registra sua chegada à dimensão. Se o grupo entrou cedo, permaneça ou volte ao local com a missão disponível."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:magic_map"
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"1D94C7CF16BEAD50"
+			]
+			tasks: [
+				{
+					id: "099B4BC00B7331B7"
+					type: "dimension"
+					dimension: "twilightforest:twilight_forest"
+				}
+			]
+			rewards: [
+				{
+					id: "675B98BCFDB4361C"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "71CDAEEB520C7C16"
+					type: "item"
+					item: "minecraft:torch"
+					count: 10
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0FC02672A09D0C90"
+			title: "Mapa mágico"
+			description: [
+				"Fabrique o Magic Map para localizar estruturas e biomas. Consulte JEI para seus componentes."
+				"Objetivo de inventário • Mapa Mágico em Branco. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:magic_map"
+			x: 5.40d
+			y: -1.15d
+			optional: true
+			dependencies: [
+				"5911C653C34DE06E"
+			]
+			tasks: [
+				{
+					id: "1FD9F8991AC3F7AC"
+					type: "item"
+					item: "twilightforest:magic_map"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5927748FF4B133BA"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "325CAA101D55E404"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "4CC757A44A11AD61"
+			title: "A serpente da floresta"
+			description: [
+				"Encontre o pátio da Naga e conquiste seu primeiro troféu. Use terreno aberto e mantenha distância ao necessário."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:naga_courtyard_miniature_structure"
+			x: 5.40d
+			y: 1.15d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"5911C653C34DE06E"
+			]
+			tasks: [
+				{
+					id: "65CD3A709B8D6234"
+					type: "advancement"
+					advancement: "twilightforest:progress_naga"
+				}
+			]
+			rewards: [
+				{
+					id: "5D25359B85C675E2"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "7FF16AE3F788FD61"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0D6D92D9BD552FF3"
+			title: "A torre do Lich"
+			description: [
+				"Após a Naga, explore a Lich Tower. Aprenda como destruir suas defesas e conclua o avanço de progressão."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:lich_tower_miniature_structure"
+			x: 10.80d
+			y: 0.00d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"4CC757A44A11AD61"
+			]
+			tasks: [
+				{
+					id: "1A5F2DEF4154BEE5"
+					type: "advancement"
+					advancement: "twilightforest:progress_lich"
+				}
+			]
+			rewards: [
+				{
+					id: "43044ED8E50263CE"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "77A4F163854E918D"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5E089FDF3E5F5FCA"
+			title: "O labirinto do Minoshroom"
+			description: [
+				"Depois do Lich, explore o Labyrinth, derrote o Minoshroom e coma Meef Stroganoff para desbloquear a progressão do pântano."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:meef_stroganoff"
+			x: 16.20d
+			y: -2.30d
+			dependencies: [
+				"0D6D92D9BD552FF3"
+			]
+			tasks: [
+				{
+					id: "19F937543909CDFD"
+					type: "advancement"
+					advancement: "twilightforest:progress_labyrinth"
+				}
+			]
+			rewards: [
+				{
+					id: "3B3E1DC331DEB69B"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "1C31FBC06A221602"
+					type: "item"
+					item: "minecraft:torch"
+					count: 10
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "05FF804636DF69F2"
+			title: "A hidra do pântano"
+			description: [
+				"Após o labirinto, enfrente a Hydra. Evite seus ataques e leve recursos para lidar com fogo."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:hydra_trophy"
+			x: 21.60d
+			y: -2.30d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"5E089FDF3E5F5FCA"
+			]
+			tasks: [
+				{
+					id: "377FBB464269ECFE"
+					type: "advancement"
+					advancement: "twilightforest:progress_hydra"
+				}
+			]
+			rewards: [
+				{
+					id: "24EEAC9E4D702007"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "78B157E1DC1A0D50"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "55AE2E15B59671D3"
+			title: "A floresta escura"
+			description: [
+				"Use um troféu no pedestal da fortaleza da Dark Forest para liberar o caminho aos Knight Phantoms."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:lich_trophy"
+			x: 16.20d
+			y: 0.00d
+			dependencies: [
+				"0D6D92D9BD552FF3"
+			]
+			tasks: [
+				{
+					id: "164A1B48756C0FDD"
+					type: "advancement"
+					advancement: "twilightforest:progress_trophy_pedestal"
+				}
+			]
+			rewards: [
+				{
+					id: "162E3AFBF478B6B2"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5A6565C158D9C894"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5A9364F4C1F2F1C6"
+			title: "Cavaleiros fantasmas"
+			description: [
+				"Conquiste a fortaleza e derrote o grupo de Knight Phantoms. O avanço nativo também registra o troféu."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:knight_phantom_trophy"
+			x: 21.60d
+			y: 0.00d
+			dependencies: [
+				"55AE2E15B59671D3"
+			]
+			tasks: [
+				{
+					id: "707066E8BA190B1C"
+					type: "advancement"
+					advancement: "twilightforest:progress_knights"
+				}
+			]
+			rewards: [
+				{
+					id: "51DF989BB5789C31"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7A17A6D5A2046366"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "4B30ED4E5DA15F96"
+			title: "O terrível Ur-Ghast"
+			description: [
+				"Explore a Dark Tower e derrote o Ur-Ghast. Aprenda a usar as armadilhas da torre contra ele."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:ur_ghast_trophy"
+			x: 27.00d
+			y: 0.00d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"5A9364F4C1F2F1C6"
+			]
+			tasks: [
+				{
+					id: "7B979B3466B55BBA"
+					type: "advancement"
+					advancement: "twilightforest:progress_ur_ghast"
+				}
+			]
+			rewards: [
+				{
+					id: "270F2481AE9778BE"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "74C89B727A386202"
+					type: "item"
+					item: "minecraft:torch"
+					count: 10
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "4E7552CF8733E4AB"
+			title: "O covil do Yeti"
+			description: [
+				"Explore a Snowy Forest e derrote o Alpha Yeti; leve equipamentos apropriados."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:alpha_yeti_fur"
+			x: 16.20d
+			y: 2.30d
+			dependencies: [
+				"0D6D92D9BD552FF3"
+			]
+			tasks: [
+				{
+					id: "7DDFDCA938AE3E5C"
+					type: "advancement"
+					advancement: "twilightforest:progress_yeti"
+				}
+			]
+			rewards: [
+				{
+					id: "484D1FC350FA9DF4"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "0DA8D25644F66757"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "60B6F80AD0B016E5"
+			title: "A rainha da neve"
+			description: [
+				"Após o Alpha Yeti, suba o Aurora Palace e enfrente a Snow Queen."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:snow_queen_trophy"
+			x: 21.60d
+			y: 2.30d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"4E7552CF8733E4AB"
+			]
+			tasks: [
+				{
+					id: "619FDE0273CD3588"
+					type: "advancement"
+					advancement: "twilightforest:progress_glacier"
+				}
+			]
+			rewards: [
+				{
+					id: "0F36401EA3635021"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "7C2043D66F5F7467"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "78D25F94F1E5B435"
+			title: "Os três caminhos reunidos"
+			description: [
+				"Conclua os três ramos: Hydra, Ur-Ghast e Snow Queen. O avanço de junção libera as terras altas."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:hydra_trophy"
+			x: 32.40d
+			y: 0.00d
+			dependencies: [
+				"05FF804636DF69F2"
+				"4B30ED4E5DA15F96"
+				"60B6F80AD0B016E5"
+			]
+			tasks: [
+				{
+					id: "7EF02325CD291712"
+					type: "advancement"
+					advancement: "twilightforest:progress_merge"
+				}
+			]
+			rewards: [
+				{
+					id: "305DA3F2802E0BDF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7B73F7212C0426B1"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "553BA279E2587EC5"
+			title: "A lâmpada das cinzas"
+			description: [
+				"Explore as cavernas dos trolls e os gigantes. Obtenha Lamp of Cinders para atravessar as barreiras de espinhos."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:lamp_of_cinders"
+			x: 37.80d
+			y: 0.00d
+			dependencies: [
+				"78D25F94F1E5B435"
+			]
+			tasks: [
+				{
+					id: "1B4BA15442CD0214"
+					type: "advancement"
+					advancement: "twilightforest:progress_troll"
+				}
+			]
+			rewards: [
+				{
+					id: "22C3FDD346FE3A11"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "56934198F53925B2"
+					type: "item"
+					item: "minecraft:torch"
+					count: 10
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "548B09A0CD28B296"
+			title: "O último planalto"
+			description: [
+				"Chegue ao planalto final usando a progressão nativa. A Twilight Forest nesta versão não possui um boss final completado; este é o marco final da trilha."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"O mapa mágico e os troféus ajudam a planejar a rota. Guarde ao menos um exemplar dos espólios de cada chefe antes de craftar."
+			]
+			icon: "twilightforest:lamp_of_cinders"
+			x: 43.20d
+			y: 0.00d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"553BA279E2587EC5"
+			]
+			tasks: [
+				{
+					id: "5652C1E73EDF54B0"
+					type: "advancement"
+					advancement: "twilightforest:progression_end"
+				}
+			]
+			rewards: [
+				{
+					id: "3B32F182999C7486"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1EF2D7499A96646B"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+			optional: true
+		}
+		{
+			id: "71F4D2AFA1C9B54D"
+			title: "A lã do Questing Ram"
+			icon: "minecraft:white_wool"
+			x: 13d
+			y: 12d
+			description: [
+				"Localize o Questing Ram nas ruínas e leve lã de cores diferentes. Faça as entregas enquanto mantém um registro das cores que ainda faltam."
+			]
+			tasks: [
+				{
+					id: "7519C83EAC8A3820"
+					type: "advancement"
+					advancement: "twilightforest:quest_ram"
+					title: "Complete o desafio do carneiro"
+				}
+			]
+			rewards: [
+				{
+					id: "7D1628F6DFF71BFE"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"5911C653C34DE06E"
+			]
+			optional: true
+		}
+		{
+			id: "752D8318C4E6B1AE"
+			title: "Dos montes menores aos maiores"
+			icon: "minecraft:iron_pickaxe"
+			x: 18d
+			y: 12d
+			description: [
+				"Use o mapa mágico para encontrar montes ocos. Explore um menor e um maior por rotas diferentes, marque seus acessos e volte com os minérios encontrados."
+			]
+			tasks: [
+				{
+					id: "289BF473EB2615F6"
+					type: "advancement"
+					advancement: "twilightforest:hill1"
+					title: "Explore um monte pequeno"
+				}
+				{
+					id: "794E51F125FE70CB"
+					type: "advancement"
+					advancement: "twilightforest:hill3"
+					title: "Explore um monte grande"
+				}
+			]
+			rewards: [
+				{
+					id: "7814A1CD12A8259C"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"0FC02672A09D0C90"
+			]
+			optional: true
+		}
+	]
+	hide_quest_details_until_startable: true
+	progression_mode: "linear"
+}

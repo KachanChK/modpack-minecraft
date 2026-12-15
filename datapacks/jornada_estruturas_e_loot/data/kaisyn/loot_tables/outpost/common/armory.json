@@ -1,0 +1,146 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "min": 1.0,
+        "max": 3.0,
+        "type": "minecraft:uniform"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 7,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 2.0,
+                "max": 7.0,
+                "type": "minecraft:uniform"
+              }
+            }
+          ],
+          "name": "minecraft:raw_iron"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 7,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 2.0,
+                "max": 7.0,
+                "type": "minecraft:uniform"
+              }
+            }
+          ],
+          "name": "minecraft:charcoal"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:arrow",
+          "weight": 7,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 10
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jornada_municao_especial",
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:spectral_arrow",
+          "weight": 15,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 6,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 85
+        }
+      ]
+    },
+    {
+      "name": "jornada_equipamento_da_armaria",
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.7
+        }
+      ],
+      "entries": [
+        {
+          "type": "spell_engine:affiliation_group",
+          "extra_weight": 3.0,
+          "operation": "multiply",
+          "include_team": true,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "archers:composite_longbow",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "bards_rpg:harp_crossbow",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "rogues:iron_sickle",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "paladins:iron_kite_shield",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "witcher_rpg:steel_witcher_sword",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "wizards:staff_wizard",
+              "weight": 1
+            },
+            {
+              "type": "minecraft:item",
+              "name": "paladins:holy_wand",
+              "weight": 1
+            },
+            {
+              "type": "minecraft:item",
+              "name": "forcemaster_rpg:iron_knuckle",
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

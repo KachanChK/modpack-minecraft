@@ -1,0 +1,812 @@
+{
+	id: "354E498EFB86118F"
+	group: "7CF3FC8480127E2A"
+	filename: "classe_pyromancer"
+	title: "Piromante"
+	tags: [
+		"jornada_pyromancer"
+	]
+	icon: {
+		id: "spell_engine:spell_book"
+		tag: "{spell_engine:{item_model:\"wizards:item/spell_book/fire\"}}"
+	}
+	order_index: 6
+	quests: [
+		{
+			id: "7FB0BDD989F94326"
+			title: "Primeiro ponto"
+			description: [
+				"Pressão em área e lutas de curta distância. Tenha um caminho de retirada quando usar magias de chama de perto."
+				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
+				"Rota de armas • Varinha de novato → Varinha de fogo → Cajado de fogo → Cajado de fogo de netherita."
+				"Guarde o livro de Piromante nos Curios. O primeiro feitiço do livro é fire breath."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"wizards:item/spell_book/fire\"}}"
+			}
+			x: 0d
+			y: 0d
+			tasks: [
+				{
+					id: "71DD65E7DCD730AF"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "pyromancer"
+					nodes: 1
+				}
+			]
+			rewards: [
+				{
+					id: "77CC825D2B0DF2F7"
+					type: "item"
+					item: "minecraft:charcoal"
+					count: 8
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "798A0ED3FAECA47C"
+			title: "Arma intermediária · Varinha de fogo"
+			description: [
+				"Na receita, separe Gunpowder, Gold ingot. Veja as quantidades exatas no JEI."
+				"Pressão em área e lutas de curta distância. Tenha um caminho de retirada quando usar magias de chama de perto."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			icon: "wizards:wand_fire"
+			x: 8d
+			y: -4d
+			tasks: [
+				{
+					id: "7F73F157F4D3D67F"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "pyromancer"
+					nodes: 1
+				}
+				{
+					id: "0E22E5A065C6CC08"
+					type: "item"
+					item: "wizards:wand_fire"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5A8BE2207AEE5F27"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "75A23D3E429C0367"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "5D740E96FEBDE06F"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7B0ABACF8AF5FB1E"
+			]
+		}
+		{
+			id: "74E63704D9572BB9"
+			title: "Aplique sua especialização"
+			description: [
+				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
+				"Teste Fire Breath numa posição em que possa se afastar. Veja o quanto o feitiço precisa estar perto para atingir bem."
+				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"wizards:item/spell_book/fire\"}}"
+			}
+			x: 12d
+			y: 4d
+			tasks: [
+				{
+					id: "0851408C0D1CB848"
+					type: "jornada:classe"
+					title: "Invista em 4 nós deste ramo"
+					class_key: "pyromancer"
+					nodes: 4
+				}
+			]
+			rewards: [
+				{
+					id: "3119B203CADE4C64"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "6E66C2A2B4CD8B3A"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"74971CA3005329C1"
+			]
+		}
+		{
+			id: "649076C2A3A0F5D5"
+			title: "Domínio do ramo"
+			description: [
+				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
+				"Pressão em área e lutas de curta distância. Tenha um caminho de retirada quando usar magias de chama de perto."
+				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"wizards:item/spell_book/fire\"}}"
+			}
+			x: 16d
+			y: 4d
+			tasks: [
+				{
+					id: "752F19BEBA64C051"
+					type: "jornada:classe"
+					title: "Invista em 8 nós deste ramo"
+					class_key: "pyromancer"
+					nodes: 8
+				}
+			]
+			rewards: [
+				{
+					id: "4E227D675E1E1C90"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "7B368FC363B1F617"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"74E63704D9572BB9"
+			]
+		}
+		{
+			id: "7B0ABACF8AF5FB1E"
+			title: "Arma inicial · Varinha de novato"
+			icon: "wizards:wand_novice"
+			x: 4d
+			y: -4d
+			description: [
+				"Na receita, separe Coal, Stick. Veja as quantidades exatas no JEI."
+				"Pressão em área e lutas de curta distância. Tenha um caminho de retirada quando usar magias de chama de perto."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "749E714EFE0C09C1"
+					type: "jornada:classe"
+					class_key: "pyromancer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "56FA0B5AF3172B91"
+					type: "item"
+					item: "wizards:wand_novice"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "76F38A928B926D78"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7FB0BDD989F94326"
+			]
+		}
+		{
+			id: "7C74557ECF598248"
+			title: "Arma intermediária · Cajado de fogo"
+			icon: "wizards:staff_fire"
+			x: 12d
+			y: -4d
+			description: [
+				"Na receita, separe Gold ingot, Nether brick, Blaze powder, Stick. Veja as quantidades exatas no JEI."
+				"Pressão em área e lutas de curta distância. Tenha um caminho de retirada quando usar magias de chama de perto."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "7ACF01CCA6281358"
+					type: "jornada:classe"
+					class_key: "pyromancer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "367608EE89CD5CC2"
+					type: "item"
+					item: "wizards:staff_fire"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "44F405A91A66ABFE"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"798A0ED3FAECA47C"
+			]
+		}
+		{
+			id: "6B1C09EA6E4FE7FA"
+			title: "Arma final · Cajado de fogo de netherita"
+			icon: "wizards:staff_netherite_fire"
+			x: 16d
+			y: -4d
+			description: [
+				"Na bancada de ferraria, use Cajado de fogo, Netherite upgrade smithing template, Netherite ingot."
+				"Pressão em área e lutas de curta distância. Tenha um caminho de retirada quando usar magias de chama de perto."
+				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+			]
+			tasks: [
+				{
+					id: "0348304E92F71EDC"
+					type: "jornada:classe"
+					class_key: "pyromancer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "75A01425B1FD6BAC"
+					type: "item"
+					item: "wizards:staff_netherite_fire"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7C0C93115306E867"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7C74557ECF598248"
+			]
+		}
+		{
+			id: "780D224F0BEB9E22"
+			title: "Traje inicial · Túnica de mago"
+			icon: "wizards:wizard_robe_chest"
+			x: 4d
+			y: 0d
+			description: [
+				"Na receita, separe Lapis lazuli. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Chapéu de mago · Túnica de mago · Calças de mago · Botas de mago."
+			]
+			tasks: [
+				{
+					id: "6E9207F0A58C77AC"
+					type: "jornada:classe"
+					class_key: "pyromancer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "3ED604E4BFF43D28"
+					type: "item"
+					item: "wizards:wizard_robe_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7F5553754D9A6AEA"
+					type: "item"
+					item: "wizards:wizard_robe_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "76575D5483039847"
+					type: "item"
+					item: "wizards:wizard_robe_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "74B74971D97E4B4B"
+					type: "item"
+					item: "wizards:wizard_robe_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "741DF109037EF8FB"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7FB0BDD989F94326"
+			]
+		}
+		{
+			id: "7495A4F3B8963D59"
+			title: "Traje de progressão · Túnica de fogo"
+			icon: "wizards:fire_robe_chest"
+			x: 8d
+			y: 0d
+			description: [
+				"Na receita, separe Blaze powder. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Chapéu de fogo · Túnica de fogo · Calças de fogo · Botas de fogo."
+			]
+			tasks: [
+				{
+					id: "71D0FB887D7FA955"
+					type: "jornada:classe"
+					class_key: "pyromancer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "2A48986093D6D565"
+					type: "item"
+					item: "wizards:fire_robe_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "737CA35B915DBFB2"
+					type: "item"
+					item: "wizards:fire_robe_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "61762214A0970BA6"
+					type: "item"
+					item: "wizards:fire_robe_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "70BE5FE8297A5260"
+					type: "item"
+					item: "wizards:fire_robe_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7A1F1789F6B94EF6"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"780D224F0BEB9E22"
+			]
+		}
+		{
+			id: "775D2DE9394CA2F4"
+			title: "Traje de progressão · Túnica de fogo de netherita"
+			icon: "wizards:netherite_fire_robe_chest"
+			x: 12d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Túnica de fogo, Netherite upgrade smithing template, Netherite ingot."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Chapéu de fogo de netherita · Túnica de fogo de netherita · Calças de fogo de netherita · Botas de fogo de netherita."
+			]
+			tasks: [
+				{
+					id: "320DD4418F3695C2"
+					type: "jornada:classe"
+					class_key: "pyromancer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "73B60FE4B7A3C081"
+					type: "item"
+					item: "wizards:netherite_fire_robe_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "6C5B7FD182908369"
+					type: "item"
+					item: "wizards:netherite_fire_robe_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "29CB3ECD2F3336E5"
+					type: "item"
+					item: "wizards:netherite_fire_robe_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "70D9CC3CB3AB9950"
+					type: "item"
+					item: "wizards:netherite_fire_robe_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "74082389C449FE63"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7495A4F3B8963D59"
+			]
+		}
+		{
+			id: "5F296B13AE88F367"
+			title: "Traje final · Túnica Escarlate"
+			icon: "armory_rpgs:scarlet_robe_chest"
+			x: 16d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Túnica de fogo de netherita, Modelo de Ferraria, Cristal Perdido do Conquistador."
+				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
+				"Peças • Chapéu Escarlate · Túnica Escarlate · Calções Escarlates · Botas Escarlates."
+			]
+			tasks: [
+				{
+					id: "7B292B5F09381754"
+					type: "jornada:classe"
+					class_key: "pyromancer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7D91DF8224FAE8C4"
+					type: "item"
+					item: "armory_rpgs:scarlet_robe_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "6DC8EE027AB75314"
+					type: "item"
+					item: "armory_rpgs:scarlet_robe_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "46215A349CB10305"
+					type: "item"
+					item: "armory_rpgs:scarlet_robe_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7BFFA984DBC7C857"
+					type: "item"
+					item: "armory_rpgs:scarlet_robe_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1188FB9BB575043D"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"775D2DE9394CA2F4"
+			]
+		}
+		{
+			id: "0E49D86E9F12EA79"
+			title: "Prepare sua bolsa"
+			icon: "runes:fire_stone"
+			x: 4d
+			y: 4d
+			description: [
+				"Separe os itens para esta especialização • Runa de fogo ×6 · Bolsa de Runas ×1."
+				"Use a bolsa para guardar reagentes. Confira a runa indicada em cada magia no livro."
+				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+			]
+			tasks: [
+				{
+					id: "7EC5E686FB2F34B4"
+					type: "jornada:classe"
+					class_key: "pyromancer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "3D6E058BA4234919"
+					type: "item"
+					item: "runes:fire_stone"
+					count: 6L
+					consume_items: false
+				}
+				{
+					id: "4C97DC14CD7F3918"
+					type: "item"
+					item: "runes:small_rune_pouch"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7EC5CADE4210C341"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7FB0BDD989F94326"
+			]
+		}
+		{
+			id: "74971CA3005329C1"
+			title: "Primeiro feitiço em campo"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"wizards:item/spell_book/fire\"}}"
+			}
+			x: 8d
+			y: 4d
+			description: [
+				"Teste Fire Breath numa posição em que possa se afastar. Veja o quanto o feitiço precisa estar perto para atingir bem."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+			]
+			tasks: [
+				{
+					id: "4FCB82D5363AEC0E"
+					type: "jornada:classe"
+					class_key: "pyromancer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "3AA1BAF3E6E0320D"
+					type: "advancement"
+					advancement: "jornada:treino/pyromancer"
+					title: "Lance o feitiço inicial"
+				}
+			]
+			rewards: [
+				{
+					id: "27E27FED550B9C58"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"0E49D86E9F12EA79"
+				"798A0ED3FAECA47C"
+			]
+		}
+		{
+			id: "7D056B1B9C6D34ED"
+			title: "Arma secundária · Varinha de fogo de netherita"
+			icon: "wizards:wand_netherite_fire"
+			x: 12d
+			y: -8d
+			description: [
+				"Na bancada de ferraria, use Varinha de fogo, Netherite upgrade smithing template, Netherite ingot."
+				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+			]
+			tasks: [
+				{
+					id: "786212257D44237E"
+					type: "jornada:classe"
+					class_key: "pyromancer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "784851BF2C5C43EA"
+					type: "item"
+					item: "wizards:wand_netherite_fire"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7DEB64CC9DA745FB"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"798A0ED3FAECA47C"
+			]
+			optional: true
+		}
+		{
+			id: "4E77889410DB7D01"
+			title: "Joias e acessórios"
+			icon: "jewelry:ruby_ring"
+			x: 8d
+			y: 8d
+			description: [
+				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
+				"Anel de rubi • Na receita, separe Rubi, Gold ingot. Veja as quantidades exatas no JEI."
+				"Pendente do fogo solar • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+			]
+			tasks: [
+				{
+					id: "7C118FB638755E15"
+					type: "jornada:classe"
+					class_key: "pyromancer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7C06034E6DF8D4CC"
+					type: "item"
+					item: "jewelry:ruby_ring"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "25272065F0EAB4BD"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"0E49D86E9F12EA79"
+			]
+			optional: true
+		}
+		{
+			id: "77783C38AB2EA75F"
+			title: "Tesouros e variantes"
+			icon: "minecraft:amethyst_shard"
+			x: 16d
+			y: 8d
+			description: [
+				"Túnica Fumegante • Na bancada de ferraria, use Túnica de fogo de netherita, Modelo de Ferraria, Cristal Esquecido do Conquistador."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+			]
+			tasks: [
+				{
+					id: "70D612BB26FE1BF7"
+					type: "jornada:classe"
+					class_key: "pyromancer"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "67F6AA6893DB0A11"
+					type: "checkmark"
+					title: "Escolha uma alternativa depois de consultar o JEI"
+				}
+			]
+			rewards: [
+				{
+					id: "7AD071B2C6F91511"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"4E77889410DB7D01"
+				"6B1C09EA6E4FE7FA"
+			]
+			optional: true
+		}
+		{
+			id: "71C970693CE1E07F"
+			title: "Pronto para a expedição"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"wizards:item/spell_book/fire\"}}"
+			}
+			x: 20d
+			y: 4d
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+			]
+			tasks: [
+				{
+					id: "7112DBAC4B2AE209"
+					type: "jornada:classe"
+					class_key: "pyromancer"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+				}
+				{
+					id: "1F411DE27F637C39"
+					type: "checkmark"
+					title: "Revise o equipamento e faça um teste de combate"
+				}
+			]
+			rewards: [
+				{
+					id: "0C9C4D65152C0018"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "69BAE194D6C04B1A"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"6B1C09EA6E4FE7FA"
+				"5F296B13AE88F367"
+				"649076C2A3A0F5D5"
+			]
+			optional: true
+		}
+	]
+	default_quest_shape: "square"
+}

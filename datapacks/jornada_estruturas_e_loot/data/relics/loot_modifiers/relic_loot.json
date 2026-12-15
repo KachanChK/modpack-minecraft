@@ -1,0 +1,103 @@
+{
+  "conditions": [
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "minecraft:chests/simple_dungeon"
+      }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "nova_structures:chests/undead_crypts_grave"
+      }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "nova_structures:chests/ruin_loot_master"
+      }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "kaisyn:outpost/common/armory"
+      }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "kaisyn:outpost/common/food"
+      }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "dungeonnowloading:chests/labyrinth/reward"
+      }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "cataclysm:chests/frosted_prison_treasure"
+      }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "nova_structures:chests/dungeon_1"
+      }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "nova_structures:chests/dungeon_2"
+      }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "nova_structures:chests/dungeon_3"
+      }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "nova_structures:chests/dungeon_4"
+      }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "nova_structures:chests/dungeon_5"
+      }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "nova_structures:chests/dungeon_6"
+      }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "forge:loot_table_id",
+        "loot_table_id": "nova_structures:chests/dungeon_7"
+      }
+    }
+  ],
+  "type": "relics:relic_loot"
+}

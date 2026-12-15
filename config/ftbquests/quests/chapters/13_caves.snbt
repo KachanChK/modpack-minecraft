@@ -1,0 +1,865 @@
+{
+	id: "59B97A35F4408A14"
+	group: "34642A07A0346BD1"
+	filename: "13_caves"
+	title: "Alex’s Caves"
+	icon: "alexscaves:cave_codex"
+	order_index: 12
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4046051E8A3BAC67"
+			title: "Compêndio das cavernas"
+			description: [
+				"Obtenha Cave Codex e leia sobre biomas, criaturas e perigos. Procure cabanas subterrâneas com tablets."
+				"Objetivo de inventário • Códice da Caverna. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "alexscaves:cave_codex"
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"1D94C7CF16BEAD50"
+			]
+			tasks: [
+				{
+					id: "3AC90021E65E728F"
+					type: "item"
+					item: "alexscaves:cave_codex"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "66C5D839FE56B0C5"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "7E793DC3B9F6B5CE"
+					type: "item"
+					item: "minecraft:torch"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "33FA101B9BA1482B"
+			title: "Pistas subterrâneas"
+			description: [
+				"Obtenha uma Cave Tablet em exploração. Use-a na Spelunkery Table para revelar um destino."
+				"Objetivo de inventário • Tabuleta da Caverna. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "alexscaves:cave_tablet"
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"4046051E8A3BAC67"
+			]
+			tasks: [
+				{
+					id: "3A8BB1ED0C936690"
+					type: "item"
+					item: "alexscaves:cave_tablet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "75EBF3D8B033B0E2"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "739FBF44D6206C71"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "06BDC845D117D7F6"
+			title: "Mesa de espeleologia"
+			description: [
+				"Fabrique a Spelunkery Table e aprenda a resolver o quebra-cabeça das tablets."
+				"Objetivo de inventário • Spelunkery table. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "alexscaves:spelunkery_table"
+			x: 10.80d
+			y: 0.00d
+			dependencies: [
+				"33FA101B9BA1482B"
+			]
+			tasks: [
+				{
+					id: "78A217C42BF5BBB5"
+					type: "item"
+					item: "alexscaves:spelunkery_table"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7432B0F5CAE3CA18"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "75AC9B24B6B8B4FD"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "01670D3BE66B2070"
+			title: "Mapa das profundezas"
+			description: [
+				"Decifre uma tablet e obtenha um Cave Map. Leve suprimentos e vá até o bioma indicado."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "alexscaves:cave_map"
+			x: 16.20d
+			y: 0.00d
+			dependencies: [
+				"06BDC845D117D7F6"
+			]
+			tasks: [
+				{
+					id: "0BD96C36956046BC"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/cave_map"
+				}
+			]
+			rewards: [
+				{
+					id: "609839725E08B9E1"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "6983CD12B5936513"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "4F28E742CD478D94"
+			title: "Magnetic Caves"
+			description: [
+				"Explore minerais e máquinas magnéticas. Proteja-se das entidades mecânicas e recolha materiais para tecnologia."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "citadel:icon_item"
+			x: 21.60d
+			y: -6.90d
+			dependencies: [
+				"01670D3BE66B2070"
+			]
+			tasks: [
+				{
+					id: "27C6423AF1DFEF44"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/discover_magnetic_caves"
+				}
+			]
+			rewards: [
+				{
+					id: "4F2A3D218461D3BB"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "7AEC4006D3C34269"
+					type: "item"
+					item: "minecraft:torch"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "177B455EDC851EB1"
+			title: "Primordial Caves"
+			description: [
+				"Explore a floresta pré-histórica, criaturas gigantes e os recursos necessários para o confronto com Luxtructosaurus."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "citadel:icon_item"
+			x: 21.60d
+			y: -4.60d
+			dependencies: [
+				"01670D3BE66B2070"
+			]
+			tasks: [
+				{
+					id: "27995676067EF42A"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/discover_primordial_caves"
+				}
+			]
+			rewards: [
+				{
+					id: "78ACA49687E5FE97"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "707E1ED22E3BDC99"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "35F1006DC238E1CA"
+			title: "Toxic Caves"
+			description: [
+				"Prepare proteção contra radiação e evite áreas perigosas. Recolha urânio e materiais com cuidado."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "citadel:icon_item"
+			x: 21.60d
+			y: -2.30d
+			dependencies: [
+				"01670D3BE66B2070"
+			]
+			tasks: [
+				{
+					id: "1EC4818E3DD33BDB"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/discover_toxic_caves"
+				}
+			]
+			rewards: [
+				{
+					id: "74EBE3EDEAE6243C"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "6F0267B1AE482F7A"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0F8DDF3639AC723F"
+			title: "Abyssal Chasm"
+			description: [
+				"Explore a fenda oceânica profunda com proteção e meios de respirar; considere fabricar o submarino."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "citadel:icon_item"
+			x: 21.60d
+			y: 0.00d
+			dependencies: [
+				"01670D3BE66B2070"
+			]
+			tasks: [
+				{
+					id: "54FDD8AE80DD026D"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/discover_abyssal_chasm"
+				}
+			]
+			rewards: [
+				{
+					id: "744CDD595D7B0154"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "759A77CB5C2D4FB0"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "6CBC9E49CCC3E238"
+			title: "Forlorn Hollows"
+			description: [
+				"Explore as trevas e criaturas estranhas. Leve iluminação e evacuação segura."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "citadel:icon_item"
+			x: 21.60d
+			y: 2.30d
+			dependencies: [
+				"01670D3BE66B2070"
+			]
+			tasks: [
+				{
+					id: "669E83F1B7EEBB86"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/discover_forlorn_hollows"
+				}
+			]
+			rewards: [
+				{
+					id: "7B1F4144D98F2822"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "76952D56FEB85341"
+					type: "item"
+					item: "minecraft:torch"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0F9338F8B08CE213"
+			title: "Candy Cavity"
+			description: [
+				"Explore biomas de doces, criaturas e materiais peculiares; mantenha espaço no inventário."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "citadel:icon_item"
+			x: 21.60d
+			y: 4.60d
+			dependencies: [
+				"01670D3BE66B2070"
+			]
+			tasks: [
+				{
+					id: "6469E517ECECB634"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/discover_candy_cavity"
+				}
+			]
+			rewards: [
+				{
+					id: "5BCFE69647B50E55"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "0407AB5E33FFA880"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "2A05644D29360653"
+			title: "Magnetron"
+			description: [
+				"Enfrente Magnetron nas cavernas magnéticas. Mantenha mobilidade diante dos seus ataques."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "alexscaves:heart_of_iron"
+			x: 27.00d
+			y: -4.60d
+			dependencies: [
+				"4F28E742CD478D94"
+			]
+			tasks: [
+				{
+					id: "1AA2AF256E510EA6"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/defeat_magnetron"
+				}
+			]
+			rewards: [
+				{
+					id: "272761A72ED9979C"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "7898D6D08DCDD656"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "04ECB13018E97B69"
+			title: "Luxtructosaurus"
+			description: [
+				"Explore a região primordial, prepare a invocação de Luxtructosaurus usando o Codex e derrote-o."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "alexscaves:tectonic_shard"
+			x: 27.00d
+			y: -2.30d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"177B455EDC851EB1"
+			]
+			tasks: [
+				{
+					id: "1725E6F64CD799A6"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/defeat_luxtructosaurus"
+				}
+			]
+			rewards: [
+				{
+					id: "6F87018703F1709D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "70FB7ECB85DA1697"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "72FAD2F2252A892A"
+			title: "Proteção contra radiação"
+			description: [
+				"Fabrique o conjunto Hazmat antes de longos períodos nas Toxic Caves. JEI informa os ingredientes."
+				"Separe os itens • Máscara de Hazmat · Peitoral de Hazmat · Calças de Hazmat · Botas de Hazmat. Mostre cada um ao livro antes de reutilizar os materiais."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "alexscaves:hazmat_mask"
+			x: 21.60d
+			y: 6.90d
+			optional: true
+			dependencies: [
+				"01670D3BE66B2070"
+			]
+			tasks: [
+				{
+					id: "6A983BD727C13593"
+					type: "item"
+					item: "alexscaves:hazmat_mask"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7DFFB8E8AC166D7A"
+					type: "item"
+					item: "alexscaves:hazmat_chestplate"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "673FEA65F5D71D8C"
+					type: "item"
+					item: "alexscaves:hazmat_leggings"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7B42AE1A921B3794"
+					type: "item"
+					item: "alexscaves:hazmat_boots"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7BE13EC338FBE774"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "729CD5E50842CC05"
+					type: "item"
+					item: "minecraft:torch"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "2D5C2E2702B1D120"
+			title: "Expedição submarina"
+			description: [
+				"Fabrique um submarino para facilitar exploração do Abyssal Chasm. Consulte controles no tooltip."
+				"Objetivo de inventário • Submarino. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "alexscaves:submarine"
+			x: 27.00d
+			y: 0.00d
+			optional: true
+			dependencies: [
+				"0F8DDF3639AC723F"
+			]
+			tasks: [
+				{
+					id: "717626A2798D0F5E"
+					type: "item"
+					item: "alexscaves:submarine"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3193BB491B5612C1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "71D00A27849AADD4"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0F4E1A8DE4C4E24F"
+			title: "O Forsaken"
+			description: [
+				"Explore os Forlorn Hollows, localize o Forsaken e derrote-o. Prepare cura, mobilidade e ataques coordenados."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "citadel:icon_item"
+			x: 27.00d
+			y: 2.30d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"6CBC9E49CCC3E238"
+			]
+			tasks: [
+				{
+					id: "042A2D953AE01D20"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/defeat_forsaken"
+				}
+			]
+			rewards: [
+				{
+					id: "0F7F26E6390F0FA2"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "77F033EACDF67F9F"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "6196898F06433389"
+			title: "Desafio açucarado"
+			description: [
+				"Derrote Gum Worm na Candy Cavity. Explore antes de enfrentar os perigos maiores."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "alexscaves:sweet_tooth"
+			x: 27.00d
+			y: 4.60d
+			optional: true
+			dependencies: [
+				"0F9338F8B08CE213"
+			]
+			tasks: [
+				{
+					id: "5B96AAC2D4CB70BE"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/defeat_gum_worm"
+				}
+			]
+			rewards: [
+				{
+					id: "204D2B7B52E65282"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "7A2C0CD5160DC449"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5024D587AEA1E36D"
+			title: "Cartógrafo subterrâneo"
+			description: [
+				"Descubra os seis biomas e conclua os desafios de Luxtructosaurus e Forsaken. Este é o marco de exploração completa da trilha."
+				"Depois de cumprir a preparação descrita, marque a tarefa no livro e use as dependências para localizar a próxima expedição."
+				"Leve blocos de retorno e marque o acesso. Consulte o compêndio para revisar os riscos específicos antes de descer."
+			]
+			icon: "alexscaves:cave_codex"
+			x: 32.40d
+			y: 0.00d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"4F28E742CD478D94"
+				"177B455EDC851EB1"
+				"35F1006DC238E1CA"
+				"0F8DDF3639AC723F"
+				"6CBC9E49CCC3E238"
+				"0F9338F8B08CE213"
+				"04ECB13018E97B69"
+				"0F4E1A8DE4C4E24F"
+			]
+			tasks: [
+				{
+					id: "2F60CA517DFA254E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "373F78EDF40A8B57"
+					type: "xp"
+					xp: 165
+				}
+				{
+					id: "7BBCAD2B6BC4F901"
+					type: "item"
+					item: "minecraft:torch"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "77E6204115E52EBD"
+			title: "Controle magnético"
+			icon: "alexscaves:galena_gauntlet"
+			x: 30d
+			y: -10d
+			description: [
+				"Experimente a manopla de galena numa plataforma segura e aprenda onde os objetos atraídos caem."
+			]
+			tasks: [
+				{
+					id: "713E541E5F9F4B95"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/galena_gauntlet_challenge"
+				}
+			]
+			rewards: [
+				{
+					id: "2843A7648B02366B"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "239E73EB773FE857"
+					type: "item"
+					item: "minecraft:torch"
+					count: 8
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"4F28E742CD478D94"
+			]
+			optional: true
+		}
+		{
+			id: "2CD2C3846C6AFB54"
+			title: "Aliado do mundo perdido"
+			icon: "alexscaves:dinosaur_nugget"
+			x: 30d
+			y: -6d
+			description: [
+				"Encontre um Subterranodon e consulte o compêndio para domesticar a espécie. Prepare uma área longe dos predadores."
+			]
+			tasks: [
+				{
+					id: "4051434ECD5CABC8"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/tame_subterranodon"
+				}
+			]
+			rewards: [
+				{
+					id: "170769240ED6C519"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "27F377CD25D35AA2"
+					type: "item"
+					item: "minecraft:torch"
+					count: 8
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"177B455EDC851EB1"
+			]
+			optional: true
+		}
+		{
+			id: "7F8CEC3F3F2593F3"
+			title: "Travessia protegida"
+			icon: "alexscaves:hazmat_mask"
+			x: 30d
+			y: -2d
+			description: [
+				"Vista o conjunto Hazmat, encontre uma margem rasa e registre o avanço ao entrar no ácido com a proteção."
+			]
+			tasks: [
+				{
+					id: "7A9F27159F1A56C5"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/enter_acid_with_armor"
+				}
+			]
+			rewards: [
+				{
+					id: "6836CB25AB975FA4"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"72FAD2F2252A892A"
+			]
+			optional: true
+		}
+		{
+			id: "53309E8919D33A25"
+			title: "Negociação abissal"
+			icon: "alexscaves:bioluminescent_torch"
+			x: 30d
+			y: 2d
+			description: [
+				"Aprenda as interações com os Deep Ones pelo compêndio. Use iluminação e garanta ar antes de explorar as ruínas."
+			]
+			tasks: [
+				{
+					id: "423420A010B9CC67"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/deep_one_items"
+				}
+			]
+			rewards: [
+				{
+					id: "79F5E2F92330B737"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"0F8DDF3639AC723F"
+			]
+			optional: true
+		}
+		{
+			id: "7976B286CC56633D"
+			title: "Vigie de longe"
+			icon: "alexscaves:beholder"
+			x: 30d
+			y: 6d
+			description: [
+				"Use o Beholder para observar um ponto afastado. Posicione a vigia num lugar seguro e confirme a distância pelo avanço."
+			]
+			tasks: [
+				{
+					id: "2C5839531A630A1C"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/beholder_far_away"
+				}
+			]
+			rewards: [
+				{
+					id: "4A82A00BA2798527"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"6CBC9E49CCC3E238"
+			]
+			optional: true
+		}
+		{
+			id: "2A03F970ACE68920"
+			title: "Forno e confeitaria"
+			icon: "alexscaves:confection_oven"
+			x: 30d
+			y: 10d
+			description: [
+				"Prepare o forno de confeitaria e teste um ingrediente local. Leve blocos de retorno para atravessar terreno pegajoso e regiões de cobertura baixa."
+			]
+			tasks: [
+				{
+					id: "70DB8D26DBB228EE"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/confection_oven"
+				}
+			]
+			rewards: [
+				{
+					id: "1C48537186E26D85"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"0F9338F8B08CE213"
+			]
+			optional: true
+		}
+	]
+}

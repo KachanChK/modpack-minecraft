@@ -1,0 +1,116 @@
+[
+  {
+    "classe": "Guerreiro",
+    "pool": "rogues:spell_book/warrior",
+    "habilidade_inicial": "rogues:throw",
+    "tier": 2
+  },
+  {
+    "classe": "Assassino",
+    "pool": "rogues:spell_book/rogue",
+    "habilidade_inicial": "rogues:slice_and_dice",
+    "tier": 2
+  },
+  {
+    "classe": "Arqueiro",
+    "pool": "archers:spell_book/archer",
+    "habilidade_inicial": "archers:power_shot",
+    "tier": 2
+  },
+  {
+    "classe": "Paladino",
+    "pool": "paladins:spell_book/paladin",
+    "habilidade_inicial": "paladins:flash_heal",
+    "tier": 2
+  },
+  {
+    "classe": "Sacerdote",
+    "pool": "paladins:spell_book/priest",
+    "habilidade_inicial": "paladins:holy_beam",
+    "tier": 2
+  },
+  {
+    "classe": "Mago Arcano",
+    "pool": "wizards:spell_book/arcane",
+    "habilidade_inicial": "wizards:arcane_missile",
+    "tier": 2
+  },
+  {
+    "classe": "Piromante",
+    "pool": "wizards:spell_book/fire",
+    "habilidade_inicial": "wizards:fire_breath",
+    "tier": 2
+  },
+  {
+    "classe": "Criomante",
+    "pool": "wizards:spell_book/frost",
+    "habilidade_inicial": "wizards:frost_nova",
+    "tier": 2
+  },
+  {
+    "classe": "Berserker",
+    "pool": "berserker_rpg:spell_book/berserker",
+    "habilidade_inicial": "berserker_rpg:wild_rage",
+    "tier": 2
+  },
+  {
+    "classe": "Atirador de Elite",
+    "pool": "archers_expansion:spell_book/deadeye",
+    "habilidade_inicial": "archers_expansion:fast_shot",
+    "tier": 2
+  },
+  {
+    "classe": "Caçador da Tundra",
+    "pool": "archers_expansion:spell_book/tundra_hunter",
+    "habilidade_inicial": "archers_expansion:frozen_shot",
+    "tier": 2
+  },
+  {
+    "classe": "Arqueiro de Guerra",
+    "pool": "archers_expansion:spell_book/war_archer",
+    "habilidade_inicial": "archers_expansion:dual_shot",
+    "tier": 2
+  },
+  {
+    "classe": "Mago da Água",
+    "pool": "elemental_wizards_rpg:spell_book/aqua",
+    "habilidade_inicial": "elemental_wizards_rpg:aqua_bubble_beam",
+    "tier": 2
+  },
+  {
+    "classe": "Mago da Terra",
+    "pool": "elemental_wizards_rpg:spell_book/terra",
+    "habilidade_inicial": "elemental_wizards_rpg:terra_stone_flesh",
+    "tier": 2
+  },
+  {
+    "classe": "Mago do Vento",
+    "pool": "elemental_wizards_rpg:spell_book/wind",
+    "habilidade_inicial": "elemental_wizards_rpg:wind_aeroblast",
+    "tier": 2
+  },
+  {
+    "classe": "Mestre da Força",
+    "pool": "forcemaster_rpg:spell_book/forcemaster",
+    "habilidade_inicial": "forcemaster_rpg:stonehand",
+    "tier": 2
+  },
+  {
+    "classe": "Bardo",
+    "pool": "bards_rpg:spell_book/bard",
+    "habilidade_inicial": "bards_rpg:magical_ballad",
+    "tier": 2
+  },
+  {
+    "classe": "Witcher - Espadachim",
+    "pool": "witcher_rpg:spell_book/fencing",
+    "habilidade_inicial": "witcher_rpg:fast_attack",
+    "tier": 2
+  },
+  {
+    "classe": "Witcher - Sinais",
+    "pool": "witcher_rpg:spell_book/signs",
+    "habilidade_inicial": "witcher_rpg:aard",
+    "tier": 1
+  }
+]

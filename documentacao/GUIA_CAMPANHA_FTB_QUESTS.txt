@@ -1,0 +1,59 @@
+CAMPANHA RPG — FTB QUESTS 1.20.1 / FORGE
+216 quests em 16 capítulos e 4 grupos, em português.
+Feito para os 75 JARs dos três ZIPs entregues. Requer o FTB Quests 2001.4.21.
+Não requer novos mods. Não inclui Armory, Arsenal, Loot & Explore ou outros
+mods ainda não presentes nos ZIPs.
+Esta campanha é uma nova árvore autoral, substitui a geração automática
+anterior; os IDs são novos. O progresso da campanha anterior não é migrado.
+Em mundos existentes, faça backup e teste em uma cópia antes de substituir.
+
+INSTALAÇÃO (cliente para singleplayer ou servidor dedicado)
+1. Feche o jogo/servidor.
+2. Vá à pasta config/ftbquests do perfil (ou do servidor).
+3. Renomeie a pasta quests existente para quests_backup (use nome diferente
+   se já existir backup). Não mescle os capítulos auto_* com a nova campanha.
+4. Extraia a pasta quests deste ZIP dentro de config/ftbquests. Deve ficar
+   config/ftbquests/quests/data.snbt e config/ftbquests/quests/chapters/*.snbt.
+5. Abra um mundo novo de teste. A missão Bem-vindo, aventureiro deve aparecer
+   desbloqueada e ter uma tarefa de confirmação. As demais abrem conforme
+   suas dependências. Não execute /autoquest, para não duplicar capítulos.
+6. Em servidor, todos os jogadores devem usar a mesma lista de mods.
+   Usando FTB Teams, combine se desejam progresso compartilhado.
+   Não substitua world/serverconfig ou arquivos de dados de progresso.
+
+ESTRUTURA
+01 · O despertar — 9 quests
+02 · Escolas de combate — 25 quests
+03 · A guilda e sua base — 13 quests
+04 · O mestre ferreiro — 12 quests
+05 · Artes da essência — 13 quests
+06 · Engenharia arcana — 14 quests
+07 · Contratos de aventureiro — 14 quests
+08 · As masmorras perdidas — 9 quests
+09 · O reino do crepúsculo — 14 quests
+10 · As chamas do Nether — 7 quests
+11 · Titãs da destruição — 8 quests
+12 · Os olhos do destino — 20 quests
+13 · Os seis mundos subterrâneos — 17 quests
+14 · Os cavaleiros de dragão — 8 quests
+15 · O despertar do Cataclysm — 30 quests
+16 · A lenda da guilda — 3 quests
+
+TIPOS DE TAREFAS
+{'checkmark': 17, 'item': 119, 'kill': 5, 'advancement': 85, 'dimension': 3}
+Itens não são consumidos, recompensas majoritariamente em XP.
+Confirmação manual é usada quando não há detecção nativa confiável (classe,
+primeiro ponto da Skill Tree, uso de relíquia, domesticação livre).
+A rota principal usa avanços nativos para registrar bosses, evitando exigir
+a coleta simultânea de troféus. End Remastered registra olhos individualmente
+como opcionais, permitindo escolher quaisquer 12 diferentes.
+As trilhas de ofícios e especialização não são exigidas para a vitória final.
+
+VALIDAÇÃO
+Referências de IDs modificados confrontadas com os recursos e avanços dos JARs
+instalados (nomes, dados e recipes); tarefas de entidade usam IDs das entidades.
+Verificação dos IDs únicos de todos os objetos, dependências válidas, grafo sem
+ciclos, alcance das 216 missões a partir da raiz e posições sem sobreposição.
+A validação é estática: não foi iniciado o Minecraft com essa campanha.
+Se uma missão de avanço não reconhecer progresso prévio, reabra o livro e teste
+com seu time. Não recomendamos deletar dados do mundo.

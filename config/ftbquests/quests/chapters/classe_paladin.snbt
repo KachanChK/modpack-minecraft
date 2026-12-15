@@ -1,0 +1,813 @@
+{
+	id: "138FB343B297D74D"
+	group: "7CF3FC8480127E2A"
+	filename: "classe_paladin"
+	title: "Paladino"
+	tags: [
+		"jornada_paladin"
+	]
+	icon: {
+		id: "spell_engine:spell_book"
+		tag: "{spell_engine:{item_model:\"paladins:item/spell_book/paladin\"}}"
+	}
+	order_index: 3
+	quests: [
+		{
+			id: "3FF3AD4BF0FD5882"
+			title: "Primeiro ponto"
+			description: [
+				"Proteja os aliados próximos. Teste armamento de uma mão com escudo e use a claymore quando puder atacar com espaço."
+				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
+				"Rota de armas • Claymore de pedra → Claymore de ferro → Claymore de diamante → Claymore de netherite."
+				"Guarde o livro de Paladino nos Curios. O primeiro feitiço do livro é flash heal."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"paladins:item/spell_book/paladin\"}}"
+			}
+			x: 0d
+			y: 0d
+			tasks: [
+				{
+					id: "204B6C2A0F2E65D1"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "paladin"
+					nodes: 1
+				}
+			]
+			rewards: [
+				{
+					id: "7B4A99742356B195"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "14DDA25656C165A3"
+			title: "Arma intermediária · Claymore de ferro"
+			description: [
+				"Na receita, separe Iron ingot, Stick. Veja as quantidades exatas no JEI."
+				"Proteja os aliados próximos. Teste armamento de uma mão com escudo e use a claymore quando puder atacar com espaço."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			icon: "paladins:iron_claymore"
+			x: 8d
+			y: -4d
+			tasks: [
+				{
+					id: "77BA06BB569E1A84"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "paladin"
+					nodes: 1
+				}
+				{
+					id: "3B4E3746F46EE5DC"
+					type: "item"
+					item: "paladins:iron_claymore"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "725868B931478D59"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7D6E349F815828DB"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "77E17967384109CB"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"762F0D19ABC5B514"
+			]
+		}
+		{
+			id: "27E749FA169AB98C"
+			title: "Aplique sua especialização"
+			description: [
+				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
+				"Teste Flash Heal quando você ou um aliado ferido estiver ao alcance. Observe o custo da cura e guarde runas para emergências."
+				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"paladins:item/spell_book/paladin\"}}"
+			}
+			x: 12d
+			y: 4d
+			tasks: [
+				{
+					id: "753967BA06110C55"
+					type: "jornada:classe"
+					title: "Invista em 4 nós deste ramo"
+					class_key: "paladin"
+					nodes: 4
+				}
+			]
+			rewards: [
+				{
+					id: "262FB98A6B8D6A2E"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "5607947149053145"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7F4E55CAA5B138ED"
+			]
+		}
+		{
+			id: "52D1A3EF764FB5BE"
+			title: "Domínio do ramo"
+			description: [
+				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
+				"Proteja os aliados próximos. Teste armamento de uma mão com escudo e use a claymore quando puder atacar com espaço."
+				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"paladins:item/spell_book/paladin\"}}"
+			}
+			x: 16d
+			y: 4d
+			tasks: [
+				{
+					id: "7B8AD204820664C9"
+					type: "jornada:classe"
+					title: "Invista em 8 nós deste ramo"
+					class_key: "paladin"
+					nodes: 8
+				}
+			]
+			rewards: [
+				{
+					id: "01184468A35CFA2B"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "1FA55071A5B168A6"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"27E749FA169AB98C"
+			]
+		}
+		{
+			id: "762F0D19ABC5B514"
+			title: "Arma inicial · Claymore de pedra"
+			icon: "paladins:stone_claymore"
+			x: 4d
+			y: -4d
+			description: [
+				"Na receita, separe Stick. Veja as quantidades exatas no JEI."
+				"Proteja os aliados próximos. Teste armamento de uma mão com escudo e use a claymore quando puder atacar com espaço."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "77FE9FCFAA37AE21"
+					type: "jornada:classe"
+					class_key: "paladin"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7EE01592E15953D1"
+					type: "item"
+					item: "paladins:stone_claymore"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7142C46010A36236"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"3FF3AD4BF0FD5882"
+			]
+		}
+		{
+			id: "05EB23DD512157CD"
+			title: "Arma intermediária · Claymore de diamante"
+			icon: "paladins:diamond_claymore"
+			x: 12d
+			y: -4d
+			description: [
+				"Na receita, separe Diamond, Stick. Veja as quantidades exatas no JEI."
+				"Proteja os aliados próximos. Teste armamento de uma mão com escudo e use a claymore quando puder atacar com espaço."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "7FBA575079E6026F"
+					type: "jornada:classe"
+					class_key: "paladin"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "753EA3B6BE46A4CF"
+					type: "item"
+					item: "paladins:diamond_claymore"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "74E440B3EAEF499E"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"14DDA25656C165A3"
+			]
+		}
+		{
+			id: "77E0995578D4B4FC"
+			title: "Arma final · Claymore de netherite"
+			icon: "paladins:netherite_claymore"
+			x: 16d
+			y: -4d
+			description: [
+				"Na bancada de ferraria, use Claymore de diamante, Netherite upgrade smithing template, Netherite ingot."
+				"Proteja os aliados próximos. Teste armamento de uma mão com escudo e use a claymore quando puder atacar com espaço."
+				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+			]
+			tasks: [
+				{
+					id: "78F7164DE8EC92A4"
+					type: "jornada:classe"
+					class_key: "paladin"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "690E50AD574B6F63"
+					type: "item"
+					item: "paladins:netherite_claymore"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7035AB6A961CC592"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"05EB23DD512157CD"
+			]
+		}
+		{
+			id: "75B29785534AFEF8"
+			title: "Traje inicial · Peitoral de paladino"
+			icon: "paladins:paladin_armor_chest"
+			x: 4d
+			y: 0d
+			description: [
+				"Na receita, separe Copper ingot, Iron ingot. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Capacete de paladino · Peitoral de paladino · Calças de paladino · Botas de paladino."
+			]
+			tasks: [
+				{
+					id: "32D4240A428AD265"
+					type: "jornada:classe"
+					class_key: "paladin"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "18837DFE1684D3EC"
+					type: "item"
+					item: "paladins:paladin_armor_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "69967E08A2DBA809"
+					type: "item"
+					item: "paladins:paladin_armor_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "78BDCDBA6C3C199C"
+					type: "item"
+					item: "paladins:paladin_armor_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7BDAE0CCDC129F95"
+					type: "item"
+					item: "paladins:paladin_armor_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "485E922A54235591"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"3FF3AD4BF0FD5882"
+			]
+		}
+		{
+			id: "7440F29EC8A26F70"
+			title: "Traje de progressão · Peitoral de cruzado"
+			icon: "paladins:crusader_armor_chest"
+			x: 8d
+			y: 0d
+			description: [
+				"Na receita, separe Gold ingot, Iron ingot, Ghast tear. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Capacete de cruzado · Peitoral de cruzado · Calças de cruzado · Botas de cruzado."
+			]
+			tasks: [
+				{
+					id: "73A08FC8329E21B4"
+					type: "jornada:classe"
+					class_key: "paladin"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "6DDFEFCC8FE1A9AE"
+					type: "item"
+					item: "paladins:crusader_armor_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "563DBA18000739B6"
+					type: "item"
+					item: "paladins:crusader_armor_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "722D4E0598A1108A"
+					type: "item"
+					item: "paladins:crusader_armor_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7A8621CAAD07B7FC"
+					type: "item"
+					item: "paladins:crusader_armor_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "71FE72A8947F4871"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"75B29785534AFEF8"
+			]
+		}
+		{
+			id: "74CAFEC554EC39DE"
+			title: "Traje de progressão · Peitoral de cruzado de netherite"
+			icon: "paladins:netherite_crusader_armor_chest"
+			x: 12d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Peitoral de cruzado, Netherite upgrade smithing template, Netherite ingot."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Capacete de cruzado de netherite · Peitoral de cruzado de netherite · Calças de cruzado de netherite · Botas de cruzado de netherite."
+			]
+			tasks: [
+				{
+					id: "7949E17DFDEDE46C"
+					type: "jornada:classe"
+					class_key: "paladin"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "787BD5D62F9BB1EB"
+					type: "item"
+					item: "paladins:netherite_crusader_armor_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "4AB991FE8976B1B1"
+					type: "item"
+					item: "paladins:netherite_crusader_armor_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "1B5C33BB897E8DA8"
+					type: "item"
+					item: "paladins:netherite_crusader_armor_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "76CA85C0F3959149"
+					type: "item"
+					item: "paladins:netherite_crusader_armor_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0F0EE086FE8FCBAC"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7440F29EC8A26F70"
+			]
+		}
+		{
+			id: "683BA90FCF3E1C4D"
+			title: "Traje final · Peitoral do Justiceiro"
+			icon: "armory_rpgs:justicar_armor_chest"
+			x: 16d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Peitoral de cruzado, Modelo de Ferraria, Cristal Perdido do Redentor."
+				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
+				"Peças • Máscara do Justiceiro · Peitoral do Justiceiro · Caneleiras do Justiceiro · Botas do Justiceiro."
+			]
+			tasks: [
+				{
+					id: "7B5F840F915C87C3"
+					type: "jornada:classe"
+					class_key: "paladin"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "793BFB72E68C76B8"
+					type: "item"
+					item: "armory_rpgs:justicar_armor_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "21AD0063C19EAE7C"
+					type: "item"
+					item: "armory_rpgs:justicar_armor_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "750D49EE01DA2244"
+					type: "item"
+					item: "armory_rpgs:justicar_armor_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "25EEE17FCF49929F"
+					type: "item"
+					item: "armory_rpgs:justicar_armor_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "771723ACF29DF557"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"74CAFEC554EC39DE"
+			]
+		}
+		{
+			id: "78C546098AFAFE47"
+			title: "Prepare sua bolsa"
+			icon: "paladins:iron_kite_shield"
+			x: 4d
+			y: 4d
+			description: [
+				"Separe os itens para esta especialização • Escudo de pipa de ferro ×1 · Runa de cura ×4."
+				"Leve o consumível ou equipamento indicado e organize um espaço livre para trocar de arma durante a luta."
+				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+			]
+			tasks: [
+				{
+					id: "733B75A2A75960C7"
+					type: "jornada:classe"
+					class_key: "paladin"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "731F38D9C230345D"
+					type: "item"
+					item: "paladins:iron_kite_shield"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7B4EC5B6E1F4E694"
+					type: "item"
+					item: "runes:healing_stone"
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7E0FC1AE45445D1B"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"3FF3AD4BF0FD5882"
+			]
+		}
+		{
+			id: "7F4E55CAA5B138ED"
+			title: "Primeiro feitiço em campo"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"paladins:item/spell_book/paladin\"}}"
+			}
+			x: 8d
+			y: 4d
+			description: [
+				"Teste Flash Heal quando você ou um aliado ferido estiver ao alcance. Observe o custo da cura e guarde runas para emergências."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+			]
+			tasks: [
+				{
+					id: "72F9D4C07097A350"
+					type: "jornada:classe"
+					class_key: "paladin"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "2B79C3A47E732CB7"
+					type: "advancement"
+					advancement: "jornada:treino/paladin"
+					title: "Lance o feitiço inicial"
+				}
+			]
+			rewards: [
+				{
+					id: "4279ECA26018ED1F"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"78C546098AFAFE47"
+				"14DDA25656C165A3"
+			]
+		}
+		{
+			id: "220039440C2E5348"
+			title: "Arma secundária · Clava de ferro"
+			icon: "paladins:iron_mace"
+			x: 12d
+			y: -8d
+			description: [
+				"Na receita, separe Iron ingot, Stick. Veja as quantidades exatas no JEI."
+				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+			]
+			tasks: [
+				{
+					id: "7EF4C3849D8CA9BC"
+					type: "jornada:classe"
+					class_key: "paladin"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7ABD9B92E7972A91"
+					type: "item"
+					item: "paladins:iron_mace"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3B3C90DADFAAF345"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"14DDA25656C165A3"
+			]
+			optional: true
+		}
+		{
+			id: "7039C9D28628DE57"
+			title: "Joias e acessórios"
+			icon: "jewelry:citrine_ring"
+			x: 8d
+			y: 8d
+			description: [
+				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
+				"Anel de citrino • Na receita, separe Citrino, Gold ingot. Veja as quantidades exatas no JEI."
+				"Colar de citrino • Na receita, separe Citrino, Gold ingot, String. Veja as quantidades exatas no JEI."
+			]
+			tasks: [
+				{
+					id: "539AD407C4B07732"
+					type: "jornada:classe"
+					class_key: "paladin"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "4BF5814D6824CA2D"
+					type: "item"
+					item: "jewelry:citrine_ring"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "739FEA0994BABFCF"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"78C546098AFAFE47"
+			]
+			optional: true
+		}
+		{
+			id: "0FF349DC66E33ACB"
+			title: "Tesouros e variantes"
+			icon: "minecraft:amethyst_shard"
+			x: 16d
+			y: 8d
+			description: [
+				"Lâmina do Cataclismo • Procure este equipamento nas recompensas RPG de exploração e chefes. A obtenção depende dos baús e das tabelas do pack."
+				"Peitoral do Portador da Luz • Na bancada de ferraria, use Peitoral de cruzado, Modelo de Ferraria, Cristal Esquecido do Redentor."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+			]
+			tasks: [
+				{
+					id: "7872797B5F62EDBF"
+					type: "jornada:classe"
+					class_key: "paladin"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7A0C109E119C60E2"
+					type: "checkmark"
+					title: "Escolha uma alternativa depois de consultar o JEI"
+				}
+			]
+			rewards: [
+				{
+					id: "7A8661E22B3B7CFF"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7039C9D28628DE57"
+				"77E0995578D4B4FC"
+			]
+			optional: true
+		}
+		{
+			id: "347E4D1A0DA78A45"
+			title: "Pronto para a expedição"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"paladins:item/spell_book/paladin\"}}"
+			}
+			x: 20d
+			y: 4d
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+			]
+			tasks: [
+				{
+					id: "78BB2582735A7E93"
+					type: "jornada:classe"
+					class_key: "paladin"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+				}
+				{
+					id: "76BB57949AA89405"
+					type: "checkmark"
+					title: "Revise o equipamento e faça um teste de combate"
+				}
+			]
+			rewards: [
+				{
+					id: "0FBB6F579D507ED5"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "7D580CADF565EAD9"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"77E0995578D4B4FC"
+				"683BA90FCF3E1C4D"
+				"52D1A3EF764FB5BE"
+			]
+			optional: true
+		}
+	]
+	default_quest_shape: "square"
+}

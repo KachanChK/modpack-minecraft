@@ -1,0 +1,674 @@
+{
+	id: "2D65EA19C15EF46C"
+	group: "34642A07A0346BD1"
+	filename: "04_forja"
+	title: "Forja e armas"
+	icon: "tconstruct:tinker_station"
+	order_index: 3
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2BFF7249FADFFD2C"
+			title: "Estação do ferreiro"
+			description: [
+				"Fabrique uma Tinker Station. Consulte o livro do Tinkers e o JEI para combinar materiais e modificadores."
+				"Na receita, separe Padrão. Veja as quantidades exatas no JEI."
+				"Leia Materiais e Você e consulte as peças no JEI. Compare os atributos das partes montadas na estação."
+			]
+			icon: "tconstruct:tinker_station"
+			x: 0.00d
+			y: -1.15d
+			dependencies: [
+				"0B9CA3A1F5179C69"
+			]
+			tasks: [
+				{
+					id: "584A4767D61496B5"
+					type: "item"
+					item: "tconstruct:tinker_station"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "375ED915329ADC2A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13644B08671373A6"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5F2E7B9B4FF19F94"
+			title: "Peças personalizadas"
+			description: [
+				"Construa o Part Builder. Faça componentes e experimente uma ferramenta, usando as propriedades de cada material."
+				"Na receita, separe Padrão. Veja as quantidades exatas no JEI."
+				"Leia Materiais e Você e consulte as peças no JEI. Compare os atributos das partes montadas na estação."
+			]
+			icon: "tconstruct:part_builder"
+			x: 5.40d
+			y: -1.15d
+			dependencies: [
+				"2BFF7249FADFFD2C"
+			]
+			tasks: [
+				{
+					id: "6458491A6C64F967"
+					type: "item"
+					item: "tconstruct:part_builder"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5D014DB10CEBEE1E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "480349286CAECBB3"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "268CCAAD33BCB6E6"
+			title: "Ferramenta sob medida"
+			description: [
+				"Monte uma picareta no Tinker Station a partir das peças adequadas."
+				"Objetivo de inventário • Picareta. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Leia Materiais e Você e consulte as peças no JEI. Compare os atributos das partes montadas na estação."
+			]
+			icon: "tconstruct:pickaxe"
+			x: 10.80d
+			y: -2.30d
+			dependencies: [
+				"5F2E7B9B4FF19F94"
+			]
+			tasks: [
+				{
+					id: "3B02304FF756D9F7"
+					type: "item"
+					item: "tconstruct:pickaxe"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "74713C43B24736A4"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "6BB2913F382FE34B"
+					type: "item"
+					item: "minecraft:coal"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "73A73F88690F7F6C"
+			title: "Materiais refratários"
+			description: [
+				"Produza grout com areia, cascalho e argila. Funda-o para obter tijolos seared."
+				"Na receita, separe Clay, Gravel. Veja as quantidades exatas no JEI."
+				"Leia Materiais e Você e consulte as peças no JEI. Compare os atributos das partes montadas na estação."
+			]
+			icon: "tconstruct:grout"
+			x: 10.80d
+			y: 0.00d
+			dependencies: [
+				"5F2E7B9B4FF19F94"
+			]
+			tasks: [
+				{
+					id: "38910C79E83F5FD9"
+					type: "item"
+					item: "tconstruct:grout"
+					count: 16L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4A44C5CDAA217ED0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "77BB566A1F538E02"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "0E3276AC181BA54B"
+			title: "Primeira fundição"
+			description: [
+				"Fabrique o Seared Melter e construa um sistema funcional de fundição usando combustível e saída de metal. Consulte o livro do mod."
+				"Na receita, separe Tijolo Carbonizado. Veja as quantidades exatas no JEI."
+				"Leia Materiais e Você e consulte as peças no JEI. Compare os atributos das partes montadas na estação."
+			]
+			icon: "tconstruct:seared_melter"
+			x: 16.20d
+			y: 0.00d
+			dependencies: [
+				"73A73F88690F7F6C"
+			]
+			tasks: [
+				{
+					id: "789B12D98B8A468B"
+					type: "item"
+					item: "tconstruct:seared_melter"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1E2E20C1634974CB"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "64045B75FB3A7FAE"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 12
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "39BEA6FB69E21DDC"
+			title: "Fundição avançada"
+			description: [
+				"Fabrique o Smeltery Controller e monte a estrutura multibloco. Adicione tanque, dreno e torneira para processar metais."
+				"Objetivo de inventário • Smeltery controller. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Leia Materiais e Você e consulte as peças no JEI. Compare os atributos das partes montadas na estação."
+			]
+			icon: "tconstruct:smeltery_controller"
+			x: 21.60d
+			y: 0.00d
+			dependencies: [
+				"0E3276AC181BA54B"
+			]
+			tasks: [
+				{
+					id: "43DA6A5F6B2E1CD8"
+					type: "item"
+					item: "tconstruct:smeltery_controller"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "06F64ADEC8CFB271"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "76F160F6A48C5EA5"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "3F44B534C367A4C7"
+			title: "Bigorna do mestre"
+			description: [
+				"Fabrique a Tinkers’ Anvil e experimente ferramentas avançadas. Verifique a receita e os metais necessários no JEI."
+				"Objetivo de inventário • Tinkers anvil. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Leia Materiais e Você e consulte as peças no JEI. Compare os atributos das partes montadas na estação."
+			]
+			icon: "tconstruct:tinkers_anvil"
+			x: 27.00d
+			y: -1.15d
+			dependencies: [
+				"39BEA6FB69E21DDC"
+			]
+			tasks: [
+				{
+					id: "0255CB2F190712AC"
+					type: "item"
+					item: "tconstruct:tinkers_anvil"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4942F257DC496E74"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "719CDE40F4FF97EF"
+					type: "item"
+					item: "minecraft:coal"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "77650D78F80A36D1"
+			title: "A liga do Nether"
+			description: [
+				"Minere ou processe cobalto no Nether. Use a fundição para produzir lingotes e consultar ligas avançadas."
+				"Na receita, separe Cobalt essence. Veja as quantidades exatas no JEI."
+				"Leia Materiais e Você e consulte as peças no JEI. Compare os atributos das partes montadas na estação."
+			]
+			icon: "tconstruct:cobalt_ingot"
+			x: 27.00d
+			y: 1.15d
+			dependencies: [
+				"39BEA6FB69E21DDC"
+				"0E8C0A176D9F5D72"
+			]
+			tasks: [
+				{
+					id: "480C13B356C32771"
+					type: "item"
+					item: "tconstruct:cobalt_ingot"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "19829BDB5474EBEB"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "2CBE9A612BDE12FB"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "4A80B3C6C38DAD87"
+			title: "O mestre das ligas"
+			description: [
+				"Produza um lingote Manyullyn com a liga indicada no JEI; experimente ferramentas com propriedades avançadas."
+				"Na receita, separe Manyullyn essence. Veja as quantidades exatas no JEI."
+				"Leia Materiais e Você e consulte as peças no JEI. Compare os atributos das partes montadas na estação."
+			]
+			icon: "tconstruct:manyullyn_ingot"
+			x: 32.40d
+			y: 0.00d
+			dependencies: [
+				"77650D78F80A36D1"
+			]
+			tasks: [
+				{
+					id: "358ACBE0B4C051F5"
+					type: "item"
+					item: "tconstruct:manyullyn_ingot"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "20877D0797E76028"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "32145263D547A600"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "7998FA4D64A20F29"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "4872DB5FD5286C55"
+			title: "Armas de estilos diferentes"
+			description: [
+				"Fabrique uma Claymore de ferro do Simply Swords. Teste sua animação e alcance com Better Combat. Escolha a arma que favoreça a sua build."
+				"Objetivo de inventário • Iron Claymore. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Leia Materiais e Você e consulte as peças no JEI. Compare os atributos das partes montadas na estação."
+			]
+			icon: "simplyswords:iron_claymore"
+			x: 0.00d
+			y: 1.15d
+			optional: true
+			dependencies: [
+				"0B9CA3A1F5179C69"
+			]
+			tasks: [
+				{
+					id: "029A4FBFDD4635FD"
+					type: "item"
+					item: "simplyswords:iron_claymore"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "105C1CD6D7D627BB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "149DE93681149B3F"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "3DCC2D9EE88F1CAB"
+			title: "Arma de elite"
+			description: [
+				"Obtenha uma arma de diamante do Simply Swords. Compare atributos com sua arma de classe antes de substituir."
+				"Objetivo de inventário • Diamond Longsword. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Leia Materiais e Você e consulte as peças no JEI. Compare os atributos das partes montadas na estação."
+			]
+			icon: "simplyswords:diamond_longsword"
+			x: 5.40d
+			y: 1.15d
+			optional: true
+			dependencies: [
+				"4872DB5FD5286C55"
+				"0EBAEE14DCFFF42E"
+			]
+			tasks: [
+				{
+					id: "260F990EB669D594"
+					type: "item"
+					item: "simplyswords:diamond_longsword"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "33A658335A6A19DE"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "7F4908747B406ECF"
+					type: "item"
+					item: "minecraft:coal"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "5157E411C80A81D7"
+			title: "Forja lendária"
+			description: [
+				"Melhore uma arma para netherita. Confirme as receitas no JEI; coleção de armas é opcional e não concede nova classe."
+				"Objetivo de inventário • Netherite Longsword. Deixe o livro registrar o item antes de usar ou guardar o material."
+				"Leia Materiais e Você e consulte as peças no JEI. Compare os atributos das partes montadas na estação."
+			]
+			icon: "simplyswords:netherite_longsword"
+			x: 10.80d
+			y: 2.30d
+			optional: true
+			dependencies: [
+				"3DCC2D9EE88F1CAB"
+				"0E8C0A176D9F5D72"
+			]
+			tasks: [
+				{
+					id: "0404FC241433B704"
+					type: "item"
+					item: "simplyswords:netherite_longsword"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "36C44BCE37E17033"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "7EB0190F68B1F67D"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "53AA15D42B6CB18E"
+			title: "Combustível e metal líquido"
+			icon: "tconstruct:seared_fuel_tank"
+			x: 12d
+			y: 9d
+			description: [
+				"Ao lado do melter, prepare o abastecimento e uma superfície de fundição. O melter trabalha com uma quantidade pequena de metal."
+				"Separe combustível antes de instrumentar a fundição grande."
+			]
+			tasks: [
+				{
+					id: "780FA41B4CA4748A"
+					type: "item"
+					item: "tconstruct:seared_fuel_tank"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "5935FD2569B39576"
+					type: "item"
+					item: "tconstruct:seared_table"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "3A32E1BBF9724DFD"
+					type: "item"
+					item: "tconstruct:seared_faucet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7AE7D75CAD42668A"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 8
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"0E3276AC181BA54B"
+			]
+			optional: true
+		}
+		{
+			id: "71DA39212BE070DE"
+			title: "Moldes de verdade"
+			icon: "tconstruct:ingot_cast"
+			x: 18d
+			y: 9d
+			description: [
+				"Comece com um molde de areia e experimente o ouro para um molde reutilizável. Derrame o metal na mesa e espere a peça esfriar."
+			]
+			tasks: [
+				{
+					id: "742948A973EA9A5D"
+					type: "advancement"
+					advancement: "tconstruct:smeltery/sand_casting"
+					title: "Faça uma fundição com areia"
+				}
+				{
+					id: "76A06F2263F2EBE9"
+					type: "advancement"
+					advancement: "tconstruct:smeltery/gold_casting"
+					title: "Faça um molde com ouro"
+				}
+			]
+			rewards: [
+				{
+					id: "59893149743FFA6B"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"53AA15D42B6CB18E"
+			]
+			optional: true
+		}
+		{
+			id: "75334E6FCB996FF4"
+			title: "Manutenção e modificação"
+			icon: "tconstruct:repair_kit"
+			x: 22d
+			y: 9d
+			description: [
+				"Monte um kit com material adequado à ferramenta. Use a estação para aplicar um modificador que combine com seu estilo."
+			]
+			tasks: [
+				{
+					id: "61B669EC9C8608E7"
+					type: "item"
+					item: "tconstruct:repair_kit"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "789A1D8D94A55F3D"
+					type: "advancement"
+					advancement: "tconstruct:tools/modified"
+					title: "Aplique um modificador"
+				}
+			]
+			rewards: [
+				{
+					id: "75BCDC17963C05B3"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"71DA39212BE070DE"
+				"268CCAAD33BCB6E6"
+			]
+			optional: true
+		}
+		{
+			id: "1CD84D8DA853D2F0"
+			title: "Ferramenta de área"
+			icon: "tconstruct:hammer_head_cast"
+			x: 26d
+			y: 9d
+			description: [
+				"Use a bigorna para uma ferramenta maior. Projete a cabeça e teste o alcance em pedra, conferindo a área antes de minerar perto da base."
+			]
+			tasks: [
+				{
+					id: "385C3643F97D28F4"
+					type: "item"
+					item: "tconstruct:hammer_head_cast"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "4A46E0AA9E6F2B62"
+					type: "advancement"
+					advancement: "tconstruct:smeltery/tool_forge"
+					title: "Monte uma ferramenta na forja"
+				}
+			]
+			rewards: [
+				{
+					id: "302DD9CC07735E02"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"3F44B534C367A4C7"
+			]
+			optional: true
+		}
+		{
+			id: "4E950FA794EAF899"
+			title: "Arma rúnica de Simply Swords"
+			icon: "simplyswords:runic_tablet"
+			x: 28d
+			y: -7d
+			description: [
+				"Consulte as armas rúnicas e veja que materiais cada família pede. Compare atributos, alcance e passiva com a arma que usa regularmente."
+			]
+			tasks: [
+				{
+					id: "548061E88A5B956A"
+					type: "advancement"
+					advancement: "simplyswords:runic_weapon"
+					title: "Obtenha uma arma rúnica"
+				}
+			]
+			rewards: [
+				{
+					id: "794C9911A6CE1036"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"3DCC2D9EE88F1CAB"
+			]
+			optional: true
+		}
+	]
+}

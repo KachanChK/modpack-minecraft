@@ -1,0 +1,104 @@
+MODS — 98 JARs
+Extraia as duas partes na mesma instância.
+
+PARTE 1
+- Spell Engine — 1.10.10+1.20.1-forge
+- Spell Power Attributes — 1.6.1+1.20.1-forge
+- Runes — 1.3.2+1.20.1-forge
+- Ranged Weapon API — 2.3.4+1.20.1-forge
+- Better Combat — 1.9.0+1.20.1-forge
+- Combat Roll — 1.3.3+1.20.1-forge
+- Structure Pool API — 1.2.1+1.20.1-forge
+- L_Ender's Cataclysm — 3.31
+- The Twilight Forest — 4.3.2508
+- FTB Quests — 2001.4.21
+- Lionfish API — 3.0
+- Berserker (RPG Series Plus) — 3.1.3+1.20.1-forge
+- Archers Expansion (RPG Series Plus) — 3.0.0+1.20.1-forge
+- Origins (Forge) — 1.20.1-1.10.0.9
+- Elemental Wizards (RPG Series Plus) — 3.1.1+1.20.1-forge
+- Forcemaster (RPG Series Plus) — 3.1.2+1.20.1-forge
+- Caelus API — 3.2.0+1.20.1
+- ModernFix — 5.28.9+mc1.20.1
+- Lootr — 0.7.35.94
+- Just Enough Items (JEI) — 15.56.0.205
+- Emojiful — 4.2.0
+- Tom's Simple Storage Mod — 1.20-1.7.1
+- Applied Energistics 2 — 15.4.12
+- Savage & Ravage — 6.0.1
+- Simply Swords — 1.70.2-1.20.1
+- Balm — 7.3.44+forge-1.20.1
+- Sophisticated Core — 1.20.1-1.5.47.2523
+- GuideME — 20.1.15
+- Alex's Caves — 2.0.2
+- Relics — 0.8.0.13
+- Cucumber Library — 7.0.16
+- Mantle — 1.11.128
+- Armory (RPG Series) — 1.5.3+1.20.1-forge
+- Arsenal (RPG Series) — 1.5.1+1.20.1-forge
+- Dungeons and Taverns — 3.0.3.f+mod
+- Explorer’s Compass — 1.20.1-1.4.0-forge
+- Farmer’s Delight — 1.20.1-1.3.4
+- Handcrafted — 3.0.6
+- Jade — 11.13.3+forge
+- Jewelry (RPG Series) — 2.4.0+1.20.1-forge
+- Moonlight Lib — 1.20-2.16.39-forge
+- Relics (RPG Series) — 1.4.0+1.20.1-forge
+- Resourceful Lib — 2.1.29
+- Supplementaries — 1.20-3.1.45-forge
+- Towns and Towers — 1.12
+- Oh The Trees You'll Grow — 1.20.1-1.7.4-Forge
+- TerraBlender — 3.0.1.11
+- Amendments — 1.20-2.2.6
+
+PARTE 2
+- Armor Model API — 1.0.0+1.20.1-forge
+- Cloth Config API — 11.1.136+forge
+- playerAnimator — 1.0.2-rc1+1.20-forge
+- Curios API — 5.14.1+1.20.1
+- Rogues & Warriors (RPG Series) — 3.1.3+1.20.1-forge
+- Paladins & Priests (RPG Series) — 3.1.3+1.20.1-forge
+- Wizards (RPG Series) — 3.1.3+1.20.1-forge
+- Archers (RPG Series) — 3.1.4+1.20.1-forge
+- Skill Tree (RPG Series) — 1.6.2+1.20.1-forge
+- Pufferfish's Skills — 0.16.7
+- FTB Library — 2001.2.13
+- FTB Teams — 2001.3.2
+- AutoQuest — 1.0.0
+- Mowzie's Mobs — 1.8.2
+- Dungeon Now Loading — 2.2
+- Bosses of Mass Destruction Forge — 1.1.2
+- Architectury API — 9.2.14+forge
+- RPG Series Compat — rpgseriescompat-1.20
+- Geckolib — 4.8.6
+- CERBON's API — 1.1.0
+- More RPG Library — 2.7.3+1.20.1-forge
+- More RPG Classes - Skill Tree (RPG Series Plus) — 1.3.0+1.20.1-forge
+- Bard (RPG Series Plus) — 3.0.2+1.20.1-forge
+- Witcher (RPG Series Plus) — 3.1.5+1.20.1-forge
+- RPG Series Class Selection (adaptado para Forge 1.20.1) — 0.14.2-adaptacao
+- Embeddium — 0.3.31+mc1.20.1
+- FerriteCore — 6.0.1
+- Waystones — 14.1.21+forge-1.20.1
+- Sophisticated Backpacks — 1.20.1-3.26.27.2293
+- Inventory Profiles Next — forge-1.20.1-1.10.20
+- Saint's Dragons — 0.9.88
+- Rings of Ascension — 2.0.2
+- libIPN — forge-1.20-4.0.2
+- Kotlin for Forge — 4.13.0
+- Blueprint — 7.1.5
+- Fzzy Config — 0.7.7+1.20.1+forge
+- Simply Tooltips — 0.1.5-1.20.1
+- Born in Chaos — 1.7.5
+- Mystical Agriculture — 7.0.24
+- Tinkers' Construct — 3.11.2.166
+- End Remastered — 5.3.3-R-1.20.1
+- Citadel — 2.6.3
+- ShatterLib | OctoLib — 0.5.0.2
+- Additional Jewelry (RPG Series Plus) — 2.3.1+1.20.1-forge
+- Cristel Lib — 1.1.6-forge
+- More Relics (RPG Series Plus) — 1.3.1+1.20.1-forge
+- Structory — 1.3.5
+- Structory: Towers — 1.0.7
+- CorgiLib — 1.20.1-4.0.3.6-forge
+- Oh The Biomes We've Gone (BWG) — 1.8.3-Forge

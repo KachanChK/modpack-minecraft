@@ -1,0 +1,812 @@
+{
+	id: "73D11D4DA143A9F6"
+	group: "7CF3FC8480127E2A"
+	filename: "classe_berserker"
+	title: "Berserker"
+	tags: [
+		"jornada_berserker"
+	]
+	icon: {
+		id: "spell_engine:spell_book"
+		tag: "{spell_engine:{item_model:\"berserker_rpg:item/spell_book/berserker\"}}"
+	}
+	order_index: 8
+	quests: [
+		{
+			id: "7613136DC0125AF9"
+			title: "Primeiro ponto"
+			description: [
+				"Ataques agressivos em momentos favoráveis. Use comida e cobertura entre lutas para manter a pressão."
+				"O capítulo acompanha sua própria escolha de ramo. Leia as linhas de arma, armadura, prática e acessórios antes de gastar materiais."
+				"Rota de armas • Stone Raid Axe → Iron Raid Axe → Diamond Raid Axe → Netherite Raid Axe."
+				"Guarde o livro de Berserker nos Curios. O primeiro feitiço do livro é wild rage."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"berserker_rpg:item/spell_book/berserker\"}}"
+			}
+			x: 0d
+			y: 0d
+			tasks: [
+				{
+					id: "7D318C9AAD639B0A"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "berserker"
+					nodes: 1
+				}
+			]
+			rewards: [
+				{
+					id: "309B1156B80C3AEB"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 6
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "4A8C78454A3339B0"
+			title: "Arma intermediária · Iron Raid Axe"
+			description: [
+				"Na receita, separe Bone, Iron ingot. Veja as quantidades exatas no JEI."
+				"Ataques agressivos em momentos favoráveis. Use comida e cobertura entre lutas para manter a pressão."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			icon: "berserker_rpg:iron_berserker_axe"
+			x: 8d
+			y: -4d
+			tasks: [
+				{
+					id: "740331F9FF334BB5"
+					type: "jornada:classe"
+					title: "Invista no quadrado inicial"
+					class_key: "berserker"
+					nodes: 1
+				}
+				{
+					id: "17EC0DA47DCEC355"
+					type: "item"
+					item: "berserker_rpg:iron_berserker_axe"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4D29FAA3D26CDB84"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "72CF5D88FF1181B2"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+					team_reward: false
+				}
+				{
+					id: "595A243CB82E33AB"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"71C33B463FE68B64"
+			]
+		}
+		{
+			id: "00AD8DF07178D647"
+			title: "Aplique sua especialização"
+			description: [
+				"Desbloqueie quatro nós no ramo e examine o que cada quadrado altera no livro. As duas variantes próximas de uma habilidade podem ter efeitos diferentes."
+				"Ative Wild Rage quando tiver espaço e escolha um alvo que possa alcançar. Guarde a esquiva para quando a linha inimiga fechar."
+				"Escolha uma magia de uso frequente para vincular ou melhorar. O progresso da árvore é conferido pelo livro."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"berserker_rpg:item/spell_book/berserker\"}}"
+			}
+			x: 12d
+			y: 4d
+			tasks: [
+				{
+					id: "50AE74A2677366DF"
+					type: "jornada:classe"
+					title: "Invista em 4 nós deste ramo"
+					class_key: "berserker"
+					nodes: 4
+				}
+			]
+			rewards: [
+				{
+					id: "70B4C851617FE964"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+				{
+					id: "7D75A5D2C5CA69CF"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"29212EAC0ADBDFC5"
+			]
+		}
+		{
+			id: "18E578D862FDB4FC"
+			title: "Domínio do ramo"
+			description: [
+				"Desbloqueie oito nós no ramo. Alterne uma magia inicial e uma nova habilidade contra inimigos comuns antes de testar sua combinação em uma arena."
+				"Ataques agressivos em momentos favoráveis. Use comida e cobertura entre lutas para manter a pressão."
+				"A árvore continua sendo desenvolvida em combate. Este capítulo dá materiais de manutenção e consumíveis."
+			]
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"berserker_rpg:item/spell_book/berserker\"}}"
+			}
+			x: 16d
+			y: 4d
+			tasks: [
+				{
+					id: "756C9C70F37DB760"
+					type: "jornada:classe"
+					title: "Invista em 8 nós deste ramo"
+					class_key: "berserker"
+					nodes: 8
+				}
+			]
+			rewards: [
+				{
+					id: "19C98AEABA51A9FC"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "73981810227A952E"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"00AD8DF07178D647"
+			]
+		}
+		{
+			id: "71C33B463FE68B64"
+			title: "Arma inicial · Stone Raid Axe"
+			icon: "berserker_rpg:stone_berserker_axe"
+			x: 4d
+			y: -4d
+			description: [
+				"Na receita, separe Stick, Cobblestone. Veja as quantidades exatas no JEI."
+				"Ataques agressivos em momentos favoráveis. Use comida e cobertura entre lutas para manter a pressão."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "60EF0B62685A97E0"
+					type: "jornada:classe"
+					class_key: "berserker"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "63D4CD86E686CE81"
+					type: "item"
+					item: "berserker_rpg:stone_berserker_axe"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6CEA8E5D4B67BC9B"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7613136DC0125AF9"
+			]
+		}
+		{
+			id: "7F2847E71F89EA88"
+			title: "Arma intermediária · Diamond Raid Axe"
+			icon: "berserker_rpg:diamond_berserker_axe"
+			x: 12d
+			y: -4d
+			description: [
+				"Na receita, separe Bone, Diamond. Veja as quantidades exatas no JEI."
+				"Ataques agressivos em momentos favoráveis. Use comida e cobertura entre lutas para manter a pressão."
+				"Guarde a arma anterior até testar o ritmo do novo equipamento. Confira se a arma aceita o feitiço do seu livro."
+			]
+			tasks: [
+				{
+					id: "1D8A5794846FF0E6"
+					type: "jornada:classe"
+					class_key: "berserker"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "10F8828904FD501F"
+					type: "item"
+					item: "berserker_rpg:diamond_berserker_axe"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "70CD806359CA61AE"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"4A8C78454A3339B0"
+			]
+		}
+		{
+			id: "795B9F82E7F351AC"
+			title: "Arma final · Netherite Raid Axe"
+			icon: "berserker_rpg:netherite_berserker_axe"
+			x: 16d
+			y: -4d
+			description: [
+				"Na bancada de ferraria, use Diamond Raid Axe, Netherite upgrade smithing template, Netherite ingot."
+				"Ataques agressivos em momentos favoráveis. Use comida e cobertura entre lutas para manter a pressão."
+				"É o fim da linha fabricável recomendada. Os achados de chefes e do Arsenal aparecem como alternativas."
+			]
+			tasks: [
+				{
+					id: "435598322F2CF082"
+					type: "jornada:classe"
+					class_key: "berserker"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "5B031614E8F781BE"
+					type: "item"
+					item: "berserker_rpg:netherite_berserker_axe"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "77CFF521EF5D23B6"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7F2847E71F89EA88"
+			]
+		}
+		{
+			id: "7CE6C0F9A289EEA9"
+			title: "Traje inicial · Wildling Suit"
+			icon: "berserker_rpg:wildling_chest"
+			x: 4d
+			y: 0d
+			description: [
+				"Na receita, separe Wolf Fur, Leather, Chain. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Wildling Head · Wildling Suit · Wildling Legs · Wildling Boots."
+			]
+			tasks: [
+				{
+					id: "17D0858F36576517"
+					type: "jornada:classe"
+					class_key: "berserker"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "76CD64D737823717"
+					type: "item"
+					item: "berserker_rpg:wildling_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "799864DD9C967FFF"
+					type: "item"
+					item: "berserker_rpg:wildling_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7E082B2E860129C6"
+					type: "item"
+					item: "berserker_rpg:wildling_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7461FE9A89F3420B"
+					type: "item"
+					item: "berserker_rpg:wildling_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "41811C4C25595854"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7613136DC0125AF9"
+			]
+		}
+		{
+			id: "3E4389A8874E747B"
+			title: "Traje de progressão · Northling Suit"
+			icon: "berserker_rpg:northling_chest"
+			x: 8d
+			y: 0d
+			description: [
+				"Na receita, separe Bear Fur, Leather, Chain. Veja as quantidades exatas no JEI."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Northling Head · Northling Suit · Northling Pants · Northling Boots."
+			]
+			tasks: [
+				{
+					id: "1E14CB03EDA49E2B"
+					type: "jornada:classe"
+					class_key: "berserker"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "71032776D7000687"
+					type: "item"
+					item: "berserker_rpg:northling_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "5F22DA9CD4468AE5"
+					type: "item"
+					item: "berserker_rpg:northling_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "33507CEF4C00148F"
+					type: "item"
+					item: "berserker_rpg:northling_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "72ED3F66C31DD4AD"
+					type: "item"
+					item: "berserker_rpg:northling_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7179CF44BFDC3C7E"
+					type: "item"
+					item: "minecraft:leather"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7CE6C0F9A289EEA9"
+			]
+		}
+		{
+			id: "64E15D2B2EBDA702"
+			title: "Traje de progressão · Netherite Northling Suit"
+			icon: "berserker_rpg:netherite_northling_chest"
+			x: 12d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Northling Suit, Netherite upgrade smithing template, Netherite ingot."
+				"Separe os materiais das quatro peças e confira a durabilidade antes da próxima expedição. O livro registra cada peça quando ela está no inventário."
+				"Peças • Netherite Northling Head · Netherite Northling Suit · Netherite Northling Pants · Netherite Northling Boots."
+			]
+			tasks: [
+				{
+					id: "70A618C02F718160"
+					type: "jornada:classe"
+					class_key: "berserker"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "768D19EBB426DCBB"
+					type: "item"
+					item: "berserker_rpg:netherite_northling_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "37FB55114CA43F89"
+					type: "item"
+					item: "berserker_rpg:netherite_northling_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "446C89139A4A57BC"
+					type: "item"
+					item: "berserker_rpg:netherite_northling_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "70997FF15F448DAF"
+					type: "item"
+					item: "berserker_rpg:netherite_northling_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7BB448C0B57E5E5E"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"3E4389A8874E747B"
+			]
+		}
+		{
+			id: "7945CF64408AC190"
+			title: "Traje final · Norse Warlord Suit"
+			icon: "berserker_rpg:warlord_chest"
+			x: 16d
+			y: 0d
+			description: [
+				"Na bancada de ferraria, use Northling Suit, Modelo de Ferraria, Ravager's Lost Crystal."
+				"Este conjunto pede o molde épico e um cristal por peça. Procure os dois nas tabelas de saque RPG de expedições e chefes avançados. Faça duas peças primeiro e complete o conjunto quando obtiver os demais materiais."
+				"Peças • Norse Warlord Head · Norse Warlord Suit · Norse Warlord Pants · Norse Warlord Boots."
+			]
+			tasks: [
+				{
+					id: "7C74FCD1AA067331"
+					type: "jornada:classe"
+					class_key: "berserker"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "68ED534AF6055F78"
+					type: "item"
+					item: "berserker_rpg:warlord_head"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7C45DD5772B3123F"
+					type: "item"
+					item: "berserker_rpg:warlord_chest"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7C2FC285377CD30D"
+					type: "item"
+					item: "berserker_rpg:warlord_legs"
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "6E7D159899EF8894"
+					type: "item"
+					item: "berserker_rpg:warlord_feet"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7CD74D4DBD828E55"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"64E15D2B2EBDA702"
+			]
+		}
+		{
+			id: "7D894960953357D8"
+			title: "Prepare sua bolsa"
+			icon: "minecraft:cooked_beef"
+			x: 4d
+			y: 4d
+			description: [
+				"Separe os itens para esta especialização • Cooked beef ×6 · Shield ×1."
+				"Leve o consumível ou equipamento indicado e organize um espaço livre para trocar de arma durante a luta."
+				"Abra a Mesa de vinculação quando quiser acrescentar feitiços ao repertório."
+			]
+			tasks: [
+				{
+					id: "7807716C70E40199"
+					type: "jornada:classe"
+					class_key: "berserker"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "33DF6675EAF14C1B"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 6L
+					consume_items: false
+				}
+				{
+					id: "703F71C35F7F4BC0"
+					type: "item"
+					item: "minecraft:shield"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7D2FC1F3D10CBB7F"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7613136DC0125AF9"
+			]
+		}
+		{
+			id: "29212EAC0ADBDFC5"
+			title: "Primeiro feitiço em campo"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"berserker_rpg:item/spell_book/berserker\"}}"
+			}
+			x: 8d
+			y: 4d
+			description: [
+				"Ative Wild Rage quando tiver espaço e escolha um alvo que possa alcançar. Guarde a esquiva para quando a linha inimiga fechar."
+				"Use o feitiço inicial com a arma apropriada e os reagentes exigidos. A missão registra o lançamento pelo Spell Engine."
+			]
+			tasks: [
+				{
+					id: "3D07C40C5263B0D9"
+					type: "jornada:classe"
+					class_key: "berserker"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "6E13369AF6269BAE"
+					type: "advancement"
+					advancement: "jornada:treino/berserker"
+					title: "Lance o feitiço inicial"
+				}
+			]
+			rewards: [
+				{
+					id: "7E52FC1222EA3AC0"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7D894960953357D8"
+				"4A8C78454A3339B0"
+			]
+		}
+		{
+			id: "172FA1DA9AB06026"
+			title: "Arma secundária · Gold Raid Axe"
+			icon: "berserker_rpg:golden_berserker_axe"
+			x: 12d
+			y: -8d
+			description: [
+				"Na receita, separe Bone, Gold ingot. Veja as quantidades exatas no JEI."
+				"Experimente a arma quando a principal estiver fora de alcance, em recarga ou inadequada para o grupo. Esse equipamento é um ramal do arsenal."
+			]
+			tasks: [
+				{
+					id: "7641AF9874C64CDB"
+					type: "jornada:classe"
+					class_key: "berserker"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "4D9B2B46F04B6F45"
+					type: "item"
+					item: "berserker_rpg:golden_berserker_axe"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7974E5B75ED0FC8B"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"4A8C78454A3339B0"
+			]
+			optional: true
+		}
+		{
+			id: "5E7E4566325E1397"
+			title: "Joias e acessórios"
+			icon: "additional_rpg_jewelry:rage_ring"
+			x: 8d
+			y: 8d
+			description: [
+				"Teste os acessórios no slot indicado no Curios e compare o bônus no tooltip. Veja quais encaixam nos dois caminhos da sua build."
+				"Viking Rune Ring • Na receita, separe Iron ingot, Chain. Veja as quantidades exatas no JEI."
+				"Viking Rune Necklace • Na receita, separe String, Bone. Veja as quantidades exatas no JEI."
+			]
+			tasks: [
+				{
+					id: "709D1DC9253517A5"
+					type: "jornada:classe"
+					class_key: "berserker"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "020E4EF0E0604954"
+					type: "item"
+					item: "additional_rpg_jewelry:rage_ring"
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "717958807B40EE36"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"7D894960953357D8"
+			]
+			optional: true
+		}
+		{
+			id: "7F5BD4F8E7B15359"
+			title: "Tesouros e variantes"
+			icon: "minecraft:amethyst_shard"
+			x: 16d
+			y: 8d
+			description: [
+				"Machado de Minotauro de Diamante • Consulte o JEI para ver as fontes e opções de uso desse item no pack."
+				"Use a bancada ou avance por estruturas de nível alto. Anote uma alternativa que complemente suas duas classes."
+			]
+			tasks: [
+				{
+					id: "4F47FCD606AE9252"
+					type: "jornada:classe"
+					class_key: "berserker"
+					nodes: 1
+					title: "Desbloqueie este ramo"
+				}
+				{
+					id: "7A37F286D580DC65"
+					type: "checkmark"
+					title: "Escolha uma alternativa depois de consultar o JEI"
+				}
+			]
+			rewards: [
+				{
+					id: "17E74936F2A480AA"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"5E7E4566325E1397"
+				"795B9F82E7F351AC"
+			]
+			optional: true
+		}
+		{
+			id: "6EE2FABB96ECB5C2"
+			title: "Pronto para a expedição"
+			icon: {
+				id: "spell_engine:spell_book"
+				tag: "{spell_engine:{item_model:\"berserker_rpg:item/spell_book/berserker\"}}"
+			}
+			x: 20d
+			y: 4d
+			description: [
+				"Complete as linhas de arma e armadura e o domínio da árvore. Revise reagentes, comida e equipamentos defensivos antes de formar grupo."
+				"Demonstre o carregamento usando a magia treinada e compare o resultado com o papel da sua segunda classe."
+			]
+			tasks: [
+				{
+					id: "78198123EAB85AC2"
+					type: "jornada:classe"
+					class_key: "berserker"
+					nodes: 8
+					title: "Desbloqueie 8 nós do ramo"
+				}
+				{
+					id: "47CDAF133E32E69D"
+					type: "checkmark"
+					title: "Revise o equipamento e faça um teste de combate"
+				}
+			]
+			rewards: [
+				{
+					id: "74E31D455B81202E"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 5
+					team_reward: false
+				}
+				{
+					id: "754C55E932F80EAD"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 3
+					team_reward: false
+				}
+			]
+			dependencies: [
+				"795B9F82E7F351AC"
+				"7945CF64408AC190"
+				"18E578D862FDB4FC"
+			]
+			optional: true
+		}
+	]
+	default_quest_shape: "square"
+}

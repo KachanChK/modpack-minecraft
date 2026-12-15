@@ -1,0 +1,284 @@
+{
+	id: "5004EB1951FD9B8F"
+	group: "069A96D0362429FB"
+	filename: "10_nether"
+	title: "Nether e fortaleza"
+	icon: "minecraft:blaze_rod"
+	order_index: 9
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "20E7ED3C2061FDB6"
+			title: "A pedra entre mundos"
+			description: [
+				"Você pode pegar a obsidiana ou montar o portal moldando lava com um balde de água. A tarefa de entrar no Nether funciona pelos dois jeitos."
+				"Na receita, separe Obsidian essence. Veja as quantidades exatas no JEI."
+				"Leve blocos para um abrigo, marque o portal e prepare comida. Na fortaleza, crie uma cobertura para descansar entre ondas de inimigos."
+			]
+			icon: "minecraft:obsidian"
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"1D94C7CF16BEAD50"
+			]
+			tasks: [
+				{
+					id: "4DDC3C8C8488650C"
+					type: "item"
+					item: "minecraft:obsidian"
+					count: 10L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "2B5C20D24EC10796"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "79150C20243D2A75"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+					team_reward: false
+				}
+			]
+			optional: true
+		}
+		{
+			id: "0E8C0A176D9F5D72"
+			title: "Entre no Nether"
+			description: [
+				"Monte o portal com 10 blocos de obsidiana e acenda-o. A lava pode ser moldada com água. Entre no Nether com comida, blocos e uma peça de ouro."
+				"O objetivo registra sua chegada à dimensão. Se o grupo entrou cedo, permaneça ou volte ao local com a missão disponível."
+				"Leve blocos para um abrigo, marque o portal e prepare comida. Na fortaleza, crie uma cobertura para descansar entre ondas de inimigos."
+			]
+			icon: "minecraft:netherrack"
+			x: 5.40d
+			y: 0.00d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"1D94C7CF16BEAD50"
+			]
+			tasks: [
+				{
+					id: "79DA228C08E3B975"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+			rewards: [
+				{
+					id: "24FC0B5EE45E6946"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "26BA1EA18BFFE01F"
+					type: "item"
+					item: "minecraft:magma_cream"
+					count: 2
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "69C992F7B6303E7A"
+			title: "Chamas da fortaleza"
+			description: [
+				"Encontre a fortaleza do Nether e consiga varas de blaze para poções e futuras receitas do acesso ao End."
+				"Na receita, separe Blaze essence. Veja as quantidades exatas no JEI."
+				"Leve blocos para um abrigo, marque o portal e prepare comida. Na fortaleza, crie uma cobertura para descansar entre ondas de inimigos."
+			]
+			icon: "minecraft:blaze_rod"
+			x: 10.80d
+			y: -1.15d
+			dependencies: [
+				"0E8C0A176D9F5D72"
+			]
+			tasks: [
+				{
+					id: "059761828FD17D5D"
+					type: "item"
+					item: "minecraft:blaze_rod"
+					count: 6L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "59232160740150C0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7EFE6124717CB9AF"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 5
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "63EBFA04B05A3452"
+			title: "Alquimia básica"
+			description: [
+				"Recolha nether wart e monte uma bancada de poções para preparar cura, resistência ao fogo e outras opções."
+				"Na receita, separe Nether essence, Nature essence. Veja as quantidades exatas no JEI."
+				"Leve blocos para um abrigo, marque o portal e prepare comida. Na fortaleza, crie uma cobertura para descansar entre ondas de inimigos."
+			]
+			icon: "minecraft:nether_wart"
+			x: 16.20d
+			y: -1.15d
+			dependencies: [
+				"69C992F7B6303E7A"
+			]
+			tasks: [
+				{
+					id: "371CFF0C970B0EFE"
+					type: "item"
+					item: "minecraft:nether_wart"
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5DDDB7025620CA3A"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "41B6A1D5DC559D62"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 4
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "4C720AB8005BD96E"
+			title: "Crânios do Wither"
+			description: [
+				"Reúna três Wither Skeleton Skulls. Prepare uma arena isolada da base e da colônia antes de invocar o Wither."
+				"Na receita, separe Wither skeleton essence, Crânio em Branco. Veja as quantidades exatas no JEI."
+				"Leve blocos para um abrigo, marque o portal e prepare comida. Na fortaleza, crie uma cobertura para descansar entre ondas de inimigos."
+			]
+			icon: "minecraft:wither_skeleton_skull"
+			x: 16.20d
+			y: 1.15d
+			dependencies: [
+				"69C992F7B6303E7A"
+			]
+			tasks: [
+				{
+					id: "543072CE1DC9BB8A"
+					type: "item"
+					item: "minecraft:wither_skeleton_skull"
+					count: 3L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4421990486F96559"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "073A5ABA277FFF01"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+					team_reward: false
+				}
+			]
+		}
+		{
+			id: "3D44B0B670379FED"
+			title: "O Wither"
+			description: [
+				"Invoque o Wither com Soul Sand e três crânios; derrote-o longe da base e obtenha a estrela. O avanço vanilla registra a vitória."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Leve blocos para um abrigo, marque o portal e prepare comida. Na fortaleza, crie uma cobertura para descansar entre ondas de inimigos."
+			]
+			icon: "minecraft:nether_star"
+			x: 21.60d
+			y: 0.00d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"4C720AB8005BD96E"
+			]
+			tasks: [
+				{
+					id: "7F155B91D4BD4409"
+					type: "advancement"
+					advancement: "jornada:derrote_wither"
+				}
+			]
+			rewards: [
+				{
+					id: "7CFECA0CDAFAAFC4"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "50353C364D1EA19F"
+					type: "item"
+					item: "minecraft:magma_cream"
+					count: 2
+					team_reward: false
+				}
+			]
+			optional: true
+		}
+		{
+			id: "3C809896067FA19B"
+			title: "A manopla das profundezas"
+			description: [
+				"Após Night Lich e as varas da fortaleza, procure a estrutura da Nether Gauntlet e venha com resistência ao fogo."
+				"O livro acompanha o avanço de jogo. Se já tiver atingido a etapa, abra esta missão depois dos pré-requisitos para o FTB verificar o seu registro."
+				"Leve blocos para um abrigo, marque o portal e prepare comida. Na fortaleza, crie uma cobertura para descansar entre ondas de inimigos."
+			]
+			icon: "bosses_of_mass_destruction:gauntlet_blackstone"
+			x: 10.80d
+			y: 1.15d
+			shape: "gear"
+			size: 1.4d
+			dependencies: [
+				"69C992F7B6303E7A"
+				"699709978664E97C"
+			]
+			tasks: [
+				{
+					id: "5FA293C6920A4E4F"
+					type: "advancement"
+					advancement: "bosses_of_mass_destruction:nether/gauntlet_defeat"
+				}
+			]
+			rewards: [
+				{
+					id: "4A1E6811B0F48E22"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "7EE50EA399B2356C"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 5
+					team_reward: false
+				}
+			]
+		}
+	]
+	hide_quest_details_until_startable: true
+	progression_mode: "linear"
+}

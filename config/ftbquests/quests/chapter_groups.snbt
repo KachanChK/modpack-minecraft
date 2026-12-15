@@ -1,0 +1,29 @@
+{
+	chapter_groups: [
+		{
+			id: "540701BB24D58A69"
+			title: "O começo"
+			icon: "minecraft:campfire"
+		}
+		{
+			id: "069A96D0362429FB"
+			title: "Campanha · Expedições"
+			icon: "minecraft:compass"
+		}
+		{
+			id: "21860DA5E29697B5"
+			title: "Campanha · Colossos"
+			icon: "minecraft:nether_star"
+		}
+		{
+			id: "7CF3FC8480127E2A"
+			title: "Classes · Pufferfish Skills"
+			icon: "minecraft:enchanted_book"
+		}
+		{
+			id: "34642A07A0346BD1"
+			title: "Trilhas opcionais"
+			icon: "minecraft:anvil"
+		}
+	]
+}
