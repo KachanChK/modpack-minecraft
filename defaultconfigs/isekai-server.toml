@@ -1,0 +1,28 @@
+[roleta]
+	# Peso total: 1000. A chance de cada prêmio é o peso dividido pelo total.
+	itens = [
+		# Comum: 60% (12% por item)
+		"artifacts:kitty_slippers=120", # Passos Felinos
+		"explorerscompass:explorerscompass=120", # Bússola do Mundo Desconhecido
+		"immersive_melodies:lute=120", # Alaúde da Vida Passada
+		"exposure_polaroid:instant_camera=120", # Câmera das Primeiras Memórias
+		"farmersdelight:wooden_basket=120", # Cesta da Primeira Colheita
+
+		# Raro: 28% (7% por item)
+		"artifacts:villager_hat=70", # Chapéu do Mercador
+		"sophisticatedbackpacks:backpack=70", # Mochila do Viajante
+		"artifacts:running_shoes=70", # Botas do Mensageiro
+		"artifacts:umbrella=70", # Guarda-chuva Celestial
+
+		# Épico: 9% (3% por item)
+		"waystones:warp_stone=30", # Pedra do Caminho de Volta
+		"artifacts:cloud_in_a_bottle=30", # Nuvem Engarrafada
+		"more_relics:superior_mikaels_blessing=30", # Bênção de Mikael
+
+		# Lendário: 2,9% (1,45% por item)
+		"relics:midnight_robe=14.5", # Manto da Meia-Noite
+		"simplyswords:whisperwind=14.5", # Whisperwind
+	]
+
+	# Secreto: 0,1%. A roleta mostra uma interrogação até o sorteio.
+	secreto = "ringsofascension:ring_flight=1" # Anel do Céu Roubado

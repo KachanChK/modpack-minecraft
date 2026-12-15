@@ -1,25 +1,52 @@
-# Jornada Medieval
+# O Reino de Krauden
 
 Modpack de RPG medieval para **Minecraft Java 1.20.1**, **Forge 47.4.28** e **Java 17**. A campanha em português combina progressão de classe, combate e magia com exploração de vilas, ruínas, dungeons e dimensões. Também inclui rotas de cultivo, construção, forja, armazenamento e tecnologia.
 
 - [Mods](#mods)
 - [Mods Cliente](#mods-cliente)
 - [Mods Servidor](#mods-servidor)
-- [Possíveis Mods](#possíveis-mods)
+- [Instalação na EnxadaHost](#instalação-na-enxadahost)
+- [Simple Voice Chat na EnxadaHost](documentacao/Simple-Voice-Chat-EnxadaHost.md)
 
 ## Como instalar
 
 1. Prepare um perfil com Minecraft 1.20.1 e Forge 47.4.28 em Java 17.
-2. Baixe os mods externos. Na raiz do repositório, execute o comando abaixo com PowerShell 7. Também é possível baixar as versões manualmente pelas páginas no [manifesto](documentacao/mods-expansao.json). O script usa as fontes oficiais do Modrinth e confere o SHA-512 de cada JAR.
+2. Na raiz do repositório, baixe os mods externos com PowerShell 7. O script confere o SHA-512 de cada JAR e usa a pasta indicada no [manifesto](documentacao/mods-expansao.json), com `mods/` como padrão. Para baixar manualmente, use as versões e pastas do manifesto.
 
    ```powershell
    pwsh -NoProfile -File ./baixar-mods-expansao.ps1
    ```
 
-3. Com o jogo fechado, copie `mods/`, `config/` e `defaultconfigs/` para o perfil. Se estiver atualizando, faça backup da campanha, substitua `config/ftbquests/quests/` pela pasta do projeto e retire `mods/jornada-teste-1.2.0.jar` antes de iniciar. Com os downloads do manifesto, o perfil completo de cliente tem 146 JARs.
-4. Abra um mundo de teste e procure **Bem-vindo, aventureiro**. Os capítulos de classe já mostram as tarefas e recompensas. Invista o primeiro ponto no ramo desejado para receber o livro e começar as missões da classe.
+3. Para jogar no servidor, junte os JARs de [`mods/`](mods/) e [`mods-client/`](mods-client/) na pasta `mods/` do perfil. Com os downloads, são 129 JARs. Copie também `config/` e `defaultconfigs/`. Para abrir um mundo local com a mesma seleção de geração, saque e regras do servidor, acrescente os JARs de `mods-server/` ao perfil local.
+4. Em um perfil existente, faça backup, retire versões antigas dos mods substituídos e troque `config/ftbquests/quests/` pela pasta do projeto. Em um mundo de teste, abra **Bem-vindo, aventureiro** e invista o primeiro ponto no ramo desejado para conferir a entrega do livro.
 
-No servidor dedicado, copie os JARs de `mods/` para a pasta `mods/` da hospedagem, excluindo os da lista [Mods Cliente](#mods-cliente). Acrescente os JARs de [`mods-servidor/`](mods-servidor/) à mesma pasta. Coloque `server-icon.png` na raiz do servidor, junto de `server.properties`.
+### Instalação na EnxadaHost
+
+1. Confira **Minecraft Java 1.20.1, Forge 47.4.28 e Java 17**. Faça backup se já houver dados no host e pare o servidor. No painel, acesse **Configurações → Geral → Abrir SFTP** para conectar com o WinSCP. [Guia de SFTP da EnxadaHost](https://ajuda.enxadahost.com/hc/pt-br/articles/51730813027219-Como-gerenciar-os-arquivos-do-seu-servidor-via-SFTP)
+2. Na raiz do servidor, junto de `server.properties`, coloque os arquivos abaixo. Em um servidor já usado, mantenha uma cópia dos JARs e configs antigos antes de substituí-los. Se o pack já estava instalado, confira se a pasta `mods/` do host ficou com uma única versão de cada JAR e sem os JARs da pasta `mods-client/`.
+
+   | Destino no host | Arquivos do projeto |
+   | --- | --- |
+   | `mods/` | Junte o conteúdo de [`mods/`](mods/) e [`mods-server/`](mods-server/) nessa única pasta do host. São 139 JARs com os downloads do manifesto. |
+   | `config/ftbquests/quests/` | Envie a pasta [`quests/`](config/ftbquests/quests/) inteira, com as pastas e os arquivos internos. Em atualização, substitua a pasta de quests após o backup para evitar capítulos obsoletos. |
+   | `config/` | Envie as pastas `rpg_series/`, `simplyswords/` e `towns_and_towers/` e o arquivo `lootr-common.toml`. |
+   | `defaultconfigs/` | Envie [`block_factorys_bosses-server.toml`](defaultconfigs/block_factorys_bosses-server.toml) e [`isekai-server.toml`](defaultconfigs/isekai-server.toml) como padrões para mundos novos. |
+   | Raiz | Envie [`server-icon.png`](server-icon.png) se quiser usar o ícone do pack. |
+
+3. Deixe `config/defaultoptions/`, `config/inventoryprofilesnext/`, `config/spell_engine/client.json5` e `config/block_factorys_bosses-client.toml` no perfil dos jogadores. Os JARs `jornada-estruturas-e-loot` e `jornada-coop` já carregam seus dados no Forge. Os diretórios `datapacks/`, `fontes/`, `documentacao/`, `homologacao/` e `logs/` do projeto ficam fora do envio.
+4. Para gerar um mundo novo, use um nome de pasta ainda livre em `level-name` no `server.properties`. Para importar um mundo, envie uma cópia da pasta que contém `level.dat` e use o nome dela em `level-name`. Em um mundo existente, aplique a regra de esquiva do Bosses’Rise em `<mundo>/serverconfig/block_factorys_bosses-server.toml` se quiser os mesmos padrões dos mundos novos. Se o mundo importado usava uma cópia manual do datapack Jornada Estruturas e Loot, desative-a ao usar o JAR. O Isekai gera `isekai-server.toml` em `<mundo>/serverconfig/` com a introdução ativada por padrão.
+5. Ligue o servidor, procure `Done` e confira o carregamento de **39 capítulos e 729 quests** no console. Teste a entrada com o perfil multiplayer e abra o livro de missões. Para um grupo fechado, ative a whitelist e adicione os nicks antes de compartilhar o endereço de jogo. [Guia de whitelist da EnxadaHost](https://ajuda.enxadahost.com/hc/pt-br/articles/51730845618835-Como-usar-a-whitelist)
+6. Reserve uma porta UDP extra para o chat de voz e faça a configuração do microfone em cada perfil. [Tutorial do Simple Voice Chat](documentacao/Simple-Voice-Chat-EnxadaHost.md)
+
+### Atualizar a Roleta do Serafim
+
+O Isekai 2.7.0 carrega a tabela de prêmios da configuração do mundo. Aplique esta atualização pelo SFTP com o servidor parado.
+
+1. Na raiz do servidor, abra `server.properties` e veja o nome do mundo em `level-name`.
+2. Faça backup de `<mundo>/serverconfig/isekai-server.toml`. Abra esse arquivo e troque apenas as chaves `itens` e `secreto` da seção `[roleta]` pelas do [modelo do pack](defaultconfigs/isekai-server.toml). Mantenha o título e os demais ajustes do seu mundo. Se o arquivo do mundo ainda não existir, envie o modelo inteiro para `defaultconfigs/isekai-server.toml` na raiz do servidor. O Forge usa esse modelo quando cria a configuração do mundo.
+3. Ligue o servidor, espere `Done` e teste a introdução com um jogador que ainda não a completou. A nova tabela vale para os próximos sorteios.
+
+Cada sorteio entrega um item. As chances totais são 60% comum, 28% raro, 9% épico, 2,9% lendário e 0,1% secreto. Dentro de cada faixa, os itens têm a mesma chance. Os nomes temáticos estão nos comentários do modelo. No jogo, os itens aparecem com os nomes localizados dos respectivos mods.
 
 ### Atalhos padrão
 
@@ -31,7 +58,7 @@ Para atualizar os padrões da Jornada, ajuste os controles em um perfil de teste
 
 ## Mods
 
-Instale os mods gerais no cliente e no servidor, sempre com as mesmas versões.
+Instale os JARs de `mods/` no cliente e no servidor, sempre com as mesmas versões.
 
 | Componente | Papel no modpack |
 | --- | --- |
@@ -54,6 +81,7 @@ Instale os mods gerais no cliente e no servidor, sempre com as mesmas versões.
 | Hardcore Revival | 20.1.19 | Permite socorrer um aliado caído. Requer Balm 7.3.32 ou posterior. O pack já inclui Balm 7.3.44. |
 | Joy of Painting | 2.0.0 | Telas pintadas pelos jogadores para decorar a base. |
 | Sound Physics Remastered | 1.5.1 (alpha) | Eco e abafamento no cliente e ajuste de atenuação pela distância no servidor. O pack inclui Cloth Config. |
+| Simple Voice Chat | 2.6.22 | Voz por proximidade e grupos. Instale o mesmo JAR no cliente e no servidor. [Configuração na EnxadaHost](documentacao/Simple-Voice-Chat-EnxadaHost.md) |
 | Bosses'Rise | 2.1.2 | Chefes de estilo Souls em arenas próprias. Usa GeckoLib, já incluído no pack. |
 | Artifacts | 9.5.20 | Acessórios encontrados durante a exploração. Usa Architectury API, Curios API e Cloth Config, já incluídos no pack. |
 | Reliquified Artifacts | 0.5 | Integra acessórios do Artifacts ao sistema de progressão do Relics, já incluído no pack. |
@@ -75,6 +103,8 @@ Na homologação, o servidor Forge abriu e salvou uma cópia do mundo e carregou
 
 ## Mods Cliente
 
+Instale os 12 JARs de `mods-client/` no perfil dos jogadores.
+
 | Mod | Versão Forge 1.20.1 | Papel no modpack |
 | --- | --- | --- |
 | Embeddium | 0.3.31 | Otimiza a renderização. |
@@ -92,12 +122,10 @@ Na homologação, o servidor Forge abriu e salvou uma cópia do mundo e carregou
 
 ## Mods Servidor
 
+Os 22 JARs de `mods-server/` incluem o seletor de classes adaptado `0.14.2`, datapacks empacotados de estruturas e loot, Tree Harvester com Collective, Chunky e Clumps. O servidor carrega todos eles junto dos mods gerais.
+
 - **Chunky 1.3.146** pré-gera terreno. Com o servidor ligado e antes de liberar a entrada, selecione a dimensão e a área, execute `chunky start` e acompanhe com `chunky progress`. Comece pela região inicial do Overworld com os mods e datapacks da campanha carregados. [Build Forge](https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator-forge/files/5320028) · [Comandos](https://github.com/pop4959/Chunky/wiki/Commands)
 - **Clumps 12.0.0.4** agrupa orbes de experiência automaticamente no servidor. [Build Forge](https://modrinth.com/mod/clumps/version/nAHGB5ls)
-
-## Possíveis Mods
-
-- **Simple Voice Chat** fica para uma futura atualização, com voz por proximidade e canais de grupo. [Página do mod](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat)
 
 ## Quests personalizadas
 

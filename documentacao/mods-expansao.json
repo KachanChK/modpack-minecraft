@@ -35,6 +35,7 @@
     "nome": "YUNG’s Better Dungeons",
     "versao": "4.0.4",
     "arquivo": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+    "pasta": "mods-server",
     "pagina": "https://modrinth.com/mod/yungs-better-dungeons/version/kPiQ6v4q",
     "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/kPiQ6v4q/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
     "sha512": "56bd11a7aca3bacb908381a668af8f5b574c5557c21370ace783d637c949802187110a4f5dc26afae4d9af74cdf64cee81d59fac3513a9bec3f921193fc938b8"
@@ -43,6 +44,7 @@
     "nome": "YUNG’s Better Nether Fortresses",
     "versao": "2.0.6",
     "arquivo": "YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+    "pasta": "mods-server",
     "pagina": "https://modrinth.com/mod/yungs-better-nether-fortresses/version/2nUEz0zq",
     "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/2nUEz0zq/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
     "sha512": "bceefeaf84dffd7386a61118d6b1c6c2107e17e7a8f4340eff2c1f0234dba0e6d8f43903521d5a70334362ab6e4069788e5b29cf42d8ee9cd4f2a98feb64112b"
@@ -155,6 +157,7 @@
     "nome": "AmbientSounds",
     "versao": "6.3.12",
     "arquivo": "AmbientSounds_FORGE_v6.3.12_mc1.20.1.jar",
+    "pasta": "mods-client",
     "pagina": "https://modrinth.com/mod/ambientsounds/version/EzjT7FgT",
     "url": "https://cdn.modrinth.com/data/fM515JnW/versions/EzjT7FgT/AmbientSounds_FORGE_v6.3.12_mc1.20.1.jar",
     "sha512": "d04fe99f9e159dc03be3940b7e41a8e71f123ae8f45ae1c885015cf36b28cd7b35f5e43aa498b3eccdb1ebf2def9dd263cee32c285b9bc33a949c86bd64c31c4"
@@ -163,6 +166,7 @@
     "nome": "Falling Leaves",
     "versao": "1.20.1-2.1.2",
     "arquivo": "fallingleaves-1.20.1-2.1.2.jar",
+    "pasta": "mods-client",
     "pagina": "https://modrinth.com/mod/fallingleavesforge/version/j5eND1ZA",
     "url": "https://cdn.modrinth.com/data/2JAUNCL4/versions/j5eND1ZA/fallingleaves-1.20.1-2.1.2.jar",
     "sha512": "462eda39b0ae6ec6c40f8c538e30a0acf343ccb0d45eb188c77ad1410cab09b607eb9e0f7b791411aca1e6224415485ee635d5b0f83647aecbf1642bdb7b29cd"
@@ -179,14 +183,24 @@
     "nome": "Fusion",
     "versao": "1.3.17-forge-mc1.20.1",
     "arquivo": "fusion-1.3.17-forge-mc1.20.1.jar",
+    "pasta": "mods-client",
     "pagina": "https://modrinth.com/mod/fusion-connected-textures/version/s9BwVK9u",
     "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/s9BwVK9u/fusion-1.3.17-forge-mc1.20.1.jar",
     "sha512": "1d64b335986aed75d67717551fe1f7c3cb1943c27160259368168a01c0fef220666d6678306ec54d2f4747f1009fcdde204dba833cd9e6d7b4369e1ed59cfccd"
   },
   {
+    "nome": "Simple Voice Chat",
+    "versao": "2.6.22",
+    "arquivo": "voicechat-forge-1.20.1-2.6.22.jar",
+    "pagina": "https://modrinth.com/mod/simple-voice-chat/version/S11m0QIb",
+    "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/S11m0QIb/voicechat-forge-1.20.1-2.6.22.jar",
+    "sha512": "23c8b3a593fe506af8d8e0edc0afb45349777d5cdea41ffc3fa99afc2e3b9bc7770bb9951f674017ea5b3c23e111b0c6031ebd61820c9a0b5191e3992d9c8798"
+  },
+  {
     "nome": "Default Options",
     "versao": "18.0.5",
     "arquivo": "defaultoptions-forge-1.20.1-18.0.5.jar",
+    "pasta": "mods-client",
     "pagina": "https://modrinth.com/mod/default-options/version/AVz3mvZZ",
     "url": "https://cdn.modrinth.com/data/WEg59z5b/versions/AVz3mvZZ/defaultoptions-forge-1.20.1-18.0.5.jar",
     "sha512": "703f2a710ab099fadaaeb96a02fd381ef8eda2f60bb80537c2e7855fc505bf36bbff3e1df216bc85fd60841bb548c3785314fdcef39d12c2ebfabb224b066e0d"

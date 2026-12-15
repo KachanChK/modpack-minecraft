@@ -1,18 +1,21 @@
 #Requires -Version 7.0
 [CmdletBinding()]
 param(
-    [string]$Destino = (Join-Path $PSScriptRoot 'mods')
+    [string]$Destino
 )
 
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 $manifesto = Join-Path $PSScriptRoot 'documentacao/mods-expansao.json'
 $mods = Get-Content -LiteralPath $manifesto -Raw | ConvertFrom-Json
-$destinoAbsoluto = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Destino)
-$null = [IO.Directory]::CreateDirectory($destinoAbsoluto)
+$destinoAbsoluto = if ($PSBoundParameters.ContainsKey('Destino')) {
+    $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Destino)
+}
 
 foreach ($mod in $mods) {
-    $arquivo = Join-Path $destinoAbsoluto $mod.arquivo
+    $pasta = $destinoAbsoluto ?? (Join-Path $PSScriptRoot ($mod.pasta ?? 'mods'))
+    $null = [IO.Directory]::CreateDirectory($pasta)
+    $arquivo = Join-Path $pasta $mod.arquivo
     if (Test-Path -LiteralPath $arquivo) {
         if ((Get-FileHash -LiteralPath $arquivo -Algorithm SHA512).Hash -ine $mod.sha512) {
             throw "O arquivo existente não corresponde à versão esperada. Confira $arquivo antes de rodar novamente."
@@ -21,7 +24,7 @@ foreach ($mod in $mods) {
         continue
     }
 
-    $temporario = Join-Path $destinoAbsoluto ('.jornada-download-' + [guid]::NewGuid().ToString('N') + '.tmp')
+    $temporario = Join-Path $pasta ('.jornada-download-' + [guid]::NewGuid().ToString('N') + '.tmp')
     try {
         Invoke-WebRequest -Uri $mod.url -OutFile $temporario -TimeoutSec 90
         if ((Get-FileHash -LiteralPath $temporario -Algorithm SHA512).Hash -ine $mod.sha512) {
